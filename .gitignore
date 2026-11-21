@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# FindSimilar - büyük veri dosyaları
+data/
+.venv/
+*.faiss
+*.npy
+*.npz
+
+# macOS
+.DS_Store
