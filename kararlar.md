@@ -1,0 +1,65 @@
+# Proje Kararları
+
+Bu dosya kesinleşmiş ve gelecekteki çalışmaları etkileyecek kararları kaydeder. Geçici fikirler veya henüz onaylanmamış seçenekler buraya yazılmaz.
+
+| Tarih | Karar | Gerekçe | Durum | Etkilediği alanlar |
+|---|---|---|---|---|
+| 2026-11-21 | Arama motoru, yüklenen görsele görsel açıdan benzer ürünleri bulmaya odaklanacak. | Kullanıcının seçtiği arama davranışı. | aktif | Arama mantığı, sonuç sıralaması, değerlendirme |
+| 2026-11-21 | Arama sonuçlarında ürün görseli, benzerlik skoru, ürün adı ve kategori gösterilecek. | Kullanıcının seçtiği sonuç ekranı kapsamı. | aktif | Web arayüzü, veri seti alanları |
+| 2026-11-21 | Ürün görselleri için hazır bir veri seti kullanılacak; hangi veri seti olduğu daha sonra belirlenecek. | Kullanıcının veri seti oluşturma tercihi. | değiştirildi | Veri hazırlama, ürün kataloğu |
+| 2026-11-21 | Görsel ve metin ayrı ayrı veya birlikte kullanılarak arama yapılabilecek; görsel + metin sorgusu, örneğin ürün biçimini koruyup istenen renkte benzer ürünleri veri setinden arayabilecek. | Kullanıcının üç arama modunu açıkça istemesi. | aktif | CLIP entegrasyonu, sorgu birleştirme, yeniden sıralama, web arayüzü |
+| 2026-11-21 | Arama sonuçlarında benzerlik skoruna göre sıralanmış en benzer 10 ürün gösterilecek. | Kullanıcının sonuç sayısı tercihi. | değiştirildi | Arama mantığı, web arayüzü |
+
+| 2026-11-21 | Kategori filtresi olmayacak; arama tüm giyim ve ayakkabı ürünleri üzerinde yapılacak. | Kullanıcının kategori filtresi istememesi. | aktif | Arama mantığı, web arayüzü |
+
+| 2026-11-21 | Projenin adı FindSimilar olacak. | Kullanıcının belirlediği proje adı. | aktif | Proje kimliği, dokümantasyon, arayüz |
+
+| 2026-11-21 | Mevcut CLIP kodları korunarak adım adım geliştirilecek; değişikliklerden önce kodlar incelenecek. | Çalışan altyapıyı değerlendirmek ve gereksiz yeniden yazımı önlemek. | aktif | Kod geliştirme, mimari, test |
+
+| 2026-11-21 | Fotoğraftaki ürünü seçerek arama yalnızca opsiyonel ek özellik olarak değerlendirilecek; üç temel arama modu tamamlandıktan sonra proje gidişatına göre karar verilecek. | Temel işlevlerin tamamlanmasını ek karmaşıklıkla riske atmamak. | aktif | Kapsam, geliştirme öncelikleri, olası görüntü kırpma özelliği |
+
+| 2026-11-21 | Yeni veri seti için hedef katalog büyüklüğü 10.000–30.000 ürün görseli olacak; kesin veri seti daha sonra belirlenecek. | Kullanıcının veri seti ölçeği tercihi. | değiştirildi | Veri seti seçimi, özellik çıkarma, performans |
+| 2026-11-21 | Geliştirme ortamı 16 GB RAM bulunan MacBook/Mac; işlemci/GPU bilgisi henüz bilinmiyor. | Teknik planlamada kullanılacak kullanıcı donanım bilgisi. | değiştirildi | Kurulum, toplu işleme, performans |
+
+| 2026-11-21 | Geliştirme ortamı Apple M2 işlemcili, 16 GB RAM bulunan MacBook/Mac olarak netleşti. | Kullanıcının donanım bilgisini doğrulaması. | aktif | MPS desteği, kurulum, özellik çıkarma performansı |
+
+| 2026-11-21 | FindSimilar iki kişi tarafından geliştirilecek; kod iş birliği için GitHub, ortak proje bağlamı için ChatGPT proje paylaşımı kullanılacak. | İki geliştiricinin farklı bilgisayarlardan koordineli çalışabilmesi. | aktif | Sürüm kontrolü, proje paylaşımı, görev dağılımı |
+
+| 2026-11-21 | Yeni veri seti olarak Hugging Face üzerindeki `Marqo/deepfashion-inshop` kullanılacak; kategori kapsamı ve metadata uygunluğu incelenecek. | Kullanıcının açık veri seti seçimi. | aktif | Veri hazırlama, CLIP özellik çıkarma, ürün kataloğu |
+
+| 2026-11-21 | Giyim veri seti `Marqo/deepfashion-inshop` olarak korunacak; veri setinin indirilen tüm bölümündeki ürün çeşitliliği korunacak. | Daha fazla farklı ürün arasından benzer ürün bulma olasılığını artırmak. | aktif | Giyim kataloğu, veri hazırlama |
+| 2026-11-21 | Ayakkabı veri seti UT Zappos50K olacak; orijinal iç içe klasörler korunacak, görsel yolları `data/shoes/metadata.csv` içinde tutulacak. | Gereksiz kopyalama ve yeniden adlandırmayı önlemek. | aktif | Ayakkabı kataloğu, metadata |
+| 2026-11-21 | Çanta kategorisi eklenmeyecek; giyim ve ayakkabı alt kategorileriyle devam edilecek. | Mevcut alt kategori çeşitliliği yeterli görüldü. | aktif | Proje kapsamı, veri toplama |
+| 2026-11-21 | 10.000–30.000 görsellik başlangıç hedefi yerine mevcut yaklaşık 100 bin görsel korunacak; küçük örneklemde doğrulamanın ardından CLIP ile aşamalı indekslenecek. | Katalog çeşitliliğini azaltmadan donanım yükünü yönetmek. | aktif | CLIP, FAISS, performans |
+| 2026-11-21 | Veri setlerindeki orijinal dosyalar silinmeyecek veya taşınmayacak; ortak katalogda yol temelli erişim kullanılacak. | Veri kaybını önlemek ve tekrar indirmeyi gereksiz kılmak. | aktif | Veri güvenliği, dosya organizasyonu |
+
+| 2026-11-21 | Giyim için 52.591, ayakkabı için 50.024 olmak üzere toplam 102.615 görsel kullanılacak. | Hazırlanan ve doğrulanan tam katalog üzerinden geliştirmeye devam etmek. | aktif | Veri seti, arama kapsamı |
+| 2026-11-21 | Önceden hesaplanan 103 CLIP özellik parçası, `full_index.faiss` ve `full_catalog.csv` korunacak; gereksiz yeniden hesaplama yapılmayacak. | Çalışan verileri korumak ve zaman kaybını önlemek. | aktif | Veri güvenliği, performans |
+| 2026-11-21 | CLIP sorgu kodlama, FAISS arama ve sonuç görselleştirme ayrı Python süreçlerinde çalıştırılacak. | Aynı süreçte görülen `segmentation fault` hatasını önlemek. | aktif | Mimari, `src/run_search.py` |
+| 2026-11-21 | Terminalde katalogdan ürün numarası seçerek arama, web arayüzüne geçilene kadar korunacak. | Başarıyla test edilen temel arama akışını bozmamak. | aktif | Test, arama akışı |
+| 2026-11-21 | Kategori seçimi özelliği eklenmeyecek; arama tüm katalogda yapılacak. | Kullanıcının son kararı ve gereksiz arayüz karmaşıklığını önlemek. | aktif | Arama, kullanıcı deneyimi |
+| 2026-11-21 | Öncelik görsel yükleme ve sonuçların gösterildiği web arayüzü; ardından metin ve görsel + metin araması olacak. | Çalışan çekirdek sistem üzerine aşamalı geliştirme yapmak. | değiştirildi | Yol haritası |
+| 2026-11-22 | Son teslim tarihi 22 Aralık 2026 olacak. | Kullanıcının bildirdiği ders projesi teslim tarihi. | aktif | Takvim, önceliklendirme |
+
+| 2026-11-25 | Windows 11 üzerinde Python 3.12.0 ve `.venv_windows` kullanılacak; ana `src/` dizini korunacak. | Diğer projeleri ve Mac ortamını etkilemeden çalışmak. | aktif | Kurulum, dosya yolları |
+| 2026-11-25 | Katalog seçimine ek olarak Tkinter ile harici görsel seçimi sağlandı. | Kullanıcının kendi fotoğrafıyla arama yapabilmesi. | tamamlandı | `src/run_search.py` |
+| 2026-11-25 | CIELAB + K-Means renk analizi deneysel olarak kullanılacak; 100 aday üzerinde %75 CLIP ve %25 renk ile yeniden sıralama denenecek. | Renk açısından daha uygun ürünleri üst sıralara taşımak. | aktif | `src/color_similarity.py`, `src/search_faiss.py`, testler |
+| 2026-11-25 | En fazla 10 uygun sonuç gösterilecek; kapsam dışı veya yetersiz eşleşmeli sorgularda uygun mesaj verilecek. | Sistem ilgisiz ürünleri zorunlu olarak göstermemeli. | değiştirildi | Arama, doğrulama, arayüz |
+| 2026-11-25 | Hibrit son testinden sonra kapsam dışı görsel ve eşleşme yok kontrolü, ardından web arayüzü, metin ve görsel + metin araması geliştirilecek. | Temel işlevlere öncelik vermek. | tamamlandı | Yol haritası |
+| 2026-11-25 | Doku, şekil, desen ve segmentasyon ayrıntıları ana işlevler sonrasına; ayrıntılı kod öğrenimi sunum öncesine ertelendi. | Kullanıcının geliştirmeye öncelik verme tercihi. | aktif | İş planı |
+| 2026-11-25 | İkinci geliştirici bir süre projeyi bağımsız geliştirip güncel sürümü ve değişiklikleri arkadaşına sunacak. | Kullanıcının belirlediği iş düzeni. | aktif | İş birliği, dokümantasyon |
+
+| 2026-11-26 | Hibrit arama uçtan uca kullanıcı testinde çalıştı. | 100 aday, %75 CLIP ve %25 renk; ağırlıklar deneysel. | tamamlandı | Arama |
+| 2026-11-26 | Zero-Shot kapsam kontrolü mevcut CLIP modeliyle yapılacak; desteklenmeyen sınıf güveni >= 0.70 ise durdur, daha düşükse kullanıcıdan devam onayı iste. | Araba ve lahana gibi sorguların ilgisiz sonuç üretmesini önlemek. | aktif | `image_validator.py`, `encode_query.py`, `run_search.py` |
+| 2026-11-26 | Düşük benzerlik ret nedeni olmayacak; en yüksek ham CLIP skoru 0.65 altında ise uyarı verip en yakın sonuçları göster. | Geçerli fakat nadir ürünleri gereksiz reddetmemek. | aktif | `search_faiss.py`, arayüz |
+| 2026-11-26 | Uyarı metni: Aradığınız ürüne yüksek benzerlik gösteren bir ürün bulunamadı. Kataloğumuzdaki en yakın ürünler aşağıda listelenmiştir. | Kullanıcı tarafından onaylandı. | aktif | Terminal, web arayüzü |
+| 2026-11-26 | Sıradaki geliştirme Streamlit web arayüzü; sonra metin ve karma arama. | Ana özelliklere öncelik. | aktif | Yol haritası |
+| 2026-11-26 | GitHub paylaşımında kaynak kodlar ve bağlam belgeleri güncellenecek, veri seti ve sanal ortamlar yerel kalacak. | Büyük dosyaları paylaşmadan iş birliği. | aktif | Sürüm kontrolü |
+
+## Kullanım kuralları
+
+- Yeni kararları tarih ve kısa gerekçeyle ekleyin.
+- Bir karar değiştiğinde eski kaydı sessizce silmeyin; durumunu değiştirin ve yeni kararı ayrı kayıt olarak ekleyin.
+- `Durum` alanında `aktif`, `değiştirildi`, `iptal edildi` veya `tamamlandı` gibi açık ifadeler kullanın.
+- Yalnızca gelecekte tekrar bilinmesi gereken kararları kaydedin.
+
