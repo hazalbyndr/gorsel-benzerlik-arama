@@ -7,6 +7,7 @@ import torch
 import torch.nn.functional as F
 from PIL import Image
 from transformers import CLIPModel, CLIPProcessor
+from image_validator import validate_image
 
 # Proje yolları
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,6 +42,37 @@ print("Seçilen görsel:", image_path)
 model = CLIPModel.from_pretrained(MODEL_NAME)
 processor = CLIPProcessor.from_pretrained(MODEL_NAME)
 model.eval()
+# Gorsel kategori dogrulamasi
+validation = validate_image(
+    image_path,
+    model,
+    processor
+)
+
+print("\n===== GORSEL DOGRULAMA =====")
+print("Kategori:", validation["label"])
+print(f"Guven skoru: {validation['confidence']:.4f}")
+
+if not validation["is_supported"]:
+
+    if validation["confidence"] >= 0.70:
+        print("\nDesteklenmeyen gorsel turu!")
+        print("FindSimilar yalnizca kiyafet ve ayakkabi gorsellerini destekler.")
+
+        sys.exit(2)
+
+    else:
+        print("\nGorselin kategorisi kesin olarak belirlenemedi.")
+
+        choice = input(
+            "Yine de aramaya devam etmek ister misiniz? (e/h): "
+        ).strip().lower()
+
+        if choice != "e":
+            sys.exit(2)
+
+else:
+    print("Gorsel dogrulamasi basarili.")
 
 # Görseli aç
 with Image.open(image_path) as image:
