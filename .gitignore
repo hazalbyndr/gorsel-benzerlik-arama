@@ -227,3 +227,25 @@ data/
 
 # macOS
 .DS_Store
+# FindSimilar - yerel veri dosyalari
+/data/
+*.faiss
+*.npy
+*.npz
+
+# Python sanal ortamlari
+/.venv/
+/.venv_windows/
+
+# Python gecici dosyalari
+__pycache__/
+*.pyc
+
+# Isletim sistemi ve editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Gizli bilgiler
+.env
+.streamlit/secrets.toml
