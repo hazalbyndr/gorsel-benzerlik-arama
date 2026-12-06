@@ -1,19 +1,23 @@
 # Hedefler
 
-Bu dosya FindSimilar projesinin aktif hedeflerini, önceliklerini ve başarı ölçütlerini içerir.
+Bu dosya GiyBul projesinin aktif hedeflerini, önceliklerini ve başarı ölçütlerini içerir.
+
+## 6 Aralık 2026 itibarıyla
+
+Streamlit, Türkçe metin ve karma arama temel işlevleri tamamlandı. Öncelik çalışan üç modu ve katalog altyapısını korumak. Kapsamlı başarı testleri, doku, şekil, desen, segmentasyon, metin doğrulama ve ayarlanabilir ağırlıklar ertelendi. Yeni aşama kullanıcının yönlendirmesiyle başlayacak.
 
 ## Aktif hedefler
 
 - Çalışır durumdaki CLIP + FAISS görsel benzerlik arama altyapısını korumak.
-- Kullanıcının kendi ürün görselini yükleyebileceği bir web arayüzü geliştirmek.
+- Kullanıcının kendi ürün görselini yükleyebileceği bir Türkçe Streamlit arayüzünü korumak.
 - Kapsam dahilindeki sorgularda en yakın en fazla 10 sonucu ürün görseli, kategori ve benzerlik skoruyla göstermek; ürün adı yalnızca katalogda güvenilir biçimde mevcutsa sunmak.
-- Yalnızca metin ve görsel + metin arama modlarını geliştirmek.
+- Yalnızca metin ve görsel + metin arama modlarını korumak.
 - Giyim ve ayakkabı çeşitliliğini korumak; kategori seçimi veya kategori filtresi eklememek.
 - Çok ürünlü fotoğrafta ilgilenilen ürünü elle seçme/kırpma özelliğini temel modlar tamamlandıktan sonra opsiyonel değerlendirmek.
 
 - Desteklenmeyen görselleri ve düşük benzerlikli geçerli sorguları ayrı ele almak; düşük benzerlikte sonuçları uyarıyla göstermeyi korumak.
 
-## Öncelik sırası
+## İlk geliştirme sırası (tamamlanan ana modlar)
 
 1. Streamlit ile görsel yükleme ve en fazla 10 sonuç gösterimi olan web arayüzünü oluşturmak; kapsam kontrolünü ve düşük benzerlik uyarısını arayüze taşımak.
 2. Metin aramasını çalışır hâle getirmek.
