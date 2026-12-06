@@ -1,58 +1,33 @@
-# Proje Bağlamı Haritası
+# GiyBul
 
-Bu dosya `context/` klasörünün ana haritasıdır. Proje bağlamını tek başına tekrar etmez; hangi bilginin nerede olduğunu ve ne zaman okunacağını gösterir.
+Eski adı FindSimilar olan Görüntü İşleme dersi projesi. Türkçe Streamlit arayüzünden giyim ve ayakkabı kataloğunda görselle, Türkçe tarifle veya ikisini birleştirerek arama yapılır.
 
-## Okuma düzeni
+Türkçe tarif MarianMT ile İngilizceye çevrilir ve CLIP ile vektöre dönüştürülür. Karma sorguda %35 görsel ve %65 metin ağırlığı kullanılır. Görselle aramada renk benzerliği, görsel kapsam kontrolü ve düşük benzerlik uyarısı bulunur.
 
-### Her görevde oku
+## Yerel çalıştırma
 
-- `proje-ozeti.md`: Projenin ne olduğunu, kapsamını ve mevcut durumunu anlamak için.
-- `kurallar-ve-sinirlar.md`: Her çalışmada geçerli sınırları ve zorunlu kuralları uygulamak için.
+Sanal ortamı etkinleştirin ve proje kökünde çalıştırın.
 
-### Göreve göre oku
+    python -m pip install -r requirements.txt
+    python -m streamlit run app.py
 
-- `hedefler.md`: Önceliklendirme, planlama, strateji veya başarı değerlendirmesi yapılırken.
-- `kararlar.md`: Yeni karar alınırken, önceki bir karar sorgulanırken veya çelişki ihtimali varsa.
-- `kaynaklar/README.md`: Kaynak eklenecekse veya kaynaklara dayalı inceleme yapılacaksa.
-- `kaynaklar/kaynak-indeksi.md`: Belirli bir PDF, tablo, görsel, bağlantı, ses veya video aranıyorsa.
+Arama için `data/embeddings/full_catalog.csv`, `data/embeddings/full_index.faiss` ve katalog yollarıyla eşleşen ürün görselleri yerelde bulunmalıdır. İlk çalıştırmada model dosyaları indirilebilir. Terminal araması `python src/run_search.py` ile başlatılır.
 
-## Mevcut bağlam haritası
+## GitHub main dalı
 
-| Konum | İçeriği | Ne zaman okunmalı? |
-|---|---|---|
-| `proje-ozeti.md` | Projenin tanımı, amacı, kapsamı ve mevcut durumu | Her görevde |
-| `hedefler.md` | Aktif hedefler, öncelikler ve başarı ölçütleri | Planlama ve önceliklendirmede |
-| `kurallar-ve-sinirlar.md` | Kalıcı kurallar, sınırlar, yasaklar ve yetki gerektiren alanlar | Her görevde |
-| `kararlar.md` | Kesinleşmiş kararlar, gerekçeleri ve durumları | Karar veya değişiklik öncesinde |
-| `kaynaklar/README.md` | Kaynak sisteminin kullanım ve düzenleme kuralları | Kaynak işlemlerinde |
-| `kaynaklar/kaynak-indeksi.md` | Projede bulunan gerçek kaynakların envanteri | Kanıt veya kaynak aranırken |
-| `kaynaklar/baglantilar.md` | İnternet ve çevrim içi kaynak kayıtları | Dış bağlantı gerektiğinde |
+Paketin içeriğini mevcut deponun köküne, klasör yollarını koruyarak uygulayın. ZIP dosyası aktarım içindir.
 
-## Yeni bağlam dosyası ekleme
+| Konum | Paylaşılacak dosyalar |
+|---|---|
+| Kök | app.py, requirements.txt, README.md, AGENTS.md, CLAUDE.md, .gitignore |
+| src/ | encode_query.py, encode_text.py, text_translator.py, search_text.py, search_hybrid.py, color_similarity.py, image_validator.py, search_faiss.py |
+| context/ | README.md, hedefler.md, kararlar.md, kurallar-ve-sinirlar.md, proje-ozeti.md |
+| .streamlit/ | config.toml |
 
-Dosya isimleri zorunlu değildir. Projenin ihtiyacına göre `q4-plani.md`, `yeni-yil-hedefleri.md`, `hedef-kitle.md`, `ekip.md` veya başka bir dosya oluşturulabilir.
+Depodaki `src/run_search.py`, `src/visualize_results.py` ve varsa `context/kaynaklar/` içeriğini koruyun.
 
-Yeni bir bağlam dosyası eklendiğinde:
+`data/` (ürün görselleri, katalog, yüklenen sorgular ve arama çıktıları), `.venv/`, `.venv_windows/`, `__pycache__/`, `*.pyc`, `*.npy`, `*.npz`, `*.faiss`, model önbellekleri, `.env` ve `.streamlit/secrets.toml` yerelde kalır.
 
-1. Dosyaya açık ve anlaşılır bir ad ver.
-2. Dosyanın başında amacını belirt.
-3. Dosyayı bu haritaya ekle.
-4. Haritada ne içerdiğini ve hangi durumda okunacağını yaz.
-5. Dosya taşınır, yeniden adlandırılır, amacı değişir veya silinirse haritayı aynı işlemde güncelle.
+## Durum
 
-Bir dosyanın yalnızca içeriği güncellendiyse ve amacı değişmediyse haritayı değiştirmek gerekmez.
-
-## Haritalama ilkesi
-
-- `context/` içindeki her anlamlı bağlam dosyası bu ana haritadan doğrudan veya bir alt `README.md` üzerinden ulaşılabilir olmalıdır.
-- Ana haritada tek tek ham kaynaklar listelenmez; onların envanteri `kaynaklar/kaynak-indeksi.md` içinde tutulur.
-- Haritada bulunmayan dosyalar kalıcı proje bağlamının güvenilir bir parçası kabul edilmeden önce incelenmelidir.
-- Çelişkili veya eski bilgi fark edilirse sessizce değiştirilmemeli; kullanıcıya bildirilmelidir.
-
-## Güncelleme ilkesi
-
-- Kesinleşen kalıcı bilgiler ilgili mevcut dosyaya işlenir.
-- Geçici fikirler, reddedilmiş seçenekler ve doğrulanmamış varsayımlar kalıcı bağlama eklenmez.
-- Yeni dosya yalnızca mevcut dosyalardan hiçbirinin amacına uymuyorsa oluşturulur.
-- Bağlamın tamamı her görevde denetlenmez; kullanıcı “bağlamı denetle” dediğinde kapsamlı denetim yapılır.
-
+Ön testlerin başarılı olduğu bildirildi. Doku, şekil, desen ve segmentasyon, metin doğrulama, ayarlanabilir ağırlıklar ve kapsamlı başarı testleri ertelendi. [Proje bağlamı](context/README.md).

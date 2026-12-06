@@ -71,14 +71,14 @@ Bu dosya projenin ana ve kalıcı çalışma talimatlarını içerir. Claude Cod
 
 ## Projeye özel kalıcı talimatlar
 
-- Proje adı **FindSimilar**; görüntü işleme dersi için kıyafet ve ayakkabı görsellerinde benzer ürün arama motorudur.
+- Görünen proje adı **GiyBul** (eski adı FindSimilar); görüntü işleme dersi için kıyafet ve ayakkabı görsellerinde benzer ürün arama motorudur.
 - Geliştirme ortamları: Apple M2 MacBook, Python 3.11 ve `.venv`; Windows 11, Python 3.12.0 ve `.venv_windows`. Ortama uygun yorumlayıcıyı kullan.
 - Veri kümesi toplam **102.615 görsel** içerir: 52.591 kıyafet (DeepFashion In-Shop) ve 50.024 ayakkabı (UT Zappos50K).
 - Çalışan sistem **CLIP (512 boyutlu görsel vektörleri) + FAISS** kullanır. Önceden üretilmiş vektörler `data/embeddings/full/` altında, indeks `data/embeddings/full_index.faiss`, katalog `data/embeddings/full_catalog.csv` konumundadır.
 - Çalışan akış `src/run_search.py` ile başlar; `src/encode_query.py`, `src/search_faiss.py` ve `src/visualize_results.py` betiklerini **ayrı alt süreçlerde** sırayla çalıştırır. PyTorch/CLIP ve FAISS'i tek süreçte birleştirmek daha önce `segmentation fault` oluşturmuştur; bu mimariyi koru.
 - Kıyafet ve ayakkabı aramaları başarıyla test edilmiştir. Kullanıcı sorgu görselini katalog numarasıyla veya Tkinter dosya seçicisiyle seçebilir. Kategori filtresi eklenmesi kararlaştırılmamıştır; kapsam dışı sorgu kontrolü bundan ayrıdır.
 - Mevcut görselleri, 103 embedding parçasını, FAISS indeksini, kataloğu ve çalışan kodları silme veya gereksiz yere yeniden üretme.
-- Hibrit arama, Zero-Shot kapsam kontrolü ve düşük benzerlik uyarısı kullanıcı testlerinde çalıştı. Düşük ham CLIP skoru ret nedeni değildir; 0.65 deneysel uyarı eşiğidir. Sıradaki hedefler Streamlit web arayüzü, metinle arama ve görsel + metinle aramadır. Tamamlanmamış özellikleri tamamlanmış gösterme; deneysel skorları doğruluk oranı olarak sunma.
+- Hibrit arama, Zero-Shot kapsam kontrolü ve düşük benzerlik uyarısı kullanıcı testlerinde çalıştı. Düşük ham CLIP skoru ret nedeni değildir; 0.65 deneysel uyarı eşiğidir. Türkçe Streamlit arayüzünde görsel, Türkçe metin (MarianMT → CLIP) ve karma arama çalışır. Karma sorgu ağırlığı %35 görsel ve %65 metindir. Tamamlanmamış özellikleri tamamlanmış gösterme; deneysel skorları doğruluk oranı olarak sunma.
 - **Son teslim tarihi: 22 Aralık 2026.**
-- Kullanıcıyla Türkçe, kısa ve adım adım ilerle; her seferinde yalnızca sıradaki uygulanabilir adımı ver. Ana özellikleri önce geliştir; ayrıntılı kod anlatımını sunum öncesine bırak.
+- Kullanıcıyla Türkçe, kısa iletişim kur; ilişkili işleri birlikte ele al ve kullanıcı yönlendirmeden yeni geliştirme aşamasına geçme. Ana özellikleri önce geliştir; ayrıntılı kod anlatımını sunum öncesine bırak.
 - Ayrıntılar ve güncel kararlar için `context/README.md` üzerinden ilgili bağlam belgelerini kontrol et.
