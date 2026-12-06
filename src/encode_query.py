@@ -53,26 +53,42 @@ print("\n===== GORSEL DOGRULAMA =====")
 print("Kategori:", validation["label"])
 print(f"Guven skoru: {validation['confidence']:.4f}")
 
+# Web arayuzu kontrolu
+web_mode = "--web" in sys.argv[2:]
+allow_uncertain = "--allow-uncertain" in sys.argv[2:]
+
 if not validation["is_supported"]:
 
     if validation["confidence"] >= 0.70:
-        print("\nDesteklenmeyen gorsel turu!")
-        print("FindSimilar yalnizca kiyafet ve ayakkabi gorsellerini destekler.")
+
+        print("\nDesteklenmeyen görsel türü!")
+        print(
+            "FindSimilar yalnızca kıyafet ve "
+            "ayakkabı görsellerini destekler."
+        )
 
         sys.exit(2)
 
     else:
-        print("\nGorselin kategorisi kesin olarak belirlenemedi.")
 
-        choice = input(
-            "Yine de aramaya devam etmek ister misiniz? (e/h): "
-        ).strip().lower()
+        print("\nGörselin kategorisi kesin olarak belirlenemedi.")
 
-        if choice != "e":
-            sys.exit(2)
+        if web_mode:
+
+            if not allow_uncertain:
+                sys.exit(3)
+
+        else:
+
+            choice = input(
+                "Yine de aramaya devam etmek ister misiniz? (e/h): "
+            ).strip().lower()
+
+            if choice != "e":
+                sys.exit(2)
 
 else:
-    print("Gorsel dogrulamasi basarili.")
+    print("Görsel doğrulaması başarılı.")
 
 # Görseli aç
 with Image.open(image_path) as image:
