@@ -10,7 +10,9 @@ from color_similarity import (
     calculate_color_similarity
 )
 
-RESULTS_PATH = ROOT / "data" / "embeddings" / "search_results.json"
+from project_paths import QUERY_OUTPUT_DIR, catalog_image_path
+
+RESULTS_PATH = QUERY_OUTPUT_DIR / "search_results.json"
 
 # Önceki arama sonuçlarını oku
 with open(RESULTS_PATH, "r", encoding="utf-8") as f:
@@ -25,7 +27,7 @@ print("\n===== RENK BENZERLIGI TESTI =====\n")
 # Her ürünün renk benzerliğini hesapla
 for rank, product in enumerate(data["results"], start=1):
 
-    image_path = ROOT / product["image_path"]
+    image_path = catalog_image_path(product["image_path"])
 
     product_hist = extract_color_histogram(image_path)
 
@@ -34,8 +36,9 @@ for rank, product in enumerate(data["results"], start=1):
         product_hist
     )
 
+    clip_score = product.get("clip_score", product["score"])
     print(
         f"{rank}. Sonuc | "
-        f"CLIP: {product['score']:.3f} | "
+        f"CLIP: {clip_score:.3f} | "
         f"Renk: {color_score:.3f}"
     )
