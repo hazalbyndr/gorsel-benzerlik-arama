@@ -2,27 +2,27 @@
 
 Bu dosya GiyBul projesinin aktif hedeflerini, önceliklerini ve başarı ölçütlerini içerir.
 
-## 6 Aralık 2026 itibarıyla
-
-Streamlit, Türkçe metin ve karma arama temel işlevleri tamamlandı. Öncelik çalışan üç modu ve katalog altyapısını korumak. Kapsamlı başarı testleri, doku, şekil, desen, segmentasyon, metin doğrulama ve ayarlanabilir ağırlıklar ertelendi. Yeni aşama kullanıcının yönlendirmesiyle başlayacak.
-
 ## Aktif hedefler
 
 - Çalışır durumdaki CLIP + FAISS görsel benzerlik arama altyapısını korumak.
-- Kullanıcının kendi ürün görselini yükleyebileceği bir Türkçe Streamlit arayüzünü korumak.
+- Streamlit arayüzünde görsel yükleme ve sonuç gösterimini koruyup test etmek.
 - Kapsam dahilindeki sorgularda en yakın en fazla 10 sonucu ürün görseli, kategori ve benzerlik skoruyla göstermek; ürün adı yalnızca katalogda güvenilir biçimde mevcutsa sunmak.
-- Yalnızca metin ve görsel + metin arama modlarını korumak.
+- Türkçe metin ve görsel + metin modlarını gerçek katalog sorgularıyla doğrulamak.
 - Giyim ve ayakkabı çeşitliliğini korumak; kategori seçimi veya kategori filtresi eklememek.
 - Çok ürünlü fotoğrafta ilgilenilen ürünü elle seçme/kırpma özelliğini temel modlar tamamlandıktan sonra opsiyonel değerlendirmek.
 
 - Desteklenmeyen görselleri ve düşük benzerlikli geçerli sorguları ayrı ele almak; düşük benzerlikte sonuçları uyarıyla göstermeyi korumak.
 
-## İlk geliştirme sırası (tamamlanan ana modlar)
+## Öncelik sırası
 
-1. Streamlit ile görsel yükleme ve en fazla 10 sonuç gösterimi olan web arayüzünü oluşturmak; kapsam kontrolünü ve düşük benzerlik uyarısını arayüze taşımak.
-2. Metin aramasını çalışır hâle getirmek.
-3. Görsel + metin aramasını çalışır hâle getirmek.
-4. Ana işlevler tamamlandıktan sonra doku, şekil, desen, segmentasyon ve performans ayrıntılarını değerlendirmek; genel testleri, raporu ve sunumu hazırlamak.
+1. Görsel, metin ve görsel + metin akışlarını ortak katalogla doğrulamak.
+2. **Version5:** Ürün maskesi ve maskeli CIELAB renk çıkarımı uygulandı. Ölçüm kapsamı ve sınırlılıklar proje özetinde tutulur.
+3. **Version6:** LBP ve yönlü GLCM ile doku karşılaştırması, dış hat ve oran ile şekil karşılaştırması uygulandı. Bu ölçümler Version7 görsel aramasında adayları yeniden sıralamak için kullanılıyor.
+4. **Version7:** Görsel aramanın FAISS adayları CLIP, renk, doku ve şekil skorlarıyla yeniden sıralanır. Önceki sürümle karşılaştırma kapsamı proje özetinde tutulur.
+5. **Version8:** Karma arama, metin doğrulama, otomatik ürün türü, dinamik ağırlık, olumsuz ifadeler ve Türkçe moda sözlüğü tek sürümde uygulandı.
+6. Genel testleri, raporu ve sunumu hazırlamak.
+
+Bu sıra teknik bağımlılıklara göre önerilmiştir. Her önemli uygulama, kapsam onayından sonra yeni Masaüstü sürümünde yapılır.
 
 ## Mevcut teknik durum
 
@@ -48,7 +48,6 @@ Streamlit, Türkçe metin ve karma arama temel işlevleri tamamlandı. Öncelik 
 
 - Birinci geliştirici — MacBook: Apple M2, 16 GB RAM.
 - Python 3.11 ve `.venv`.
-- Yerel proje kökü: `/Users/hazal/Projeler/FindSimilar`.
 - İkinci geliştirici: Windows 11, Python 3.12.0, `.venv_windows`; proje kökünde `src/` kullanılır.
 
 ## Korunacak dosyalar

@@ -4,7 +4,7 @@ Bu dosya projenin ne olduğunu, neden var olduğunu, kapsamını ve mevcut durum
 
 ## Projenin adı
 
-**GiyBul** (eski adı FindSimilar)
+GiyBul. İlk geliştirme kaynağı GiyBul-Version2, ortak veri kaynağı orijinal FindSimilar klasörüdür.
 
 ## Kısa tanım
 
@@ -20,9 +20,9 @@ Görsel üzerinden benzer ürünleri bulmayı sağlayan bir sistem geliştirmek;
 - Kullanıcının yalnızca görsel, yalnızca metin veya görsel + metin kullanarak arama yapabileceği ve sonuçları görebileceği web arayüzü.
 - Görsel + metin sorgularında, örneğin yüklenen kırmızı tişörte biçimce benzeyen mavi ürünleri veri setinden bulmaya yönelik özellik odaklı arama.
 - Kullanıcının mevcut CLIP tabanlı benzerlik kodlarını koruyup önce inceleyerek adım adım geliştirmeye devam etme.
-- Sonuçlarda ürün görseli, benzerlik skoru, kategori ve katalogda güvenilir biçimde varsa ürün adının gösterilmesi.
+- Sonuçlarda ürün görseli, benzerlik skoru, ürün adı ve kategorisinin gösterilmesi.
 - Giyim için `Marqo/deepfashion-inshop`, ayakkabı için UT Zappos50K veri setlerinin kullanılması.
-- En yakın en fazla 10 ürünün seçilen arama modunun skoruna göre listelenmesi; kapsam dışı sorgularda kontrol, düşük benzerlikte uyarıyla sonuç gösterimi.
+- En yakın en fazla 10 ürünün azalan hibrit skor sırasıyla listelenmesi; kapsam dışı sorgularda kontrol, düşük benzerlikte uyarıyla sonuç gösterimi.
 - Kategori filtresi olmadan giyim ve ayakkabı ürünlerinin tamamında arama yapılması.
 - **Opsiyonel ek özellik (şimdilik zorunlu değil):** Kullanıcının çok ürünlü bir fotoğrafta ilgilendiği ürünü seçip yalnızca o ürüne benzer sonuçları araması. Üç temel arama modu çalışır hale getirildikten sonra, projenin ilerleyişine ve kalan zamana göre eklenip eklenmeyeceğine karar verilecek. İlk seçenek, ürünü kullanıcıya elle seçtirip görüntüyü kırpmaktır; otomatik nesne tespiti şu aşamada taahhüt edilmemiştir.
 
@@ -30,17 +30,53 @@ Görsel üzerinden benzer ürünleri bulmayı sağlayan bir sistem geliştirmek;
 
 - Kategoriye göre sonuç filtreleme özelliği.
 
-## 6 Aralık 2026 güncel durum
+## Mevcut durum
 
-- Türkçe Streamlit arayüzü üç arama modu sunar. Görsel aramada CLIP ve FAISS, CIELAB renk benzerliğiyle yeniden sıralama, görsel kapsam doğrulaması ve düşük benzerlik uyarısı kullanılır.
-- Türkçe metin MarianMT (`Helsinki-NLP/opus-mt-tr-en`) ile İngilizceye çevrilir. CLIP metin vektörü aynı FAISS kataloğunda aranır.
-- Karma aramada normalize edilmiş görsel ve metin vektörleri sırasıyla %35 ve %65 ağırlıkla birleştirilir. Birleşik vektör yeniden normalize edilip aranır. Görsel modundaki %75 CLIP / %25 renk yeniden sıralaması ayrı bir aşamadır.
-- Üst bölümde “GiyBul.”, “Aradığın tarz, bir arama uzağında.” ve “Görsel ve metin tabanlı kıyafet ve ayakkabı keşfi.” yer alır. Katalog görseli, arama yöntemi ve önerilen ürün sayaçları kaldırıldı.
-- Ön testlerin başarılı olduğu bildirildi. Doku, şekil, desen ve segmentasyon, metin doğrulama, ayarlanabilir karma ağırlıklar ve kapsamlı başarı testleri ertelendi. Kullanıcı yönlendirmeden yeni aşama başlamaz.
+### Version8 — akıllı arama
 
-## Önceki teknik durum
+Görsel + Metin modunda FAISS, görsel ve metin adaylarını birlikte toplar. Renk isteyen sorgularda katalog renk eşleşmesi ve gerektiğinde maskeli CIELAB paleti değerlendirilir. Kullanıcı yalnızca renk yazarsa görsel, renk ve şekil metinden daha ağır basar. Ürün türü tercihi arama puanına eklenir. Şekil hesabında düz arka plan yöntemi yetersiz kalırsa GrabCut da denenir. Metinli sorgularda Türkçe moda sözlüğü eşleşmeleri doğrudan CLIP metin girdisine aktarılır, kalan ifadeler için mevcut çeviri kullanılır. Kapsam dışı kelimeler ve güçlü CLIP kapsam denetimi uyarı üretir.
 
-**26 Kasım 2026 itibarıyla CLIP + FAISS tabanlı katalog ve harici görsel araması Windows ortamında çalıştırıldı.** Bu tarih terminal sürümünün doğrulamasını gösterir.
+“Siyah olmayan” gibi renk olumsuzlukları katalog renk etiketleriyle, etiket yoksa baskın CIELAB renkleriyle değerlendirilir. “Desensiz” için katalog açıklamasında düz renk kanıtı, “topuksuz” için katalogda düz ayakkabı sınıfı aranır. Katalog bilgisi sınırlı olduğunda bu koşullar uygun olabilecek bazı ürünleri eleyebilir.
+
+Görsel türü tahmini CLIP'in ayrıntılı ürün etiketlerini ve yakın katalog eşleşmelerini kullanır. 20 katalog örneğinde 14 etiket eşleşti, 5 örnekte sistem etiket vermedi ve 1 örnekte yanlış etiket verdi. Bu küçük örneklem dört ürün türünü kapsar.
+
+10 Aralık 2026'da 22 otomatik test geçti. Beyaz elbise ve “mor” sorgusunda ilk 10 sonucun tamamı mor tonlarında katalog etiketli elbiselerdi. Bunların dokuzu tek başına Purple, Lavender veya Mauve etiketliydi. Version7'de aynı sorguda karşılaştırma için seçilen tam mor etiketlerinden üçü vardı. İlk 10 Version8 sonucu içinde en az yedisinde silüet skoru hesaplandı. “Siyah olmayan elbise”, “desensiz elbise” ve “topuksuz ayakkabı” sorguları kendi koşullarından geçen 10'ar sonuç verdi. “Oversize fitilli kazak” 10 sonuç üretti. “Araba”, “telefon” ve “kablosuz fare” reddedildi. Bu ölçümler belirli sorgulara ve katalog etiketlerine dayanır.
+
+### Version7 — dört sinyalli görsel sıralama
+
+Görselle Ara modunda mevcut FAISS adayları CLIP, CIELAB renk, LBP/GLCM doku ve silüet şekil skorlarıyla yeniden sıralanır. Tüm sinyaller hesaplanabildiğinde deneysel ağırlıklar CLIP yüzde 67,5, renk yüzde 22,5, doku yüzde 5 ve şekil yüzde 5'tir. Kullanılamayan doku veya şekil ağırlığı önceki CLIP/renk taban skoruna döner. Renk, doku ve şekil aynı ürün maskesini kullanır. Kartların **Benzerlik detayları** bölümü hesaplanabilen bileşenleri gösterir. Önceki iki ürün karşılaştırma formu kullanıcı isteğiyle kaldırıldı.
+
+10 Aralık 2026 doğrulamasında 13 otomatik test geçti. Edge'de gerçek fotoğrafla 10 sonuç kartı, dört skor bileşeni ve karşılaştırma formunun kaldırıldığı doğrulandı. Version6 ve Version7 aynı CLIP vektörleriyle iki giysi ve iki ayakkabı sorgusunda 10'ar sonuç üretti. İlk 10'da 8–10 ortak ürün vardı. Katalog alt kategorisi eşleşmeleri sırayla 5→5, 6→5, 10→10 ve 10→10 oldu. İlk beşin görsel incelemesinde ayakkabı benzerliği korundu. İkinci giysi sorgusunda iki sürüm de benzer renkte şortları uzun pantolonun önünde gösterdi. FAISS ve yeniden sıralama adımı Version6'ya göre yaklaşık 0,1–0,5 saniye ek süre aldı. Bu ölçümler dört örnek sorguya aittir.
+
+### Version6 — doku ve şekil karşılaştırması
+
+Streamlit'teki **İki ürünü karşılaştır** bölümünde iki görselin ürün maskelerinden ayrı skorlar üretilebilir. Doku, iki ölçekte LBP ve üç uzaklıkta dört yönlü GLCM dağılım benzerliğinin ortalamasıdır. Şekil, normalize edilmiş silüet örtüşmesini en-boy oranıyla birleştirir. Aynalanmış görünüm de örtüşme hesabına katılır. Yetersiz maske veya doku alanında ilgili skor gösterilmez. Ölçü görseldeki göreli orandır. Hibrit arama sonuçlarına entegrasyon Version7 kapsamında değerlendirilir.
+
+10 Aralık 2026'da Version5 ve Version6 için toplam 10 otomatik test geçti. Düz, çizgili, ekose, örgü ve noktalı desen simülasyonlarında her tür kendi değiştirilmiş örneğine daha yakın çıktı. Bir katalog gömleğinin parlaklığı değiştirilince doku skoru 0,989, aynı gömlek düz bir gömlekle karşılaştırılınca 0,745 oldu. Örnek bot–bot şekil skoru 0,756, bot–loafer skoru 0,574 oldu. Edge doğrulamasında aynı katalog görseli iki alana yüklendiğinde iki skor da 1,00 çıktı ve mevcut metin araması 10 kart gösterdi. Bu gözlemler kontrollü örnekleri ve sınırlı katalog çiftlerini kapsar. Belirgin perspektif farkı, düşük çözünürlük ve hatalı maske skorları etkileyebilir.
+
+### Version5 — segmentasyon ve renk
+
+Görsel sorgu ve mevcut FAISS adaylarının CIELAB renk paleti ürün maskesiyle hesaplanır. Düz arka plan kenar rengiyle ayrılır, diğer sahnelerde sınırlı çözünürlükte GrabCut kullanılır. Maske dış sınırındaki küçük, ten rengine benzeyen parçalar, ürün merkezi korunarak ayıklanır. Adayın merkezindeki ürün boyutu, paletin merkezden mi maskenin daha geniş alanından mı alınacağını belirler. Güvenilmez maskede önceki merkez yöntemi devreye girer. Var olan yüzde 75 CLIP ve yüzde 25 renk ağırlıkları uygulandı. Maskeler arama sırasında bellekte hesaplanır.
+
+10 Aralık 2026 doğrulamasında beş otomatik örnek geçti. Düz ve geçişli arka plan, ten rengine yakın bej ürün, görünür ten, birden fazla giysi ve belirsiz maske durumları denendi. 36 giysi ve 36 ayakkabı katalog örneğinin her grubunda otomatik koşulları geçen 33 maske elde edildi. Bu sayı maskelerin sınırlı boyut ve merkez koşullarını karşıladığını gösterir. Örnek maskelerin görsel incelemesinde benzer renkte arka plan ve aynı karede birden çok giysi bulunan sahnelerde ayrım hataları görüldü.
+
+Version4 ile aynı CLIP sorgu vektörleri ve indeks kullanılarak iki giysi ve iki ayakkabı sorgusu karşılaştırıldı. Her iki sürüm dört sorguda da sıralı 10 sonuç verdi. İlk 10 sonuçta 4–8 ortak ürün vardı. Bir giysi sorgusunda birebir katalog renk etiketi eşleşmesi 7'den 4'e düştü, diğerinde 3 olarak kaldı. Görsel incelemede ilk sorgu iki sürümde de koyu pantolonlar getirdi. Katalog rengi, arama sonucunun görsel uygunluğunu değerlendirmek için kullanılan göstergelerden biridir. FAISS ve renk adımı bu küçük örneklemde Version4'te yaklaşık 2,2–2,7, Version5'te 2,2–4,2 saniye sürdü.
+
+### Version4 — tarayıcı doğrulaması
+
+10 Aralık 2026'da yerel Edge oturumunda üç arama modu gerçek ortak katalogla çalıştırıldı. Görsel, Türkçe metin ve görsel + Türkçe metin sorgularının her biri 10 sonuç kartı gösterdi. Bozuk görselde hata mesajı çıktı ve arama düğmesi kapalı kaldı. Mod değiştirilince önceki sonuçlar temizlendi. Kapsam dışı bir sebze görseli, gerçek CLIP doğrulamasında web akışının ret koduyla durdu. Düşük benzerlik uyarısının sonuç kartını koruduğu, sonuç gösterim işlevine kontrollü veri verilerek doğrulandı. Version4 için arama davranışında kod değişikliği gerekmedi.
+
+Yeni hedefler arasında segmentasyon, gürültüye dayanıklı renk analizi, LBP ve GLCM ile doku analizi, şekil karşılaştırması ve dört sinyalli yeniden sıralama bulunur. Uygulama kapsamı her önemli geliştirmeden önce ayrıca onaya sunulur.
+
+### Version3 — ortak veri
+
+GiyBul-Version3, Version2'deki Streamlit arayüzünü ve üç sorgu akışını ortak katalog ve indeksle kullanır. Uygulama ve terminal başlatma bilgileri proje kökündeki README'dedir. 10 Aralık 2026 taramasında katalogdaki 102.615 kayıttan 102.614 görsel yolu bulundu. Dosyası eksik olan bir ayakkabı kaydı katalogda korunur ve arama sonuçlarında atlanır.
+
+10 Aralık 2026 doğrulamasında uygulamanın arama işlevi gerçek ortak katalogla dört sorguda başarılı oldu. Giyim ve ayakkabı görselleri, Türkçe metin ve görsel + Türkçe metin ayrı ayrı denendi. Her sorgu 10 mevcut görsele skora göre sıralı biçimde ulaştı. 14 Python dosyası sözdizimi kontrolünden geçti. Streamlit üzerinden tarayıcı etkileşimi bu testlerin kapsamında doğrulanmadı.
+
+## FindSimilar geçmişi — Kasım 2026
+
+**26 Kasım 2026 itibarıyla CLIP + FAISS tabanlı katalog ve harici görsel araması Windows ortamında çalıştırıldı.** Web arayüzü, yalnızca metin ve görsel + metin arama modları henüz geliştirilmedi.
 
 - **Toplam katalog:** 102.615 görsel; 52.591 giyim (`Marqo/deepfashion-inshop`) ve 50.024 geçerli ayakkabı (UT Zappos50K).
 - **Görsel özellikleri:** CLIP `openai/clip-vit-base-patch32` ile 512 boyutlu, L2-normalize edilmiş vektörler. Önceden hesaplanmış özellikler `data/embeddings/full/` altında 103 parça halinde saklanıyor; yeniden çıkarılmaları gerekmiyor.
@@ -50,7 +86,7 @@ Görsel üzerinden benzer ürünleri bulmayı sağlayan bir sistem geliştirmek;
 - **Süreç ayrımı:** PyTorch/CLIP ve FAISS aynı Python sürecinde kullanıldığında karşılaşılan `segmentation fault` nedeniyle sorgu kodlama, arama ve görselleştirme `subprocess` üzerinden ayrı Python süreçlerinde yürütülüyor.
 - **Çıktılar:** `data/embeddings/query_vector.npy`, `data/embeddings/search_results.json`, `data/embeddings/search_results.png`. Sonuçlarda görsel ve benzerlik skoru bulunuyor; katalogdaki kategori/metadata alanları JSON'a aktarılıyor.
 - **Doğrulama:** Hem giyim hem ayakkabı sorguları başarıyla çalıştırıldı. Arama tüm katalogda yapılıyor; kategori seçimi veya kategori filtresi eklenmiyor.
-- **Güncel web sürümü:** Aşağıdaki 6 Aralık kaydına bakın.
+- **Sıradaki geliştirmeler:** Streamlit web arayüzü, ardından metin ve görsel + metin arama modları.
 - **Korunacak veriler:** Orijinal görseller, 103 özellik parçası, FAISS indeksi ve katalog dosyası silinmeyecek veya gereksiz yere yeniden oluşturulmayacak.
 
 ## 25 Kasım geliştirmeleri ve doğrulama durumu
@@ -67,19 +103,18 @@ Görsel üzerinden benzer ürünleri bulmayı sağlayan bir sistem geliştirmek;
 - `src/encode_query.py`: kapsam dışı en iyi etiket ve güven >= 0.70 ise çıkış kodu 2; daha düşük güvenle kapsam dışı etiket geldiğinde kullanıcıya devam sorusu. Desteklenen en iyi etiket doğrudan kabul edilir. `src/run_search.py` çıkış kodu 2'yi yakalayıp aramayı durdurur. Lahana ve araba reddedildi, ekoseli gömlek kabul edildi (kullanıcı bildirimi).
 - `src/search_faiss.py`: hibrit öncesinde adaylar arasındaki maksimum ham skor `best_clip_score`; 0.65 altında `low_similarity=True`. Sonuçlar elenmez. JSON'a iki alan eklenir. Uyarı: “Aradığınız ürüne yüksek benzerlik gösteren bir ürün bulunamadı. Kataloğumuzdaki en yakın ürünler aşağıda listelenmiştir.”
 - Uyarı, geçici 0.99 eşiği ile başarıyla test edildi; 0.65'e geri alınması istendi, geri alındığı ayrıca doğrulanmadı. 0.65 ve 0.70 kalibre edilmiş eşikler değildir. FAISS metrik tipi ayrıca doğrulanmadı.
-- 26 Kasım tarihli web entegrasyon notu. Arayüz ve Streamlit kurulumu o tarihte doğrulanmamıştı. Web entegrasyonunda terminal `input()` onayı yerine arayüz onayı kullanılmalı; reddedilen sorgunun önceki JSON/PNG çıktısını göstermemesi sağlanmalı. Sabit çıktı dosyaları nedeniyle eşzamanlı sorgular ayrıca ele alınmalı.
-- GitHub'da yalnız kod ve bağlam paylaşılacak; veri ve sanal ortamlar yerel kalacak. Bu bölümdeki test sonuçları o tarihteki kullanıcı bildirimlerine dayanır.
+- Web arayüzü henüz geliştirilmedi; Streamlit kurulumu da doğrulanmadı. Web entegrasyonunda terminal `input()` onayı yerine arayüz onayı kullanılmalı; reddedilen sorgunun önceki JSON/PNG çıktısını göstermemesi sağlanmalı. Sabit çıktı dosyaları nedeniyle eşzamanlı sorgular ayrıca ele alınmalı.
+- GitHub'da yalnız kod ve bağlam paylaşılacak; veri ve sanal ortamlar yerel kalacak. Güncel yerel kodlar ve GitHub durumu doğrudan incelenmedi; sonuçlar kullanıcı test bildirimlerine dayanır.
 
 ## Önemli konumlar
 
-- Yerel proje kökü (kullanıcının Mac'i): `/Users/hazal/Projeler/FindSimilar`
 - Giyim: `data/images/`, `data/metadata.csv`, indirme kodu `src/dataset.py`
 - Ayakkabı orijinal görselleri: `data/shoes/ut-zap50k-images/`
 - Ayakkabı orijinal metadata: `data/shoes/ut-zap50k-data/meta-data.csv` ve `image-path.mat`
 - Ayakkabı hazırlanan metadata: `data/shoes/metadata.csv`, hazırlama kodu `src/prepare_shoes.py`
 - Birinci geliştirici: Python 3.11 sanal ortamı `.venv`, Apple M2 / 16 GB RAM
 - İkinci geliştirici: Windows 11, Python 3.12.0, `.venv_windows`; ana `src/` klasörü. PyTorch, Transformers, FAISS-CPU, NumPy, Pillow, Matplotlib ve OpenCV kuruldu; Tkinter çalışıyor.
-- Not: Bu dosya yolları kullanıcının yerel bilgisayarına aittir.
+- Bu yollar Kasım 2026'daki FindSimilar çalışma düzenini belgeler. Güncel Windows sürümü için proje kökündeki README'ye bak.
 
 
 ## Mevcut aramayı çalıştırma
@@ -90,7 +125,7 @@ Proje kökünde sanal ortam etkinleştirildikten sonra:
 python src/run_search.py
 ```
 
-Program 1 ile katalogdan, 2 ile dosya seçme penceresinden görsel seçer; 0 ile çıkar. Web arayüzü için proje kökünde **python -m streamlit run app.py** çalıştırılır.
+Program 1 ile katalogdan, 2 ile dosya seçme penceresinden görsel seçer; 0 ile çıkar. Web arayüzü henüz yoktur.
 
 Windows üzerinde sanal ortamı ayrıca etkinleştirmeden proje kökünden:
 
@@ -100,4 +135,4 @@ Windows üzerinde sanal ortamı ayrıca etkinleştirmeden proje kökünden:
 .venv_windows\Scripts\python.exe -m py_compile src/search_faiss.py
 ```
 
-Renk testi, son arama çıktısını kullanır; hibrit entegrasyon sonrasında `score` artık hibrit skoru ifade edebileceğinden ham CLIP için `clip_score` alanı kullanılmalıdır (eski çıktılarda `score`). Bu test betiği güncellemesi henüz yapılmadı.
+Renk testi, son arama çıktısını kullanır; hibrit entegrasyon sonrasında `score` artık hibrit skoru ifade edebileceğinden ham CLIP için `clip_score` alanı kullanılmalıdır (eski çıktılarda `score`). Version5 test betiği `clip_score` alanını ve eski çıktılar için `score` alanını kullanır.
