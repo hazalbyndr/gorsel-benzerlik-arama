@@ -1,33 +1,44 @@
-# GiyBul
+# GiyBul Version8
 
-Eski adı FindSimilar olan Görüntü İşleme dersi projesi. Türkçe Streamlit arayüzünden giyim ve ayakkabı kataloğunda görselle, Türkçe tarifle veya ikisini birleştirerek arama yapılır.
+Giyim ve ayakkabı kataloğunda görselle, Türkçe metinle veya ikisini birleştirerek arama yapar.
 
-Türkçe tarif MarianMT ile İngilizceye çevrilir ve CLIP ile vektöre dönüştürülür. Karma sorguda %35 görsel ve %65 metin ağırlığı kullanılır. Görselle aramada renk benzerliği, görsel kapsam kontrolü ve düşük benzerlik uyarısı bulunur.
+## Çalıştırma
 
-## Yerel çalıştırma
+Python 3.12 ile bir sanal ortam oluştur ve requirements.txt içindeki paketleri kur. Mevcut çalışan Python ortamını da kullanabilirsin. PowerShell örneği:
 
-Sanal ortamı etkinleştirin ve proje kökünde çalıştırın.
+```powershell
+python -m venv .venv
+& .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+$env:GIYBUL_SHARED_ROOT = (Resolve-Path '..\FindSimilar').Path
+& .\.venv\Scripts\python.exe -m streamlit run app.py
+```
 
-    python -m pip install -r requirements.txt
-    python -m streamlit run app.py
+Ortak veri farklı bir yerdeyse GIYBUL_SHARED_ROOT değişkenine data klasörünü içeren proje kökünü ver. Katalog ve FAISS indeksi data/embeddings dizininden, katalog görselleri ortak proje köküne göre okunur. GitHub deposu kaynak kodu ve proje bağlamını içerir. Veri seti ve embedding dosyaları yerel ortak konumda tutulur. CLIP ve çeviri modellerinin yerel önbelleği yoksa ilk kullanımda model erişimi gerekir. Web aramasının geçici dosyaları sorguya özel bir dizindedir.
 
-Arama için `data/embeddings/full_catalog.csv`, `data/embeddings/full_index.faiss` ve katalog yollarıyla eşleşen ürün görselleri yerelde bulunmalıdır. İlk çalıştırmada model dosyaları indirilebilir. Terminal araması `python src/run_search.py` ile başlatılır.
+## Segmentasyon ve renk
 
-## GitHub main dalı
+Görselle aramada renk paleti, ürün maskesinin güvenilir olduğu alanlardan çıkarılır. Katalogdaki düz arka planlar kenar renklerinden ayrılır. Diğer sahnelerde GrabCut denenir. Maskenin merkezinde yeterli ürün alanı varsa renk hesabı merkeze odaklanır. Belirsiz maskelerde önceki merkez kırpımı kullanılır. Model üzerinde birden çok giysi ve düşük ürün/arka plan kontrastı maske kalitesini sınırlayabilir.
 
-Paketin içeriğini mevcut deponun köküne, klasör yollarını koruyarak uygulayın. ZIP dosyası aktarım içindir.
+```powershell
+& .\.venv\Scripts\python.exe tests/test_product_segmentation.py -v
+```
 
-| Konum | Paylaşılacak dosyalar |
-|---|---|
-| Kök | app.py, requirements.txt, README.md, AGENTS.md, CLAUDE.md, .gitignore |
-| src/ | encode_query.py, encode_text.py, text_translator.py, search_text.py, search_hybrid.py, color_similarity.py, image_validator.py, search_faiss.py |
-| context/ | README.md, hedefler.md, kararlar.md, kurallar-ve-sinirlar.md, proje-ozeti.md |
-| .streamlit/ | config.toml |
 
-Depodaki `src/run_search.py`, `src/visualize_results.py` ve varsa `context/kaynaklar/` içeriğini koruyun.
+## Görsel aramada benzerlik
 
-`data/` (ürün görselleri, katalog, yüklenen sorgular ve arama çıktıları), `.venv/`, `.venv_windows/`, `__pycache__/`, `*.pyc`, `*.npy`, `*.npz`, `*.faiss`, model önbellekleri, `.env` ve `.streamlit/secrets.toml` yerelde kalır.
+**Görselle Ara** modunda FAISS adayları CLIP, renk, doku ve şekil skorlarıyla yeniden sıralanır. Sonuç kartındaki **Benzerlik detayları**, hesaplanabilen bileşenleri gösterir. Segmentasyon doku veya şekil için yeterli ürün alanı bulamazsa ilgili ağırlık CLIP ve renk taban skoruna döner. Büyük veri ve embedding dosyalarına ortak konumdan erişilir.
 
-## Durum
+```powershell
+& .\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_product*.py' -v
+& .\.venv\Scripts\python.exe tests/test_image_ranking.py -v
+```
 
-Ön testlerin başarılı olduğu bildirildi. Doku, şekil, desen ve segmentasyon, metin doğrulama, ayarlanabilir ağırlıklar ve kapsamlı başarı testleri ertelendi. [Proje bağlamı](context/README.md).
+## Akıllı arama
+
+- **Görsel + Metin** modunda beyaz bir elbise yükleyip “mor” yazabilirsin. İstenen renk, görsel benzerlik ve ürünün şekli ayrı değerlendirilir. Ürün türü yeterli kanıt varsa görüntüden tahmin edilir.
+- **Metinle Ara** ve **Görsel + Metin** modları “siyah olmayan elbise”, “desensiz elbise”, “topuksuz ayakkabı” ve “oversize fitilli kazak” gibi ifadeleri destekler. Desen ve topuk koşullarında katalogdaki doğrulanabilir bilgiler kullanılır.
+- Kapsam dışı olduğu belirlenen metinlerde arama yerine uyarı gösterilir.
+
+```powershell
+& .\.venv\Scripts\python.exe tests/test_smart_search.py -v
+```
