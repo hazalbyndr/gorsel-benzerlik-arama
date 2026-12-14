@@ -7,13 +7,15 @@ import sys
 import json
 import hashlib
 import os
+from tempfile import TemporaryDirectory
+
+from src.query_intent import parse_query
+from src.project_paths import ROOT, catalog_image_path
 
 
 APP_NAME = "GiyBul"
 
-ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
-EMBEDDINGS = ROOT / "data" / "embeddings"
 UPLOAD_DIR = ROOT / "data" / "queries"
 
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
@@ -176,7 +178,7 @@ st.markdown("""
 # ARAMA MOTORU
 # ==========================================
 
-def run_script(filename, *args):
+def run_script(output_dir, filename, *args):
 
     return subprocess.run(
         [sys.executable, str(SRC / filename), *args],
@@ -188,7 +190,8 @@ def run_script(filename, *args):
         stdin=subprocess.DEVNULL,
         env={
             **os.environ,
-            "PYTHONIOENCODING": "utf-8"
+            "PYTHONIOENCODING": "utf-8",
+            "GIYBUL_QUERY_OUTPUT_DIR": str(output_dir)
         }
     )
 
@@ -208,6 +211,16 @@ def execute_search(
     allow_uncertain=False
 ):
 
+    with TemporaryDirectory(prefix="giybul-") as output_dir:
+        return execute_search_steps(
+            Path(output_dir), mode, image_path, text, allow_uncertain
+        )
+
+
+def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain):
+    if mode in {"text", "hybrid"} and parse_query(text).unsupported:
+        return {"status": "unsupported_text"}
+
     try:
 
         # Gorsel embedding
@@ -219,7 +232,7 @@ def execute_search(
                 args.append("--allow-uncertain")
 
             result = run_script(
-                "encode_query.py", *args
+                output_dir, "encode_query.py", *args
             )
 
             if result.returncode == 2:
@@ -235,8 +248,11 @@ def execute_search(
         if mode in ["text", "hybrid"]:
 
             result = run_script(
-                "encode_text.py", text
+                output_dir, "encode_text.py", text
             )
+
+            if result.returncode == 4:
+                return {"status": "unsupported_text"}
 
             if result.returncode != 0:
                 return error_response(result)
@@ -245,7 +261,7 @@ def execute_search(
         if mode == "image":
 
             result = run_script(
-                "search_faiss.py",
+                output_dir, "search_faiss.py",
                 str(image_path)
             )
 
@@ -253,19 +269,19 @@ def execute_search(
 
         elif mode == "text":
 
-            result = run_script("search_text.py")
+            result = run_script(output_dir, "search_text.py", text)
             filename = "text_search_results.json"
 
         else:
 
-            result = run_script("search_hybrid.py")
+            result = run_script(output_dir, "search_hybrid.py", str(image_path), text)
             filename = "hybrid_search_results.json"
 
         if result.returncode != 0:
             return error_response(result)
 
         with open(
-            EMBEDDINGS / filename,
+            output_dir / filename,
             "r",
             encoding="utf-8"
         ) as f:
@@ -315,6 +331,8 @@ def render_results(data, mode):
     )
 
     st.header("Senin için seçtiklerimiz")
+    if data.get("detected_kind"):
+        st.caption(f"Görselden tahmin edilen ürün türü · {data['detected_kind']}")
 
     if data.get("low_similarity", False):
 
@@ -349,7 +367,7 @@ def render_results(data, mode):
                 with st.container(border=True):
 
                     product_path = (
-                        ROOT / product["image_path"]
+                        catalog_image_path(product["image_path"])
                     )
 
                     try:
@@ -377,23 +395,21 @@ def render_results(data, mode):
                         f"Benzerlik skoru: {score:.3f}"
                     )
 
-                    if mode == "image":
+                    if mode in {"image", "hybrid"}:
 
                         with st.expander("Benzerlik detayları"):
 
-                            if "clip_score" in product:
-
-                                st.write(
-                                    "CLIP: "
-                                    f"{product['clip_score']:.3f}"
-                                )
-
-                            if "color_score" in product:
-
-                                st.write(
-                                    "Renk: "
-                                    f"{product['color_score']:.3f}"
-                                )
+                            for key, label in (
+                                ("clip_score", "CLIP"),
+                                ("text_score", "Metin"),
+                                ("image_score", "Görsel"),
+                                ("color_score", "Renk"),
+                                ("texture_score", "Doku"),
+                                ("shape_score", "Şekil"),
+                            ):
+                                value = product.get(key)
+                                if value is not None:
+                                    st.write(f"{label} {value:.3f}")
 
 
 # ==========================================
@@ -593,7 +609,11 @@ if response:
 
     status = response["status"]
 
-    if status == "unsupported":
+    if status == "unsupported_text":
+        st.warning("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler. Bir ürün türü, renk veya stil yazabilirsin.")
+
+    elif status == "unsupported":
+
 
         st.error(
             f"{APP_NAME} yalnızca kıyafet ve ayakkabı "
