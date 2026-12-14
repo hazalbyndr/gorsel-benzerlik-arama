@@ -6,10 +6,10 @@ import matplotlib.pyplot as plt
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-EMBEDDINGS = ROOT / "data" / "embeddings"
+from project_paths import QUERY_OUTPUT_DIR, catalog_image_path
 
-RESULTS_PATH = EMBEDDINGS / "search_results.json"
-OUTPUT_PATH = EMBEDDINGS / "search_results.png"
+RESULTS_PATH = QUERY_OUTPUT_DIR / "search_results.json"
+OUTPUT_PATH = QUERY_OUTPUT_DIR / "search_results.png"
 
 # Arama sonuçlarını yükle
 with open(RESULTS_PATH, "r", encoding="utf-8") as f:
@@ -42,7 +42,7 @@ for i, product in enumerate(results[:10], start=1):
     image_path = Path(product["image_path"])
 
     if not image_path.is_absolute():
-        image_path = ROOT / image_path
+        image_path = catalog_image_path(image_path)
 
     with Image.open(image_path) as image:
         axes[i].imshow(image.convert("RGB"))
