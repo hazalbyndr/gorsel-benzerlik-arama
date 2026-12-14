@@ -1,6 +1,6 @@
 # Proje Bağlamı Haritası
 
-GiyBul (eski FindSimilar) için bu dosya `context/` klasörünün ana haritasıdır. Proje bağlamını tek başına tekrar etmez; hangi bilginin nerede olduğunu ve ne zaman okunacağını gösterir.
+Bu dosya `context/` klasörünün ana haritasıdır. Proje bağlamını tek başına tekrar etmez; hangi bilginin nerede olduğunu ve ne zaman okunacağını gösterir.
 
 ## Okuma düzeni
 
