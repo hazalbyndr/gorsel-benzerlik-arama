@@ -1,5 +1,7 @@
 
 from pathlib import Path
+import json
+from hashlib import sha256
 import sys
 
 import numpy as np
@@ -10,12 +12,34 @@ from transformers import CLIPModel, CLIPProcessor
 from image_validator import validate_image
 
 # Proje yolları
-ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = ROOT / "data"
-EMBEDDINGS_DIR = DATA_DIR / "embeddings"
+from project_paths import ROOT, QUERY_OUTPUT_DIR, TYPE_EVIDENCE_PATH
 
 # CLIP modeli
 MODEL_NAME = "openai/clip-vit-base-patch32"
+
+TYPE_PROMPTS = {
+    "dress": "a dress", "sweater": "a knitted pullover sweater",
+    "trousers": "a pair of trousers or jeans", "boots": "a pair of boots",
+    "t-shirt": "a t-shirt", "shirt": "a buttoned shirt", "blouse": "a blouse",
+    "skirt": "a skirt", "jacket": "a jacket or coat", "sneakers": "a pair of sneakers",
+    "sandals": "a pair of sandals", "flats": "a pair of flat shoes", "heels": "a pair of high heels",
+    "loafers": "a pair of loafers", "shorts": "a pair of shorts", "cardigan": "a cardigan",
+    "sweatshirt": "a sweatshirt", "jumpsuit": "a jumpsuit", "leggings": "a pair of leggings",
+}
+
+
+def type_similarities(model, processor, features):
+    labels = list(TYPE_PROMPTS.values())
+    prompts = [f"a product photo of {label}" for label in labels]
+    prompts += [f"a photo of {label}" for label in labels]
+    inputs = processor(text=prompts, return_tensors="pt", padding=True)
+    with torch.inference_mode():
+        text = model.text_model(input_ids=inputs["input_ids"], attention_mask=inputs["attention_mask"])
+        vectors = F.normalize(model.text_projection(text.pooler_output), dim=-1)
+        combined = F.normalize(vectors[:len(labels)] + vectors[len(labels):], dim=-1)
+        scores = (combined @ features[0]).tolist()
+    return dict(zip(TYPE_PROMPTS, scores))
+
 
 # Terminalden görsel yolunu al
 query_path = (
@@ -119,11 +143,16 @@ features = F.normalize(features, p=2, dim=-1)
 query_vector = features.cpu().numpy().astype(np.float32)
 
 # Kaydet
-EMBEDDINGS_DIR.mkdir(parents=True, exist_ok=True)
+QUERY_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-output_path = EMBEDDINGS_DIR / "query_vector.npy"
+output_path = QUERY_OUTPUT_DIR / "query_vector.npy"
 
+scores = type_similarities(model, processor, features)
 np.save(output_path, query_vector)
+TYPE_EVIDENCE_PATH.write_text(
+    json.dumps({"vector_sha256": sha256(output_path.read_bytes()).hexdigest(), "scores": scores}),
+    encoding="utf-8",
+)
 
 print("\nSorgu vektörü başarıyla kaydedildi!")
 print("Vektör boyutu:", query_vector.shape)

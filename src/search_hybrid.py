@@ -1,21 +1,22 @@
+import sys
+from pathlib import Path
+
 import numpy as np
 
-from pathlib import Path
 from search_text import search_text
 
 
-ROOT = Path(__file__).resolve().parent.parent
-EMBEDDINGS_DIR = ROOT / "data" / "embeddings"
+from project_paths import QUERY_OUTPUT_DIR
 
-IMAGE_VECTOR_PATH = EMBEDDINGS_DIR / "query_vector.npy"
-TEXT_VECTOR_PATH = EMBEDDINGS_DIR / "text_query_vector.npy"
+IMAGE_VECTOR_PATH = QUERY_OUTPUT_DIR / "query_vector.npy"
+TEXT_VECTOR_PATH = QUERY_OUTPUT_DIR / "text_query_vector.npy"
 
 HYBRID_VECTOR_PATH = (
-    EMBEDDINGS_DIR / "hybrid_query_vector.npy"
+    QUERY_OUTPUT_DIR / "hybrid_query_vector.npy"
 )
 
 RESULTS_PATH = (
-    EMBEDDINGS_DIR / "hybrid_search_results.json"
+    QUERY_OUTPUT_DIR / "hybrid_search_results.json"
 )
 
 IMAGE_WEIGHT = 0.35
@@ -76,6 +77,16 @@ def create_hybrid_vector():
 
 
 if __name__ == "__main__":
+    if len(sys.argv) >= 3:
+        search_text(
+            query_path=TEXT_VECTOR_PATH,
+            results_path=RESULTS_PATH,
+            search_mode="hybrid",
+            text=" ".join(sys.argv[2:]),
+            image_path=Path(sys.argv[1]).resolve(),
+            visual_vector=normalize(np.load(IMAGE_VECTOR_PATH).astype(np.float32)).reshape(1, -1),
+        )
+        sys.exit(0)
 
     create_hybrid_vector()
 

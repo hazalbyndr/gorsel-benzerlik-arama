@@ -1,0 +1,151 @@
+import cv2
+import faiss
+import numpy as np
+from PIL import Image
+
+from color_similarity import calculate_color_similarity
+from fashion_catalog import (
+    catalog_colors, color_affinity, matches_constraints, matches_kind, palette_colors, infer_kind, product_kind,
+)
+from image_ranking import read_features
+from product_comparison import compare_shapes
+from project_paths import catalog_image_path
+
+
+TOP_K = 10
+VISUAL_BUDGET = 70
+CATALOG_BUDGET = 2500
+
+
+def cosine(index, score):
+    if index.metric_type == faiss.METRIC_INNER_PRODUCT:
+        return float(score)
+    if index.metric_type == faiss.METRIC_L2:
+        return 1.0 - float(score) / 2.0
+    raise ValueError("Desteklenmeyen FAISS metrigi.")
+
+
+def nearest(index, vector, size):
+    scores, indices = index.search(vector, min(index.ntotal, size))
+    return [(int(i), cosine(index, score)) for score, i in zip(scores[0], indices[0]) if i >= 0]
+
+
+def query_weights(intent, has_image):
+    if not has_image:
+        return {"text": 0.75, "color": 0.25} if intent.colors else {"text": 1.0}
+    if intent.only_color:
+        return {"image": 0.42, "text": 0.10, "shape": 0.18, "color": 0.30}
+    if intent.colors:
+        return {"image": 0.26, "text": 0.39, "shape": 0.12, "color": 0.23}
+    if intent.excluded_colors:
+        return {"image": 0.43, "text": 0.42, "shape": 0.15}
+    return {"image": 0.30, "text": 0.49, "shape": 0.15, "color": 0.06}
+
+
+def combine(scores, weights, type_match):
+    available = [(scores[name], weight) for name, weight in weights.items() if scores.get(name) is not None]
+    score = sum(value * weight for value, weight in available) / sum(weight for _, weight in available)
+    return (score + 0.15 * type_match) / 1.15 if type_match is not None else score
+
+
+def candidate_pool(index, products, text_vector, visual_vector, intent, target, weights):
+    positions = {position for position, _ in nearest(index, text_vector, 240)}
+    if visual_vector is not None:
+        positions.update(position for position, _ in nearest(index, visual_vector, 140))
+        mixed = weights["image"] * visual_vector + weights["text"] * text_vector
+        faiss.normalize_L2(mixed)
+        positions.update(position for position, _ in nearest(index, mixed, 200))
+
+    if intent.colors or intent.plain or intent.flat:
+        matches = []
+        for i, product in enumerate(products):
+            if target and not matches_kind(product, target):
+                continue
+            if not matches_constraints(product, intent):
+                continue
+            if intent.colors and not catalog_colors(product.get("color")).intersection(intent.colors):
+                continue
+            matches.append(i)
+        if len(matches) > CATALOG_BUDGET:
+            matches = [matches[i * len(matches) // CATALOG_BUDGET] for i in range(CATALOG_BUDGET)]
+        positions.update(matches)
+    return sorted(positions)
+
+
+def rank_query(index, products, text_vector, intent, *, image_path=None, visual_vector=None):
+    cv2.setNumThreads(1)
+    weights = query_weights(intent, visual_vector is not None)
+    inferred = infer_kind(products, nearest(index, visual_vector, 16)) if visual_vector is not None else ""
+    target = intent.kinds or ((inferred,) if inferred else ())
+    positions = candidate_pool(index, products, text_vector, visual_vector, intent, target, weights)
+    if not positions:
+        return [], inferred
+
+    embeddings = index.reconstruct_batch(np.asarray(positions, dtype=np.int64))
+    text_scores = embeddings @ text_vector[0]
+    visual_scores = embeddings @ visual_vector[0] if visual_vector is not None else [None] * len(positions)
+    scored = []
+    for position, semantic, visual in zip(positions, text_scores, visual_scores):
+        product = products[position]
+        if not matches_constraints(product, intent):
+            continue
+        labels = catalog_colors(product.get("color"))
+        type_match = matches_kind(product, target) if target else None
+        scores = {
+            "text": float(semantic),
+            "image": float(visual) if visual is not None else None,
+            "color": float(bool(labels.intersection(intent.colors))) if labels and intent.colors else None,
+        }
+        scored.append((combine(scores, weights, type_match), product, labels, type_match, scores))
+
+    scored.sort(key=lambda item: item[0], reverse=True)
+    query_color, query_shape = None, None
+    if image_path is not None:
+        query_color, _, query_shape = read_features(image_path, describe=True, include_texture=False, retry_mask=True)
+
+    results = []
+    for _, product, labels, type_match, scores in scored:
+        if len(results) == VISUAL_BUDGET:
+            break
+        path = catalog_image_path(product["image_path"])
+        if not path.is_file() or (image_path is not None and path.resolve() == image_path):
+            continue
+        need_palette = (
+            (not labels and (intent.colors or intent.excluded_colors))
+            or (query_color is not None and "color" in weights and not intent.colors)
+        )
+        if need_palette or query_shape is not None:
+            try:
+                color, _, shape = read_features(
+                    path, describe=query_shape is not None, include_texture=False, retry_mask=query_shape is not None
+                )
+            except (OSError, Image.DecompressionBombError):
+                continue
+            if intent.excluded_colors and not labels:
+                estimated = palette_colors(color)
+                if not estimated or estimated.intersection(intent.excluded_colors):
+                    continue
+            if intent.colors and not labels:
+                scores["color"] = color_affinity(color, intent.colors)
+            elif query_color is not None and not intent.colors and "color" in weights:
+                scores["color"] = calculate_color_similarity(query_color, color)
+            scores["shape"] = compare_shapes(query_shape, shape)
+
+        results.append({
+            "image_path": product["image_path"],
+            "category": product["category"],
+            "subcategory": product["subcategory"],
+            "product_kind": product_kind(product),
+            "catalog_color": product.get("color", ""),
+            "score": combine(scores, weights, type_match),
+            "text_score": scores["text"],
+            "image_score": scores["image"],
+            "color_score": scores["color"],
+            "shape_score": scores.get("shape"),
+        })
+
+    results.sort(key=lambda item: item["score"], reverse=True)
+    results = results[:TOP_K]
+    for rank, result in enumerate(results, 1):
+        result["rank"] = rank
+    return results, inferred

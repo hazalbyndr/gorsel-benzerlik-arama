@@ -2,20 +2,34 @@ import sys
 import torch
 import numpy as np
 
-from pathlib import Path
 from functools import lru_cache
 from transformers import CLIPTokenizer, CLIPTextModelWithProjection
 
 from text_translator import translate_text
+from query_intent import parse_query
 
 
 MODEL_NAME = "openai/clip-vit-base-patch32"
 
-ROOT = Path(__file__).resolve().parent.parent
+from project_paths import QUERY_OUTPUT_DIR
 
-OUTPUT_PATH = (
-    ROOT / "data" / "embeddings" / "text_query_vector.npy"
+OUTPUT_PATH = QUERY_OUTPUT_DIR / "text_query_vector.npy"
+
+
+FASHION_PROMPTS = (
+    "a piece of clothing", "a fashion outfit", "a pair of shoes", "a garment fabric",
+    "a dress", "a pair of boots", "a shirt",
 )
+OTHER_PROMPTS = (
+    "a vehicle", "a smartphone", "an electronic device", "a kitchen appliance", "a piece of furniture",
+    "a toy", "food or a drink", "an animal", "a musical instrument", "a book", "a power tool",
+    "a coffee cup", "a frying pan", "a microscope", "wallpaper", "a lamp",
+)
+
+
+class UnsupportedText(ValueError):
+    pass
+
 
 
 @lru_cache(maxsize=1)
@@ -34,8 +48,15 @@ def load_clip_model():
 
 def encode_text(text):
 
-    # Turkceden Ingilizceye ceviri
-    translated_text = translate_text(text)
+    intent = parse_query(text)
+    if intent.unsupported:
+        raise UnsupportedText(intent.unsupported)
+    terms = list(intent.english_terms)
+    if intent.remainder:
+        terms.append(translate_text(intent.remainder))
+    translated_text = " ".join(terms) or "clothing or footwear"
+    if not intent.kinds and (intent.colors or intent.modifiers) and not intent.remainder:
+        translated_text += " clothing or footwear"
 
     print("Türkçe sorgu:", text)
     print("İngilizce sorgu:", translated_text)
@@ -43,8 +64,10 @@ def encode_text(text):
     tokenizer, model = load_clip_model()
 
     # Metni modele hazirla
+    check_scope = bool(intent.remainder and not intent.kinds and not intent.modifiers)
+    prompts = [translated_text, *FASHION_PROMPTS, *OTHER_PROMPTS] if check_scope else [translated_text]
     inputs = tokenizer(
-        translated_text,
+        prompts,
         return_tensors="pt",
         padding=True,
         truncation=True,
@@ -64,9 +87,17 @@ def encode_text(text):
             keepdim=True
         )
 
-    vector = features.cpu().numpy().astype(np.float32)
+    if check_scope:
+        scores = features[1:] @ features[0]
+        fashion = float(scores[:len(FASHION_PROMPTS)].max())
+        other = float(scores[len(FASHION_PROMPTS):].max())
+        if other >= 0.80 and other - fashion >= 0.05:
+            raise UnsupportedText(translated_text)
+
+    vector = features[:1].cpu().numpy().astype(np.float32)
 
     # Embedding dosyasini kaydet
+    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     np.save(OUTPUT_PATH, vector)
 
     print("Vektör boyutu:", vector.shape)
@@ -87,4 +118,8 @@ if __name__ == "__main__":
         print("Arama metni boş olamaz.")
         sys.exit(1)
 
-    encode_text(text)
+    try:
+        encode_text(text)
+    except UnsupportedText:
+        print("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler.")
+        sys.exit(4)

@@ -4,28 +4,23 @@ import csv
 import json
 import sys
 
+import cv2
 import faiss
 import numpy as np
 
-from color_similarity import (
-    extract_color_histogram,
-    calculate_color_similarity
-)
+from image_ranking import rerank_images
+from fashion_catalog import infer_kind
+from query_intent import KINDS
 
 # Proje yolları
-ROOT = Path(__file__).resolve().parent.parent
-EMBEDDINGS = ROOT / "data" / "embeddings"
+from project_paths import ROOT, CATALOG_PATH, INDEX_PATH, QUERY_OUTPUT_DIR, catalog_image_path
 
-INDEX_PATH = EMBEDDINGS / "full_index.faiss"
-CATALOG_PATH = EMBEDDINGS / "full_catalog.csv"
-QUERY_PATH = EMBEDDINGS / "query_vector.npy"
-RESULTS_PATH = EMBEDDINGS / "search_results.json"
+QUERY_PATH = QUERY_OUTPUT_DIR / "query_vector.npy"
+RESULTS_PATH = QUERY_OUTPUT_DIR / "search_results.json"
 
 TOP_K = 10
 CANDIDATE_K = 100
 
-CLIP_WEIGHT = 0.75
-COLOR_WEIGHT = 0.25
 LOW_SIMILARITY_THRESHOLD = 0.65
 
 # Sorgu görselinin yolu (varsa)
@@ -74,10 +69,9 @@ for score, idx in zip(scores[0], indices[0]):
         continue
 
     product = products[int(idx)]
-    product_path = Path(product["image_path"])
-
-    if not product_path.is_absolute():
-        product_path = ROOT / product_path
+    product_path = catalog_image_path(product["image_path"])
+    if not product_path.is_file():
+        continue
 
     # Sorgu görselinin kendisini atla
     if query_image is not None:
@@ -114,37 +108,14 @@ if low_similarity:
         "bir ürün bulunamadı. Kataloğumuzdaki en yakın "
         "ürünler aşağıda listelenmiştir."
     )
-# Renk analizi ve hibrit yeniden siralama
+# FAISS adaylarını dört benzerlik sinyaliyle yeniden sırala.
 if query_image is not None:
+    # Keep small candidate masks from incurring thread-pool overhead.
+    cv2.setNumThreads(1)
+    results = rerank_images(query_image, results)
 
-    query_hist = extract_color_histogram(query_image)
-
-    for product in results:
-
-        image_path = ROOT / product["image_path"]
-
-        product_hist = extract_color_histogram(image_path)
-
-        color_score = calculate_color_similarity(
-            query_hist,
-            product_hist
-        )
-
-        clip_score = product["score"]
-
-        hybrid_score = (
-            CLIP_WEIGHT * clip_score
-            + COLOR_WEIGHT * color_score
-        )
-
-        product["clip_score"] = clip_score
-        product["color_score"] = color_score
-        product["score"] = hybrid_score
-
-    results.sort(
-        key=lambda product: product["score"],
-        reverse=True
-    )
+image_hits = [(int(idx), float(score)) for idx, score in zip(indices[0], scores[0]) if idx >= 0]
+detected_kind = infer_kind(products, image_hits)
 
 # En benzer 10 urunu sec
 results = results[:TOP_K]
@@ -152,6 +123,7 @@ results = results[:TOP_K]
 # JSON dosyasına kaydet
 output = {
     "query_path": str(query_image) if query_image else "",
+    "detected_kind": KINDS[detected_kind][0] if detected_kind else None,
     "best_clip_score": best_clip_score,
     "low_similarity": low_similarity,
     "results": results

@@ -10,7 +10,7 @@ from tkinter import filedialog
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 
-CATALOG_PATH = ROOT / "data" / "embeddings" / "full_catalog.csv"
+from project_paths import CATALOG_PATH, catalog_image_path
 
 
 def run_script(filename, *args):
@@ -77,7 +77,7 @@ def main():
         image_path = Path(product["image_path"])
 
         if not image_path.is_absolute():
-            image_path = ROOT / image_path
+            image_path = catalog_image_path(image_path)
 
         image_path = image_path.resolve()
 
