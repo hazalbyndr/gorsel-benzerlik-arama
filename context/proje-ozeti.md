@@ -8,7 +8,7 @@ GiyBul. İlk geliştirme kaynağı GiyBul-Version2, ortak veri kaynağı orijina
 
 ## Kısa tanım
 
-Kullanıcının yüklediği ürün görseline, yazdığı metin açıklamasına veya görsel ve metni birlikte kullanarak yaptığı sorguya uygun ürünleri, bir ürün görsel veri setinde arayan CLIP tabanlı web arayüzlü bir görsel benzerlik arama motoru. Giyim ve ayakkabı ürün gruplarını ve bunların alt kategorilerini kapsar. Çanta kategorisi kapsamdan çıkarılmıştır. Arama, ürünün birebir aynısını doğrulamaktan ziyade görsel açıdan benzer ürünleri bulmaya odaklanır.
+Kullanıcının yüklediği ürün görseline, yazdığı metin açıklamasına veya görsel ve metni birlikte kullanarak yaptığı sorguya uygun ürünleri, bir ürün görsel veri setinde arayan FashionCLIP tabanlı (kapsam doğrulaması CLIP ile) web arayüzlü bir görsel benzerlik arama motoru. Giyim ve ayakkabı ürün gruplarını ve bunların alt kategorilerini kapsar. Çanta kategorisi kapsamdan çıkarılmıştır. Arama, ürünün birebir aynısını doğrulamaktan ziyade görsel açıdan benzer ürünleri bulmaya odaklanır.
 
 ## Ana amaç
 
@@ -31,6 +31,12 @@ Görsel üzerinden benzer ürünleri bulmayı sağlayan bir sistem geliştirmek;
 - Kategoriye göre sonuç filtreleme özelliği.
 
 ## Mevcut durum
+
+### Ana arama modeli: FashionCLIP (16 Aralık 2026)
+
+Görsel, metin ve görsel + metin aramaları FashionCLIP ve kendi indeksiyle (`data/embeddings/fashionclip/`, 102.612 görsel) çalışır. Kıyafet/ayakkabı doğrulaması ve ürün türü tahmini CLIP'te kalır. Ayar `src/model_config.py` dosyasındadır; `GIYBUL_SEARCH_MODEL=clip` eski sisteme döner. Bölütleme, renk analizi, görünüş filtresi ve yeniden sıralama değişmedi. Arayüz bu değişiklikte yeniden tasarlanmadı. Ayrıntı ve ölçümler: `eval/results/integration/RAPOR.md`.
+
+Bilinen açık sorunlar: ayakkabılarda renk etiketi olmadığı için renkli ayakkabı aramaları giyim getirebiliyor; hibrit aramada renk uyumu zayıf.
 
 ### Version8 — akıllı arama
 
@@ -76,6 +82,8 @@ GiyBul-Version3, Version2'deki Streamlit arayüzünü ve üç sorgu akışını 
 
 ## FindSimilar geçmişi — Kasım 2026
 
+> Bu başlıktan sonraki bölümler tarihsel kayıttır; güncel durum yukarıdaki "Mevcut durum" bölümündedir.
+
 **26 Kasım 2026 itibarıyla CLIP + FAISS tabanlı katalog ve harici görsel araması Windows ortamında çalıştırıldı.** Web arayüzü, yalnızca metin ve görsel + metin arama modları henüz geliştirilmedi.
 
 - **Toplam katalog:** 102.615 görsel; 52.591 giyim (`Marqo/deepfashion-inshop`) ve 50.024 geçerli ayakkabı (UT Zappos50K).
@@ -119,20 +127,10 @@ GiyBul-Version3, Version2'deki Streamlit arayüzünü ve üç sorgu akışını 
 
 ## Mevcut aramayı çalıştırma
 
-Proje kökünde sanal ortam etkinleştirildikten sonra:
+Web arayüzü, proje kökünde:
 
 ```bash
-python src/run_search.py
+.venv/bin/python -m streamlit run app.py
 ```
 
-Program 1 ile katalogdan, 2 ile dosya seçme penceresinden görsel seçer; 0 ile çıkar. Web arayüzü henüz yoktur.
-
-Windows üzerinde sanal ortamı ayrıca etkinleştirmeden proje kökünden:
-
-```cmd
-.venv_windows\Scripts\python.exe src/run_search.py
-.venv_windows\Scripts\python.exe tests/test_color_similarity.py
-.venv_windows\Scripts\python.exe -m py_compile src/search_faiss.py
-```
-
-Renk testi, son arama çıktısını kullanır; hibrit entegrasyon sonrasında `score` artık hibrit skoru ifade edebileceğinden ham CLIP için `clip_score` alanı kullanılmalıdır (eski çıktılarda `score`). Version5 test betiği `clip_score` alanını ve eski çıktılar için `score` alanını kullanır.
+Eski CLIP sistemiyle: `GIYBUL_SEARCH_MODEL=clip .venv/bin/python -m streamlit run app.py`. Terminal akışı: `python src/run_search.py`. Windows komutları kök `README.md` dosyasındadır.

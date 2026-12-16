@@ -1,3 +1,5 @@
+import os
+
 import cv2
 import faiss
 import numpy as np
@@ -9,11 +11,15 @@ from fashion_catalog import (
 )
 from image_ranking import read_features
 from product_comparison import compare_shapes
+from product_views import prefer_front_views
 from project_paths import catalog_image_path
 
 
 TOP_K = 10
-VISUAL_BUDGET = 70
+# DENEME: GIYBUL_PIXEL_COLOR=1 ile renk puani katalog etiketine ek olarak gorselin
+# gercek baskin rengiyle de hesaplanir. Varsayilan kapalidir.
+PIXEL_COLOR = os.environ.get("GIYBUL_PIXEL_COLOR") == "1"
+VISUAL_BUDGET = 150 if PIXEL_COLOR else 70
 CATALOG_BUDGET = 2500
 
 
@@ -113,6 +119,7 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
         need_palette = (
             (not labels and (intent.colors or intent.excluded_colors))
             or (query_color is not None and "color" in weights and not intent.colors)
+            or (PIXEL_COLOR and bool(intent.colors) and bool(labels))
         )
         if need_palette or query_shape is not None:
             try:
@@ -127,6 +134,8 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
                     continue
             if intent.colors and not labels:
                 scores["color"] = color_affinity(color, intent.colors)
+            elif PIXEL_COLOR and intent.colors:
+                scores["color"] = 0.5 * scores["color"] + 0.5 * color_affinity(color, intent.colors)
             elif query_color is not None and not intent.colors and "color" in weights:
                 scores["color"] = calculate_color_similarity(query_color, color)
             scores["shape"] = compare_shapes(query_shape, shape)
@@ -145,7 +154,7 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
         })
 
     results.sort(key=lambda item: item["score"], reverse=True)
-    results = results[:TOP_K]
+    results = prefer_front_views(results, TOP_K)[:TOP_K]
     for rank, result in enumerate(results, 1):
         result["rank"] = rank
     return results, inferred

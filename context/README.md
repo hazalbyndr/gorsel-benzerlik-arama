@@ -28,6 +28,8 @@ Bu dosya `context/` klasörünün ana haritasıdır. Proje bağlamını tek baş
 | `kaynaklar/kaynak-indeksi.md` | Projede bulunan gerçek kaynakların envanteri | Kanıt veya kaynak aranırken |
 | `kaynaklar/baglantilar.md` | İnternet ve çevrim içi kaynak kayıtları | Dış bağlantı gerektiğinde |
 
+Not: `kaynaklar/` klasörü ve haritada adı geçen kaynak dosyaları 16 Aralık 2026 itibarıyla henüz oluşturulmamıştır; ilk kaynak eklendiğinde oluşturulacaktır.
+
 ## Yeni bağlam dosyası ekleme
 
 Dosya isimleri zorunlu değildir. Projenin ihtiyacına göre `q4-plani.md`, `yeni-yil-hedefleri.md`, `hedef-kitle.md`, `ekip.md` veya başka bir dosya oluşturulabilir.

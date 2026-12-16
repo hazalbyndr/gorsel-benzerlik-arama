@@ -1,0 +1,13 @@
+{
+  "model": "clip",
+  "aygit": "mps",
+  "vektor_boyutu": 512,
+  "parametre_milyon": 151.3,
+  "yukleme_s": 0.88,
+  "gorsel_saniye": 179.1,
+  "tek_gorsel_ms": 18.5,
+  "tek_metin_ms": 7.9,
+  "tam_katalog_vektorleme_dk": 9.5,
+  "tam_indeks_MB": 210.1,
+  "mps_bellek_MB": 1144
+}

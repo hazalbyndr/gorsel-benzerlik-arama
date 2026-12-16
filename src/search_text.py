@@ -7,7 +7,10 @@ import sys
 from query_intent import KINDS, parse_query
 from smart_search import rank_query
 
-from project_paths import CATALOG_PATH, INDEX_PATH, QUERY_OUTPUT_DIR, catalog_image_path
+from project_paths import QUERY_OUTPUT_DIR, catalog_image_path
+from model_config import SEARCH
+
+INDEX_PATH, CATALOG_PATH = SEARCH.index_path, SEARCH.catalog_path
 
 QUERY_PATH = QUERY_OUTPUT_DIR / "text_query_vector.npy"
 RESULTS_PATH = QUERY_OUTPUT_DIR / "text_search_results.json"

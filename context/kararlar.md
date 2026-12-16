@@ -51,7 +51,7 @@ Bu dosya kesinleşmiş ve gelecekteki çalışmaları etkileyecek kararları kay
 
 | 2026-11-26 | Hibrit arama uçtan uca kullanıcı testinde çalıştı. | 100 aday, %75 CLIP ve %25 renk; ağırlıklar deneysel. | tamamlandı | Arama |
 | 2026-11-26 | Zero-Shot kapsam kontrolü mevcut CLIP modeliyle yapılacak; desteklenmeyen sınıf güveni >= 0.70 ise durdur, daha düşükse kullanıcıdan devam onayı iste. | Araba ve lahana gibi sorguların ilgisiz sonuç üretmesini önlemek. | aktif | `image_validator.py`, `encode_query.py`, `run_search.py` |
-| 2026-11-26 | Düşük benzerlik ret nedeni olmayacak; en yüksek ham CLIP skoru 0.65 altında ise uyarı verip en yakın sonuçları göster. | Geçerli fakat nadir ürünleri gereksiz reddetmemek. | aktif | `search_faiss.py`, arayüz |
+| 2026-11-26 | Düşük benzerlik ret nedeni olmayacak; en yüksek ham CLIP skoru 0.65 altında ise uyarı verip en yakın sonuçları göster. | Geçerli fakat nadir ürünleri gereksiz reddetmemek. | değiştirildi | `search_faiss.py`, arayüz |
 | 2026-11-26 | Uyarı metni: Aradığınız ürüne yüksek benzerlik gösteren bir ürün bulunamadı. Kataloğumuzdaki en yakın ürünler aşağıda listelenmiştir. | Kullanıcı tarafından onaylandı. | aktif | Terminal, web arayüzü |
 | 2026-11-26 | Sıradaki geliştirme Streamlit web arayüzü; sonra metin ve karma arama. | Ana özelliklere öncelik. | aktif | Yol haritası |
 | 2026-11-26 | GitHub paylaşımında kaynak kodlar ve bağlam belgeleri güncellenecek, veri seti ve sanal ortamlar yerel kalacak. | Büyük dosyaları paylaşmadan iş birliği. | aktif | Sürüm kontrolü |
@@ -61,6 +61,9 @@ Bu dosya kesinleşmiş ve gelecekteki çalışmaları etkileyecek kararları kay
 | 2026-12-10 | Ürün maskesinden LBP ve GLCM doku skoru ile silüet ve oran şekil skoru çıkarılır. İki görselin skorları arayüzde gösterilir. | Sinyalleri hibrit sıralama öncesinde bağımsız karşılaştırmak. | değiştirildi | Doku, şekil, karşılaştırma arayüzü |
 | 2026-12-10 | Görsel arama FAISS adaylarını CLIP, renk, doku ve şekille yeniden sıralar. İki ürünü karşılaştır bölümü kullanıcı isteğiyle kaldırıldı. | Doku ve şekil ölçümlerini normal arama akışında kullanmak. | aktif | Görsel arama, sonuç kartları, arayüz |
 | 2026-12-10 | Akıllı karma arama, metin doğrulama, tür tahmini, dinamik ağırlık, olumsuz ifadeler ve Türkçe moda sözlüğü Version8 içinde uygulandı. | Kullanıcı altı özelliğin aynı sürümde toplanmasını istedi. | aktif | Arama, dil çözümleme, sıralama |
+| 2026-12-16 | Görsel arama için aday model FashionCLIP; tam katalog için CLIP'ten ayrı indeks `data/embeddings/fashionclip/` altında oluşturuldu. Ana uygulama indeks doğrulanıp onaylanana kadar değiştirilmeyecek; CLIP ve SigLIP2 dosyaları korunacak; metin/hibrit model seçimi ayrıca değerlendirilecek. | Deneylerde CLIP'ten iyi, SigLIP2 ile benzer ve daha ucuz (`eval/results/fashionclip_full/RAPOR.md`). | tamamlandı | Model, indeks, arama |
+| 2026-12-16 | Ana arama modeli FashionCLIP (görsel, metin, hibrit); kıyafet/ayakkabı doğrulaması ve tür tahmini CLIP'te kalır. Model ayarı `src/model_config.py`; `GIYBUL_SEARCH_MODEL=clip` eski sisteme döner. CLIP ve SigLIP2 indeksleri silinmez. | Kullanıcı onayı; FashionCLIP CLIP'ten iyi, sistem koşulunda SigLIP2 ile farkı anlamlı değil ve daha ucuz (`eval/results/integration/RAPOR.md`). | aktif | Model, indeks, arama |
+| 2026-12-16 | Düşük benzerlik ret nedeni değildir. Deneysel uyarı eşiği FashionCLIP için 0.60, CLIP ayarında 0.65. | Yerel kalibrasyonda 0.65 CLIP eşiği hiç uyarı vermedi; 0.60 katalog dışı görsellerin yaklaşık %70'inde uyarıyor, 36 gerçek kırpığın 3'ünde yanlış uyarıyor. | aktif | `model_config.py`, `search_faiss.py` |
 
 ## Kullanım kuralları
 

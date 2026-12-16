@@ -15,11 +15,12 @@ Bu dosya GiyBul projesinde her zaman dikkate alınması gereken kalıcı kuralla
 - Doğrulanmış katalog: 52.591 giyim + 50.024 ayakkabı = **102.615 görsel**. Görsel yolları ile katalog satırları ve FAISS indeks sırası tutarlı tutulmalıdır.
 - Çalışan CLIP + FAISS görsel arama akışı korunmalıdır: `src/run_search.py` sırasıyla `src/encode_query.py`, `src/search_faiss.py`, `src/visualize_results.py` dosyalarını **ayrı Python süreçlerinde** çalıştırır. PyTorch/CLIP ve FAISS'i tek süreçte birleştirip daha önce yaşanan `segmentation fault` hatasını yeniden tetiklemeyin.
 - Mevcut 103 CLIP embedding parçasını, `data/embeddings/full_index.faiss` ve `data/embeddings/full_catalog.csv` dosyalarını koruyun; gereksiz özellik çıkarma veya indeks oluşturma işlemi yapmayın.
+- Ana arama modeli FashionCLIP'tir (`src/model_config.py`); kapsam doğrulaması CLIP'te kalır. Her model yalnız kendi indeksi ve kataloğuyla kullanılır. `data/embeddings/fashionclip/` ve `data/embeddings/siglip2/` dosyaları da korunur.
 - Her değişikliği küçük ve doğrulanabilir adımlarla yapın; mevcut kıyafet ve ayakkabı sorgularının çalıştığını kontrol edin.
 - Benzerlik skorunu tek başına doğruluk oranı olarak sunmayın; arama kalitesini örnek sorgularla değerlendirin.
 - Aynı ürünün farklı açılarının sonuçları doldurmasını önlemek için ürün bazlı tekrar kontrolü ileride değerlendirilebilir.
 
-- Benzerlik eşiğini örnek testlerle belirleyin; deneysel hibrit ağırlıkları ve skorları doğruluk yüzdesi olarak sunmayın. Kapsam dışı görsel ve düşük benzerlik durumlarını ayrı ele alın. Geçerli görseli düşük ham CLIP, renk veya hibrit skor nedeniyle reddetmeyin; 0.65 deneysel ham CLIP uyarı eşiğidir. Zero-Shot güveni 0.70 deneysel değeridir; desteklenmeyen sınıf bu değerin altında kalırsa terminalde kullanıcı onayı istenir.
+- Benzerlik eşiğini örnek testlerle belirleyin; deneysel hibrit ağırlıkları ve skorları doğruluk yüzdesi olarak sunmayın. Kapsam dışı görsel ve düşük benzerlik durumlarını ayrı ele alın. Geçerli görseli düşük ham model, renk veya hibrit skor nedeniyle reddetmeyin; ham skor uyarı eşiği deneyseldir (FashionCLIP 0.60, CLIP ayarında 0.65). Zero-Shot güveni 0.70 deneysel değeridir; desteklenmeyen sınıf bu değerin altında kalırsa terminalde kullanıcı onayı istenir.
 - Windows geliştirmesinde `.venv_windows` Python yorumlayıcısını kullanın; Mac ortamını ve veri dosyalarını koruyun.
 
 ## Yapılmaması gerekenler

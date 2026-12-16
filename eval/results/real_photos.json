@@ -1,0 +1,254 @@
+{
+  "erkek-ofis-k_1": {
+    "bolge": "Gömlek / Bluz",
+    "foto": "erkek-ofis-kombini-.jpg",
+    "A": 0.1,
+    "B": 1.0,
+    "C": 0.7
+  },
+  "erkek-ofis-k_8": {
+    "bolge": "Pantolon",
+    "foto": "erkek-ofis-kombini-.jpg",
+    "A": 0.4,
+    "B": 1.0,
+    "C": 0.9
+  },
+  "images_2": {
+    "bolge": "Tişört / Üst",
+    "foto": "images.jpeg",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.3
+  },
+  "images_5": {
+    "bolge": "Ceket",
+    "foto": "images.jpeg",
+    "A": 0.3,
+    "B": 1.0,
+    "C": 0.9
+  },
+  "images_8": {
+    "bolge": "Pantolon",
+    "foto": "images.jpeg",
+    "A": 0.5,
+    "B": 1.0,
+    "C": 1.0
+  },
+  "testceket_5": {
+    "bolge": "Ceket",
+    "foto": "testceket.jpg",
+    "A": 0.1,
+    "B": 1.0,
+    "C": 0.4
+  },
+  "testceket_8": {
+    "bolge": "Pantolon",
+    "foto": "testceket.jpg",
+    "A": 0.9,
+    "B": 1.0,
+    "C": 0.7
+  },
+  "test_tshirt_1": {
+    "bolge": "Gömlek / Bluz",
+    "foto": "test_tshirt.jpg",
+    "A": 0.1,
+    "B": 1.0,
+    "C": 0.1
+  },
+  "test_tshirt_8": {
+    "bolge": "Pantolon",
+    "foto": "test_tshirt.jpg",
+    "A": 0.8,
+    "B": 1.0,
+    "C": 0.8
+  },
+  "01429aaa6213_13": {
+    "bolge": "Ayakkabı",
+    "foto": "01429aaa62136fb388c788921b77262ced1a0a3f22067ef08d3cc10e574f53e2.png",
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0
+  },
+  "0a9125f4e62b_4": {
+    "bolge": "Hırka",
+    "foto": "0a9125f4e62b262b0293ae4f8f9ad668be71a88b670ca11ab253f097e098fbe2.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.0
+  },
+  "0a9125f4e62b_11": {
+    "bolge": "Elbise",
+    "foto": "0a9125f4e62b262b0293ae4f8f9ad668be71a88b670ca11ab253f097e098fbe2.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.1
+  },
+  "223dad0ebc38_3": {
+    "bolge": "Kazak",
+    "foto": "223dad0ebc38b53bfdb7878c2784b732fd9b91ebf3ef082725ab6a78cba5a90c.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.4
+  },
+  "34603c4fd83d_3": {
+    "bolge": "Kazak",
+    "foto": "34603c4fd83d90fc39371f0e69b022ab66d91400ff43705c725699c4914931b1.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.2
+  },
+  "4cda3a4cc296_1": {
+    "bolge": "Gömlek / Bluz",
+    "foto": "4cda3a4cc2963847b492041c5f5b1da95029161abbf21ac92dd9370d8712508d.png",
+    "A": 0.5,
+    "B": 1.0,
+    "C": 0.4
+  },
+  "6468dd034b9c_13": {
+    "bolge": "Ayakkabı",
+    "foto": "6468dd034b9c0e7a18eaddaa8332f80f9f762fa25fec23fdd2d993c405e4dc9b.png",
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0
+  },
+  "6557de08f5ec_3": {
+    "bolge": "Kazak",
+    "foto": "6557de08f5ecf9a73396499f3217ae00e2f487473309b87f1862eaec524e8bd7.png",
+    "A": 0.2,
+    "B": 1.0,
+    "C": 0.5
+  },
+  "704239dfeb6f_1": {
+    "bolge": "Gömlek / Bluz",
+    "foto": "704239dfeb6f96cbcf74b126b3b88e1e520a8cd049b03acc9d2e57f4e2486e0d.png",
+    "A": 0.2,
+    "B": 1.0,
+    "C": 0.2
+  },
+  "704239dfeb6f_4": {
+    "bolge": "Hırka",
+    "foto": "704239dfeb6f96cbcf74b126b3b88e1e520a8cd049b03acc9d2e57f4e2486e0d.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.0
+  },
+  "704239dfeb6f_8": {
+    "bolge": "Pantolon",
+    "foto": "704239dfeb6f96cbcf74b126b3b88e1e520a8cd049b03acc9d2e57f4e2486e0d.png",
+    "A": 0.6,
+    "B": 1.0,
+    "C": 0.5
+  },
+  "7e9acc10197d_9": {
+    "bolge": "Şort",
+    "foto": "7e9acc10197dd9181de80d1895735e1b7c73d08fdd8a2cdfec5cdcedb6a5784a.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.0
+  },
+  "7e9acc10197d_13": {
+    "bolge": "Ayakkabı",
+    "foto": "7e9acc10197dd9181de80d1895735e1b7c73d08fdd8a2cdfec5cdcedb6a5784a.png",
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0
+  },
+  "89cd95c9fe04_8": {
+    "bolge": "Pantolon",
+    "foto": "89cd95c9fe04b02ae0b1ee55ccb655e8f4552b9d2a35659bc001662b1a5400c0.png",
+    "A": 0.7,
+    "B": 1.0,
+    "C": 1.0
+  },
+  "89cd95c9fe04_13": {
+    "bolge": "Ayakkabı",
+    "foto": "89cd95c9fe04b02ae0b1ee55ccb655e8f4552b9d2a35659bc001662b1a5400c0.png",
+    "A": 0.5,
+    "B": 1.0,
+    "C": 0.9
+  },
+  "983129ac1194_11": {
+    "bolge": "Elbise",
+    "foto": "983129ac119434d6bee6469a4cf4382975fd9a4bc43882dfbbc2e76556b77a0b.png",
+    "A": 0.4,
+    "B": 1.0,
+    "C": 0.7
+  },
+  "ae41729e9528_3": {
+    "bolge": "Kazak",
+    "foto": "ae41729e9528a82508ef8aaac6b73c5fd9c76071a428d15b9c1b15fe82c2c6ee.png",
+    "A": 0.2,
+    "B": 1.0,
+    "C": 0.4
+  },
+  "ae41729e9528_8": {
+    "bolge": "Pantolon",
+    "foto": "ae41729e9528a82508ef8aaac6b73c5fd9c76071a428d15b9c1b15fe82c2c6ee.png",
+    "A": 0.6,
+    "B": 1.0,
+    "C": 0.8
+  },
+  "b44a43a39cf3_3": {
+    "bolge": "Kazak",
+    "foto": "b44a43a39cf3e1b095589e1344a043c2536ca929bc8d090b9c52d3700b086e03.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.4
+  },
+  "bbfbf55c58b3_7": {
+    "bolge": "Mont / Palto",
+    "foto": "bbfbf55c58b344144e79e082b8b55937e44d1be74e6bb223bf1cd4c9f2cef8c8.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.2
+  },
+  "bbfbf55c58b3_8": {
+    "bolge": "Pantolon",
+    "foto": "bbfbf55c58b344144e79e082b8b55937e44d1be74e6bb223bf1cd4c9f2cef8c8.png",
+    "A": 0.1,
+    "B": 1.0,
+    "C": 0.0
+  },
+  "cf027c9b641f_8": {
+    "bolge": "Pantolon",
+    "foto": "cf027c9b641f8d093277f8e18fbc15a5b6250245f656473c628745dd6aea614b.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.1
+  },
+  "cf027c9b641f_13": {
+    "bolge": "Ayakkabı",
+    "foto": "cf027c9b641f8d093277f8e18fbc15a5b6250245f656473c628745dd6aea614b.png",
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0
+  },
+  "e74b9fc0754b_1": {
+    "bolge": "Gömlek / Bluz",
+    "foto": "e74b9fc0754b068d3d2759a0211f1374e92313de96236c3a8960c27221e8f7bc.png",
+    "A": 0.4,
+    "B": 1.0,
+    "C": 0.5
+  },
+  "fe84e42b7420_2": {
+    "bolge": "Tişört / Üst",
+    "foto": "fe84e42b7420c90371e942894fab1da81f9bede219b73bd5acc3af1e1e7ed1da.png",
+    "A": 0.0,
+    "B": 1.0,
+    "C": 0.1
+  },
+  "fe84e42b7420_5": {
+    "bolge": "Ceket",
+    "foto": "fe84e42b7420c90371e942894fab1da81f9bede219b73bd5acc3af1e1e7ed1da.png",
+    "A": 0.2,
+    "B": 1.0,
+    "C": 0.7
+  },
+  "fe84e42b7420_8": {
+    "bolge": "Pantolon",
+    "foto": "fe84e42b7420c90371e942894fab1da81f9bede219b73bd5acc3af1e1e7ed1da.png",
+    "A": 0.5,
+    "B": 1.0,
+    "C": 0.6
+  }
+}

@@ -1,0 +1,5376 @@
+{
+  "alt_katalog": 20679,
+  "metin": {
+    "senaryo": [
+      {
+        "sorgu": "kırmızı kazak",
+        "ingilizce": "red sweater",
+        "sonuc": {
+          "clip": {
+            "tur": 0.4,
+            "etiket": 0.3,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.8,
+            "etiket": 0.2,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.5,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.9,
+            "etiket": 0.2,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.9,
+            "etiket": 0.5,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.9,
+            "etiket": 0.5,
+            "piksel": 0.8,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "siyah elbise",
+        "ingilizce": "black dress",
+        "sonuc": {
+          "clip": {
+            "tur": 0.5,
+            "etiket": 0.4,
+            "piksel": 0.5,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.9,
+            "etiket": 0.5,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.3,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.9,
+            "etiket": 0.4,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.9,
+            "etiket": 0.3,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.9,
+            "etiket": 0.4,
+            "piksel": 0.9,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "mavi kot pantolon",
+        "ingilizce": "blue trousers",
+        "sonuc": {
+          "clip": {
+            "tur": 0.6,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.5,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.8,
+            "etiket": 0.1,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.7,
+            "etiket": 0.0,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.7,
+            "etiket": 0.0,
+            "piksel": 0.4,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "beyaz tişört",
+        "ingilizce": "white t-shirt",
+        "sonuc": {
+          "clip": {
+            "tur": 0.8,
+            "etiket": 0.4,
+            "piksel": 0.5,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.8,
+            "etiket": 0.2,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.5,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.8,
+            "etiket": 0.5,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.9,
+            "etiket": 0.3,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.4,
+            "piksel": 0.8,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "yeşil ceket",
+        "ingilizce": "green jacket",
+        "sonuc": {
+          "clip": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.7,
+            "etiket": 0.3,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.7,
+            "etiket": 0.4,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.9,
+            "etiket": 0.4,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.7,
+            "etiket": 0.3,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.7,
+            "etiket": 0.3,
+            "piksel": 0.3,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "siyah deri bot",
+        "ingilizce": "black leather boots",
+        "sonuc": {
+          "clip": {
+            "tur": 0.7,
+            "etiket": 0.0,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.8,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "beyaz spor ayakkabı",
+        "ingilizce": "white sneakers",
+        "sonuc": {
+          "clip": {
+            "tur": 0.1,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 1.0,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 1.0,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "kahverengi loafer",
+        "ingilizce": "brown loafers",
+        "sonuc": {
+          "clip": {
+            "tur": 0.8,
+            "etiket": 0.0,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.5,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.5,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "siyah topuklu ayakkabı",
+        "ingilizce": "black heels",
+        "sonuc": {
+          "clip": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 1.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "pembe etek",
+        "ingilizce": "pink skirt",
+        "sonuc": {
+          "clip": {
+            "tur": 0.7,
+            "etiket": 0.0,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 1.0,
+            "etiket": 0.1,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 0.2,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.8,
+            "etiket": 0.1,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.2,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.2,
+            "piksel": 0.4,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "gri hırka",
+        "ingilizce": "gray cardigan",
+        "sonuc": {
+          "clip": {
+            "tur": 0.3,
+            "etiket": 0.2,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.8,
+            "etiket": 0.4,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.5,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.8,
+            "etiket": 0.6,
+            "piksel": 0.6,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.9,
+            "etiket": 0.4,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.9,
+            "etiket": 0.4,
+            "piksel": 0.9,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "mor bluz",
+        "ingilizce": "purple blouse",
+        "sonuc": {
+          "clip": {
+            "tur": 0.5,
+            "etiket": 0.2,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.8,
+            "etiket": 0.3,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.8,
+            "etiket": 0.3,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.6,
+            "etiket": 0.2,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.8,
+            "etiket": 0.3,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.8,
+            "etiket": 0.3,
+            "piksel": 0.0,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "lacivert gömlek",
+        "ingilizce": "blue shirt",
+        "sonuc": {
+          "clip": {
+            "tur": 0.1,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.1,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.4,
+            "etiket": 0.2,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.2,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "siyah sandalet",
+        "ingilizce": "black sandals",
+        "sonuc": {
+          "clip": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "bej pantolon",
+        "ingilizce": "beige trousers",
+        "sonuc": {
+          "clip": {
+            "tur": 0.9,
+            "etiket": 0.0,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 1.0,
+            "etiket": 0.2,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.2,
+            "piksel": 0.5,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.7,
+            "etiket": 0.1,
+            "piksel": 0.6,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.2,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.2,
+            "piksel": 0.7,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "kırmızı elbise",
+        "ingilizce": "red dress",
+        "sonuc": {
+          "clip": {
+            "tur": 0.9,
+            "etiket": 0.4,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 1.0,
+            "etiket": 0.4,
+            "piksel": 1.0,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 0.3,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 1.0,
+            "etiket": 0.3,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.3,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.3,
+            "piksel": 0.9,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "sarı etek",
+        "ingilizce": "yellow skirt",
+        "sonuc": {
+          "clip": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "turuncu kazak",
+        "ingilizce": "orange sweater",
+        "sonuc": {
+          "clip": {
+            "tur": 0.3,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.6,
+            "etiket": 0.2,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.6,
+            "etiket": 0.2,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.7,
+            "etiket": 0.2,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.6,
+            "etiket": 0.2,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.6,
+            "etiket": 0.2,
+            "piksel": 0.2,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "mavi gömlek",
+        "ingilizce": "blue shirt",
+        "sonuc": {
+          "clip": {
+            "tur": 0.1,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.1,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.3,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.2,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "gri sweatshirt",
+        "ingilizce": "gray sweatshirt",
+        "sonuc": {
+          "clip": {
+            "tur": 0.7,
+            "etiket": 0.4,
+            "piksel": 0.6,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.8,
+            "etiket": 0.6,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.7,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.9,
+            "etiket": 0.7,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.9,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.8,
+            "piksel": 0.8,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "siyah olmayan elbise",
+        "ingilizce": "dress",
+        "sonuc": {
+          "clip": {
+            "tur": 0.9,
+            "etiket": 0.9,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 1.0,
+            "etiket": 0.6,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 0.8,
+            "piksel": 0.6,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.9,
+            "etiket": 0.4,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.5,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.5,
+            "piksel": 0.7,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "beyaz olmayan tişört",
+        "ingilizce": "t-shirt",
+        "sonuc": {
+          "clip": {
+            "tur": 1.0,
+            "etiket": 0.5,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 1.0,
+            "etiket": 0.6,
+            "piksel": 0.6,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 0.9,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 0.8,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 0.8,
+            "piksel": 0.7,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "topuksuz ayakkabı",
+        "ingilizce": "flat heel flats",
+        "sonuc": {
+          "clip": {
+            "tur": 0.8,
+            "etiket": 0.8,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 1.0,
+            "etiket": 1.0,
+            "piksel": 1.0,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.8,
+            "etiket": 0.8,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.3,
+            "etiket": 0.3,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 1.0,
+            "piksel": 1.0,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 1.0,
+            "piksel": 1.0,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "çiçek desenli elbise",
+        "ingilizce": "floral print dress",
+        "sonuc": {
+          "clip": {
+            "tur": 0.7,
+            "etiket": 0.7,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.9,
+            "etiket": 0.9,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 1.0,
+            "piksel": 1.0,
+            "n": 10
+          },
+          "siglip2_tr": {
+            "tur": 0.9,
+            "etiket": 0.9,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 1.0,
+            "etiket": 1.0,
+            "piksel": 1.0,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 1.0,
+            "etiket": 1.0,
+            "piksel": 1.0,
+            "n": 10
+          }
+        }
+      }
+    ],
+    "ozet": {
+      "clip": {
+        "tur": 0.5416666666666666,
+        "etiket": 0.22916666666666666,
+        "piksel": 0.4083333333333334
+      },
+      "fashionclip": {
+        "tur": 0.7625000000000001,
+        "etiket": 0.27499999999999997,
+        "piksel": 0.5750000000000001
+      },
+      "siglip2_en": {
+        "tur": 0.7833333333333333,
+        "etiket": 0.325,
+        "piksel": 0.5666666666666668
+      },
+      "siglip2_tr": {
+        "tur": 0.7166666666666667,
+        "etiket": 0.2333333333333333,
+        "piksel": 0.4708333333333334
+      },
+      "rrf": {
+        "tur": 0.7958333333333334,
+        "etiket": 0.30416666666666664,
+        "piksel": 0.6041666666666667
+      },
+      "normskor": {
+        "tur": 0.8000000000000002,
+        "etiket": 0.3083333333333333,
+        "piksel": 0.6083333333333334
+      }
+    },
+    "bootstrap": {
+      "fashionclip-clip": {
+        "tur": {
+          "diff": 0.22083333333333335,
+          "low": 0.14583333333333334,
+          "high": 0.3041666666666667,
+          "significant": true
+        },
+        "etiket": {
+          "diff": 0.04583333333333334,
+          "low": -0.008333333333333342,
+          "high": 0.09999999999999998,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.16666666666666666,
+          "low": 0.07916666666666666,
+          "high": 0.2625,
+          "significant": true
+        }
+      },
+      "siglip2_en-clip": {
+        "tur": {
+          "diff": 0.2416666666666667,
+          "low": 0.15833333333333335,
+          "high": 0.32916666666666666,
+          "significant": true
+        },
+        "etiket": {
+          "diff": 0.09583333333333333,
+          "low": 0.0375,
+          "high": 0.15833333333333333,
+          "significant": true
+        },
+        "piksel": {
+          "diff": 0.15833333333333333,
+          "low": 0.0625,
+          "high": 0.2625,
+          "significant": true
+        }
+      },
+      "fashionclip-siglip2_en": {
+        "tur": {
+          "diff": -0.02083333333333333,
+          "low": -0.04999999999999999,
+          "high": 0.012499999999999995,
+          "significant": false
+        },
+        "etiket": {
+          "diff": -0.049999999999999996,
+          "low": -0.10000000000000002,
+          "high": 2.3129646346357427e-18,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.008333333333333326,
+          "low": -0.03333333333333335,
+          "high": 0.05416666666666666,
+          "significant": false
+        }
+      },
+      "rrf-fashionclip": {
+        "tur": {
+          "diff": 0.03333333333333332,
+          "low": 0.004166666666666652,
+          "high": 0.06249999999999998,
+          "significant": true
+        },
+        "etiket": {
+          "diff": 0.029166666666666664,
+          "low": -0.012500000000000002,
+          "high": 0.07500000000000001,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.02916666666666667,
+          "low": -0.004166666666666673,
+          "high": 0.06666666666666667,
+          "significant": false
+        }
+      },
+      "normskor-fashionclip": {
+        "tur": {
+          "diff": 0.037499999999999985,
+          "low": 0.004166666666666656,
+          "high": 0.07083333333333332,
+          "significant": true
+        },
+        "etiket": {
+          "diff": 0.03333333333333335,
+          "low": -0.004166666666666665,
+          "high": 0.07500000000000001,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.03333333333333334,
+          "low": 1.1564823173178713e-18,
+          "high": 0.07083333333333335,
+          "significant": true
+        }
+      },
+      "normskor-siglip2_en": {
+        "tur": {
+          "diff": 0.01666666666666666,
+          "low": -0.00833333333333334,
+          "high": 0.04166666666666666,
+          "significant": false
+        },
+        "etiket": {
+          "diff": -0.016666666666666663,
+          "low": -0.05416666666666667,
+          "high": 0.016666666666666677,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.041666666666666664,
+          "low": 0.016666666666666663,
+          "high": 0.07083333333333333,
+          "significant": true
+        }
+      },
+      "siglip2_tr-siglip2_en": {
+        "tur": {
+          "diff": -0.06666666666666667,
+          "low": -0.13333333333333333,
+          "high": -0.004166666666666663,
+          "significant": true
+        },
+        "etiket": {
+          "diff": -0.09166666666666667,
+          "low": -0.19166666666666665,
+          "high": -0.012499999999999997,
+          "significant": true
+        },
+        "piksel": {
+          "diff": -0.09583333333333334,
+          "low": -0.1791666666666667,
+          "high": -0.02083333333333334,
+          "significant": true
+        }
+      }
+    }
+  },
+  "hibrit": {
+    "senaryo": [
+      {
+        "sorgu": "dresses/White + 'mor'",
+        "gorsel": "data/images/017883.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.5,
+            "etiket": 0.1,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.8,
+            "etiket": 0.3,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.8,
+            "etiket": 0.1,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.8,
+            "etiket": 0.3,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.8,
+            "etiket": 0.3,
+            "piksel": 0.1,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "pants/Black + 'mavi'",
+        "gorsel": "data/images/000919.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.5,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.5,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "tees/White + 'siyah'",
+        "gorsel": "data/images/005164.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.7,
+            "etiket": 0.5,
+            "piksel": 0.6,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.8,
+            "etiket": 0.6,
+            "piksel": 0.7,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.6,
+            "piksel": 0.9,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.8,
+            "etiket": 0.6,
+            "piksel": 0.8,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.7,
+            "etiket": 0.4,
+            "piksel": 0.7,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "jackets/Black + 'kahverengi'",
+        "gorsel": "data/images/000440.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.7,
+            "etiket": 0.1,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 1.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.8,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.8,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "skirts/Black + 'kırmızı'",
+        "gorsel": "data/images/035261.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.1,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.4,
+            "etiket": 0.2,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.3,
+            "etiket": 0.2,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.3,
+            "etiket": 0.2,
+            "piksel": 0.3,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "sweaters/Navy + 'gri'",
+        "gorsel": "data/images/003727.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.3,
+            "etiket": 0.0,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.5,
+            "etiket": 0.0,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.3,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "dresses/Black + 'yeşil'",
+        "gorsel": "data/images/017684.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.4,
+            "etiket": 0.2,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.7,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.4,
+            "etiket": 0.1,
+            "piksel": 0.0,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "tees/Black + 'beyaz'",
+        "gorsel": "data/images/005168.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.4,
+            "etiket": 0.2,
+            "piksel": 0.4,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.2,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.3,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.4,
+            "etiket": 0.0,
+            "piksel": 0.3,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "cardigans/Cream + 'siyah'",
+        "gorsel": "data/images/015891.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.0,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "blouses/White + 'pembe'",
+        "gorsel": "data/images/008283.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.4,
+            "etiket": 0.2,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.4,
+            "etiket": 0.2,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.9,
+            "etiket": 0.2,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.8,
+            "etiket": 0.4,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.8,
+            "etiket": 0.4,
+            "piksel": 0.1,
+            "n": 10
+          }
+        }
+      },
+      {
+        "sorgu": "pants/Navy + 'bej'",
+        "gorsel": "data/images/028521.jpg",
+        "sonuc": {
+          "clip": {
+            "tur": 0.1,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "fashionclip": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "siglip2_en": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.0,
+            "n": 10
+          },
+          "rrf": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          },
+          "normskor": {
+            "tur": 0.2,
+            "etiket": 0.0,
+            "piksel": 0.1,
+            "n": 10
+          }
+        }
+      }
+    ],
+    "ozet": {
+      "clip": {
+        "tur": 0.3181818181818182,
+        "etiket": 0.10909090909090909,
+        "piksel": 0.14545454545454548
+      },
+      "fashionclip": {
+        "tur": 0.42727272727272736,
+        "etiket": 0.1272727272727273,
+        "piksel": 0.18181818181818182
+      },
+      "siglip2_en": {
+        "tur": 0.5454545454545455,
+        "etiket": 0.09999999999999999,
+        "piksel": 0.18181818181818182
+      },
+      "rrf": {
+        "tur": 0.49090909090909096,
+        "etiket": 0.1636363636363636,
+        "piksel": 0.2090909090909091
+      },
+      "normskor": {
+        "tur": 0.4818181818181818,
+        "etiket": 0.13636363636363635,
+        "piksel": 0.2
+      }
+    },
+    "bootstrap": {
+      "fashionclip-clip": {
+        "tur": {
+          "diff": 0.10909090909090911,
+          "low": 0.03636363636363637,
+          "high": 0.20909090909090908,
+          "significant": true
+        },
+        "etiket": {
+          "diff": 0.018181818181818177,
+          "low": -0.045454545454545456,
+          "high": 0.07272727272727274,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.03636363636363637,
+          "low": -1.0092936587501423e-17,
+          "high": 0.07272727272727272,
+          "significant": false
+        }
+      },
+      "siglip2_en-clip": {
+        "tur": {
+          "diff": 0.22727272727272727,
+          "low": 0.08181818181818183,
+          "high": 0.38181818181818183,
+          "significant": true
+        },
+        "etiket": {
+          "diff": -0.009090909090909094,
+          "low": -0.07272727272727274,
+          "high": 0.05454545454545454,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.036363636363636376,
+          "low": -0.045454545454545456,
+          "high": 0.1272727272727273,
+          "significant": false
+        }
+      },
+      "fashionclip-siglip2_en": {
+        "tur": {
+          "diff": -0.11818181818181817,
+          "low": -0.22727272727272727,
+          "high": -0.009090909090909089,
+          "significant": true
+        },
+        "etiket": {
+          "diff": 0.02727272727272728,
+          "low": -0.03636363636363637,
+          "high": 0.0818181818181818,
+          "significant": false
+        },
+        "piksel": {
+          "diff": -7.569702440626067e-18,
+          "low": -0.07272727272727274,
+          "high": 0.06363636363636363,
+          "significant": false
+        }
+      },
+      "rrf-fashionclip": {
+        "tur": {
+          "diff": 0.06363636363636364,
+          "low": 0.009090909090909089,
+          "high": 0.1363636363636364,
+          "significant": true
+        },
+        "etiket": {
+          "diff": 0.03636363636363637,
+          "low": -0.009090909090909092,
+          "high": 0.09090909090909091,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.02727272727272728,
+          "low": -0.009090909090909094,
+          "high": 0.06363636363636364,
+          "significant": false
+        }
+      },
+      "normskor-fashionclip": {
+        "tur": {
+          "diff": 0.05454545454545454,
+          "low": -0.00909090909090911,
+          "high": 0.13636363636363635,
+          "significant": false
+        },
+        "etiket": {
+          "diff": 0.0090909090909091,
+          "low": -0.054545454545454536,
+          "high": 0.07272727272727274,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.018181818181818177,
+          "low": -0.018181818181818184,
+          "high": 0.054545454545454536,
+          "significant": false
+        }
+      },
+      "normskor-siglip2_en": {
+        "tur": {
+          "diff": -0.06363636363636363,
+          "low": -0.14545454545454548,
+          "high": 0.027272727272727282,
+          "significant": false
+        },
+        "etiket": {
+          "diff": 0.03636363636363637,
+          "low": -0.027272727272727268,
+          "high": 0.09999999999999999,
+          "significant": false
+        },
+        "piksel": {
+          "diff": 0.01818181818181817,
+          "low": -0.04545454545454548,
+          "high": 0.07272727272727272,
+          "significant": false
+        }
+      }
+    }
+  },
+  "gercek_foto": {
+    "senaryo": [
+      {
+        "sorgu": "erkek-ofis-k_1",
+        "bolge": "Gömlek / Bluz",
+        "foto": "erkek-ofis-kombini-.jpg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/025981.jpg",
+            "data/images/007513.jpg",
+            "data/images/005790.jpg",
+            "data/images/006285.jpg",
+            "data/images/007818.jpg",
+            "data/images/005760.jpg",
+            "data/images/030718.jpg",
+            "data/images/004101.jpg",
+            "data/images/006103.jpg",
+            "data/images/001876.jpg"
+          ],
+          "clip": [
+            "data/images/004111.jpg",
+            "data/images/001875.jpg",
+            "data/images/003735.jpg",
+            "data/images/006103.jpg",
+            "data/images/001946.jpg",
+            "data/images/007513.jpg",
+            "data/images/004086.jpg",
+            "data/images/025981.jpg",
+            "data/images/005790.jpg",
+            "data/images/001942.jpg"
+          ],
+          "fashionclip": [
+            "data/images/002464.jpg",
+            "data/images/002471.jpg",
+            "data/images/003703.jpg",
+            "data/images/002465.jpg",
+            "data/images/001875.jpg",
+            "data/images/002485.jpg",
+            "data/images/004086.jpg",
+            "data/images/021561.jpg",
+            "data/images/002205.jpg",
+            "data/images/003735.jpg"
+          ],
+          "siglip2": [
+            "data/images/001875.jpg",
+            "data/images/002465.jpg",
+            "data/images/002514.jpg",
+            "data/images/004086.jpg",
+            "data/images/004101.jpg",
+            "data/images/002471.jpg",
+            "data/images/002470.jpg",
+            "data/images/003703.jpg",
+            "data/images/002508.jpg",
+            "data/images/002464.jpg"
+          ],
+          "rrf": [
+            "data/images/001875.jpg",
+            "data/images/002465.jpg",
+            "data/images/002471.jpg",
+            "data/images/003703.jpg",
+            "data/images/002464.jpg",
+            "data/images/004086.jpg",
+            "data/images/004101.jpg",
+            "data/images/002485.jpg",
+            "data/images/002470.jpg",
+            "data/images/003735.jpg"
+          ],
+          "normskor": [
+            "data/images/002471.jpg",
+            "data/images/002464.jpg",
+            "data/images/001875.jpg",
+            "data/images/002465.jpg",
+            "data/images/003703.jpg",
+            "data/images/004086.jpg",
+            "data/images/002470.jpg",
+            "data/images/004101.jpg",
+            "data/images/002485.jpg",
+            "data/images/002508.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.1
+          },
+          "clip": {
+            "tur": 0.3
+          },
+          "fashionclip": {
+            "tur": 0.6
+          },
+          "siglip2": {
+            "tur": 0.7
+          },
+          "rrf": {
+            "tur": 0.6
+          },
+          "normskor": {
+            "tur": 0.7
+          }
+        }
+      },
+      {
+        "sorgu": "erkek-ofis-k_8",
+        "bolge": "Pantolon",
+        "foto": "erkek-ofis-kombini-.jpg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/001302.jpg",
+            "data/images/001775.jpg",
+            "data/images/001457.jpg",
+            "data/images/049419.jpg",
+            "data/images/003450.jpg",
+            "data/images/004006.jpg",
+            "data/images/017068.jpg",
+            "data/images/002932.jpg",
+            "data/images/027342.jpg",
+            "data/images/001634.jpg"
+          ],
+          "clip": [
+            "data/images/001302.jpg",
+            "data/images/003450.jpg",
+            "data/images/004006.jpg",
+            "data/images/019079.jpg",
+            "data/images/001457.jpg",
+            "data/images/001775.jpg",
+            "data/images/003637.jpg",
+            "data/images/000114.jpg",
+            "data/images/038604.jpg",
+            "data/images/009720.jpg"
+          ],
+          "fashionclip": [
+            "data/images/001775.jpg",
+            "data/images/001302.jpg",
+            "data/images/001780.jpg",
+            "data/images/026697.jpg",
+            "data/images/001457.jpg",
+            "data/images/001714.jpg",
+            "data/images/001210.jpg",
+            "data/images/000114.jpg",
+            "data/images/001634.jpg",
+            "data/images/049419.jpg"
+          ],
+          "siglip2": [
+            "data/images/001775.jpg",
+            "data/images/001302.jpg",
+            "data/images/001780.jpg",
+            "data/images/001210.jpg",
+            "data/images/001188.jpg",
+            "data/images/001192.jpg",
+            "data/images/001485.jpg",
+            "data/images/000114.jpg",
+            "data/images/027342.jpg",
+            "data/images/001538.jpg"
+          ],
+          "rrf": [
+            "data/images/001775.jpg",
+            "data/images/001302.jpg",
+            "data/images/001780.jpg",
+            "data/images/001210.jpg",
+            "data/images/000114.jpg",
+            "data/images/001457.jpg",
+            "data/images/001485.jpg",
+            "data/images/001188.jpg",
+            "data/images/026697.jpg",
+            "data/images/001835.jpg"
+          ],
+          "normskor": [
+            "data/images/001775.jpg",
+            "data/images/001302.jpg",
+            "data/images/001780.jpg",
+            "data/images/001210.jpg",
+            "data/images/001457.jpg",
+            "data/images/000114.jpg",
+            "data/images/001188.jpg",
+            "data/images/001485.jpg",
+            "data/images/026697.jpg",
+            "data/images/001835.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.4
+          },
+          "clip": {
+            "tur": 0.4
+          },
+          "fashionclip": {
+            "tur": 0.8
+          },
+          "siglip2": {
+            "tur": 0.9
+          },
+          "rrf": {
+            "tur": 0.9
+          },
+          "normskor": {
+            "tur": 0.9
+          }
+        }
+      },
+      {
+        "sorgu": "images_2",
+        "bolge": "Tişört / Üst",
+        "foto": "images.jpeg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/004006.jpg",
+            "data/shoes/images/Shoes/Flats/Me Too/7635236.1839.jpg",
+            "data/images/038604.jpg",
+            "data/images/000880.jpg",
+            "data/shoes/images/Shoes/Loafers/Joe's Jeans/8079909.2500.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos Kids/7951907.3.jpg",
+            "data/images/001485.jpg",
+            "data/images/001302.jpg",
+            "data/images/026805.jpg",
+            "data/images/001210.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/shoes/images/Shoes/Flats/Elizabeth and James/8065051.106.jpg",
+            "data/images/046252.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.385.jpg",
+            "data/images/004006.jpg",
+            "data/images/038604.jpg",
+            "data/images/049419.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.4917.jpg",
+            "data/images/001302.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos Kids/7951907.3.jpg"
+          ],
+          "fashionclip": [
+            "data/images/006325.jpg",
+            "data/images/019027.jpg",
+            "data/images/029230.jpg",
+            "data/images/019074.jpg",
+            "data/images/038604.jpg",
+            "data/images/001485.jpg",
+            "data/images/004685.jpg",
+            "data/images/000626.jpg",
+            "data/images/008970.jpg",
+            "data/images/019079.jpg"
+          ],
+          "siglip2": [
+            "data/images/019079.jpg",
+            "data/images/006325.jpg",
+            "data/images/019074.jpg",
+            "data/images/004297.jpg",
+            "data/images/046266.jpg",
+            "data/images/046261.jpg",
+            "data/images/029230.jpg",
+            "data/images/004685.jpg",
+            "data/images/008970.jpg",
+            "data/images/027342.jpg"
+          ],
+          "rrf": [
+            "data/images/006325.jpg",
+            "data/images/019074.jpg",
+            "data/images/019079.jpg",
+            "data/images/029230.jpg",
+            "data/images/019027.jpg",
+            "data/images/004685.jpg",
+            "data/images/046266.jpg",
+            "data/images/008970.jpg",
+            "data/images/038604.jpg",
+            "data/images/027342.jpg"
+          ],
+          "normskor": [
+            "data/images/006325.jpg",
+            "data/images/019074.jpg",
+            "data/images/029230.jpg",
+            "data/images/019079.jpg",
+            "data/images/019027.jpg",
+            "data/images/004685.jpg",
+            "data/images/038604.jpg",
+            "data/images/008970.jpg",
+            "data/images/001485.jpg",
+            "data/images/046266.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.2
+          },
+          "fashionclip": {
+            "tur": 0.1
+          },
+          "siglip2": {
+            "tur": 0.3
+          },
+          "rrf": {
+            "tur": 0.2
+          },
+          "normskor": {
+            "tur": 0.2
+          }
+        }
+      },
+      {
+        "sorgu": "images_5",
+        "bolge": "Ceket",
+        "foto": "images.jpeg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/001485.jpg",
+            "data/images/000625.jpg",
+            "data/images/000620.jpg",
+            "data/images/002509.jpg",
+            "data/images/000619.jpg",
+            "data/images/006325.jpg",
+            "data/images/004500.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/FitFlop/7997004.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029155.3.jpg",
+            "data/images/000880.jpg"
+          ],
+          "clip": [
+            "data/images/000625.jpg",
+            "data/images/026697.jpg",
+            "data/images/001485.jpg",
+            "data/images/049419.jpg",
+            "data/images/006325.jpg",
+            "data/images/025981.jpg",
+            "data/images/001302.jpg",
+            "data/images/000626.jpg",
+            "data/shoes/images/Shoes/Flats/Elizabeth and James/8065051.106.jpg",
+            "data/images/004286.jpg"
+          ],
+          "fashionclip": [
+            "data/images/000626.jpg",
+            "data/images/026636.jpg",
+            "data/images/000614.jpg",
+            "data/images/006325.jpg",
+            "data/images/000620.jpg",
+            "data/images/004934.jpg",
+            "data/images/001485.jpg",
+            "data/images/002465.jpg",
+            "data/images/000816.jpg",
+            "data/images/000625.jpg"
+          ],
+          "siglip2": [
+            "data/images/000626.jpg",
+            "data/images/000625.jpg",
+            "data/images/000619.jpg",
+            "data/images/000614.jpg",
+            "data/images/026636.jpg",
+            "data/images/000620.jpg",
+            "data/images/000432.jpg",
+            "data/images/000698.jpg",
+            "data/images/007513.jpg",
+            "data/images/000821.jpg"
+          ],
+          "rrf": [
+            "data/images/000626.jpg",
+            "data/images/000614.jpg",
+            "data/images/026636.jpg",
+            "data/images/000625.jpg",
+            "data/images/000620.jpg",
+            "data/images/000619.jpg",
+            "data/images/002465.jpg",
+            "data/images/000816.jpg",
+            "data/images/003726.jpg",
+            "data/images/004934.jpg"
+          ],
+          "normskor": [
+            "data/images/000626.jpg",
+            "data/images/000625.jpg",
+            "data/images/000614.jpg",
+            "data/images/026636.jpg",
+            "data/images/000619.jpg",
+            "data/images/000620.jpg",
+            "data/images/002465.jpg",
+            "data/images/004934.jpg",
+            "data/images/000816.jpg",
+            "data/images/003726.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.3
+          },
+          "clip": {
+            "tur": 0.4
+          },
+          "fashionclip": {
+            "tur": 0.6
+          },
+          "siglip2": {
+            "tur": 0.9
+          },
+          "rrf": {
+            "tur": 0.7
+          },
+          "normskor": {
+            "tur": 0.7
+          }
+        }
+      },
+      {
+        "sorgu": "images_8",
+        "bolge": "Pantolon",
+        "foto": "images.jpeg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/001485.jpg",
+            "data/images/005324.jpg",
+            "data/images/038604.jpg",
+            "data/images/001284.jpg",
+            "data/images/000961.jpg",
+            "data/images/003853.jpg",
+            "data/images/001714.jpg",
+            "data/images/026805.jpg",
+            "data/images/001780.jpg",
+            "data/images/003637.jpg"
+          ],
+          "clip": [
+            "data/images/001302.jpg",
+            "data/images/000859.jpg",
+            "data/images/038604.jpg",
+            "data/images/003450.jpg",
+            "data/images/000114.jpg",
+            "data/images/000961.jpg",
+            "data/images/001457.jpg",
+            "data/images/004006.jpg",
+            "data/images/014945.jpg",
+            "data/images/000326.jpg"
+          ],
+          "fashionclip": [
+            "data/images/001785.jpg",
+            "data/images/001210.jpg",
+            "data/images/026697.jpg",
+            "data/images/000961.jpg",
+            "data/images/026805.jpg",
+            "data/images/000326.jpg",
+            "data/images/000114.jpg",
+            "data/images/001780.jpg",
+            "data/images/003900.jpg",
+            "data/images/001284.jpg"
+          ],
+          "siglip2": [
+            "data/images/000336.jpg",
+            "data/images/000114.jpg",
+            "data/images/000326.jpg",
+            "data/images/000245.jpg",
+            "data/images/001302.jpg",
+            "data/images/001775.jpg",
+            "data/images/000142.jpg",
+            "data/images/001786.jpg",
+            "data/images/001785.jpg",
+            "data/images/001780.jpg"
+          ],
+          "rrf": [
+            "data/images/001785.jpg",
+            "data/images/000114.jpg",
+            "data/images/000326.jpg",
+            "data/images/001210.jpg",
+            "data/images/000336.jpg",
+            "data/images/001302.jpg",
+            "data/images/000961.jpg",
+            "data/images/001780.jpg",
+            "data/images/001786.jpg",
+            "data/images/001775.jpg"
+          ],
+          "normskor": [
+            "data/images/001785.jpg",
+            "data/images/001210.jpg",
+            "data/images/000114.jpg",
+            "data/images/000326.jpg",
+            "data/images/001302.jpg",
+            "data/images/001786.jpg",
+            "data/images/000336.jpg",
+            "data/images/001780.jpg",
+            "data/images/000961.jpg",
+            "data/images/001775.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.5
+          },
+          "clip": {
+            "tur": 0.6
+          },
+          "fashionclip": {
+            "tur": 0.7
+          },
+          "siglip2": {
+            "tur": 1.0
+          },
+          "rrf": {
+            "tur": 1.0
+          },
+          "normskor": {
+            "tur": 1.0
+          }
+        }
+      },
+      {
+        "sorgu": "testceket_5",
+        "bolge": "Ceket",
+        "foto": "testceket.jpg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/006325.jpg",
+            "data/images/001485.jpg",
+            "data/images/000456.jpg",
+            "data/images/003726.jpg",
+            "data/images/002509.jpg",
+            "data/images/005243.jpg",
+            "data/images/005323.jpg",
+            "data/images/004739.jpg",
+            "data/images/004829.jpg",
+            "data/images/044912.jpg"
+          ],
+          "clip": [
+            "data/images/006932.jpg",
+            "data/images/004336.jpg",
+            "data/images/004286.jpg",
+            "data/images/001485.jpg",
+            "data/images/006325.jpg",
+            "data/images/004680.jpg",
+            "data/images/005323.jpg",
+            "data/images/000677.jpg",
+            "data/images/003726.jpg",
+            "data/images/005765.jpg"
+          ],
+          "fashionclip": [
+            "data/images/000677.jpg",
+            "data/images/006325.jpg",
+            "data/images/001485.jpg",
+            "data/images/004336.jpg",
+            "data/images/000456.jpg",
+            "data/images/004500.jpg",
+            "data/images/000465.jpg",
+            "data/images/000698.jpg",
+            "data/images/000565.jpg",
+            "data/images/004953.jpg"
+          ],
+          "siglip2": [
+            "data/images/000698.jpg",
+            "data/images/005431.jpg",
+            "data/images/004336.jpg",
+            "data/images/004335.jpg",
+            "data/images/003726.jpg",
+            "data/images/005323.jpg",
+            "data/images/000576.jpg",
+            "data/images/000677.jpg",
+            "data/images/007576.jpg",
+            "data/images/000587.jpg"
+          ],
+          "rrf": [
+            "data/images/004336.jpg",
+            "data/images/000677.jpg",
+            "data/images/000698.jpg",
+            "data/images/006325.jpg",
+            "data/images/004335.jpg",
+            "data/images/004500.jpg",
+            "data/images/005431.jpg",
+            "data/images/000565.jpg",
+            "data/images/004286.jpg",
+            "data/images/005323.jpg"
+          ],
+          "normskor": [
+            "data/images/000677.jpg",
+            "data/images/004336.jpg",
+            "data/images/000698.jpg",
+            "data/images/006325.jpg",
+            "data/images/004335.jpg",
+            "data/images/000565.jpg",
+            "data/images/005431.jpg",
+            "data/images/004500.jpg",
+            "data/images/004286.jpg",
+            "data/images/005323.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.1
+          },
+          "clip": {
+            "tur": 0.1
+          },
+          "fashionclip": {
+            "tur": 0.5
+          },
+          "siglip2": {
+            "tur": 0.4
+          },
+          "rrf": {
+            "tur": 0.3
+          },
+          "normskor": {
+            "tur": 0.3
+          }
+        }
+      },
+      {
+        "sorgu": "testceket_8",
+        "bolge": "Pantolon",
+        "foto": "testceket.jpg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/001284.jpg",
+            "data/images/001714.jpg",
+            "data/images/001780.jpg",
+            "data/images/000219.jpg",
+            "data/images/001843.jpg",
+            "data/images/001785.jpg",
+            "data/images/001210.jpg",
+            "data/images/000326.jpg",
+            "data/images/004934.jpg",
+            "data/images/000324.jpg"
+          ],
+          "clip": [
+            "data/images/000326.jpg",
+            "data/images/002398.jpg",
+            "data/images/001284.jpg",
+            "data/images/033096.jpg",
+            "data/images/000114.jpg",
+            "data/images/001785.jpg",
+            "data/images/001215.jpg",
+            "data/images/001210.jpg",
+            "data/images/001714.jpg",
+            "data/images/001299.jpg"
+          ],
+          "fashionclip": [
+            "data/images/002393.jpg",
+            "data/images/000119.jpg",
+            "data/images/000326.jpg",
+            "data/images/003416.jpg",
+            "data/images/000401.jpg",
+            "data/images/002398.jpg",
+            "data/images/000219.jpg",
+            "data/images/000329.jpg",
+            "data/images/000324.jpg",
+            "data/images/001210.jpg"
+          ],
+          "siglip2": [
+            "data/images/000324.jpg",
+            "data/images/000326.jpg",
+            "data/images/002393.jpg",
+            "data/images/000401.jpg",
+            "data/images/000329.jpg",
+            "data/images/000119.jpg",
+            "data/images/000172.jpg",
+            "data/images/032960.jpg",
+            "data/images/003416.jpg",
+            "data/images/000114.jpg"
+          ],
+          "rrf": [
+            "data/images/002393.jpg",
+            "data/images/000326.jpg",
+            "data/images/000119.jpg",
+            "data/images/000324.jpg",
+            "data/images/000401.jpg",
+            "data/images/000329.jpg",
+            "data/images/003416.jpg",
+            "data/images/002398.jpg",
+            "data/images/000172.jpg",
+            "data/images/000219.jpg"
+          ],
+          "normskor": [
+            "data/images/002393.jpg",
+            "data/images/000326.jpg",
+            "data/images/000119.jpg",
+            "data/images/000324.jpg",
+            "data/images/000401.jpg",
+            "data/images/003416.jpg",
+            "data/images/000329.jpg",
+            "data/images/002398.jpg",
+            "data/images/000172.jpg",
+            "data/images/000219.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.9
+          },
+          "clip": {
+            "tur": 0.8
+          },
+          "fashionclip": {
+            "tur": 0.7
+          },
+          "siglip2": {
+            "tur": 0.7
+          },
+          "rrf": {
+            "tur": 0.7
+          },
+          "normskor": {
+            "tur": 0.7
+          }
+        }
+      },
+      {
+        "sorgu": "test_tshirt_1",
+        "bolge": "Gömlek / Bluz",
+        "foto": "test_tshirt.jpg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/005046.jpg",
+            "data/images/037386.jpg",
+            "data/images/006103.jpg",
+            "data/images/004286.jpg",
+            "data/images/015855.jpg",
+            "data/images/008225.jpg",
+            "data/images/006932.jpg",
+            "data/images/007513.jpg",
+            "data/images/000432.jpg",
+            "data/images/002647.jpg"
+          ],
+          "clip": [
+            "data/images/003836.jpg",
+            "data/images/005046.jpg",
+            "data/images/006176.jpg",
+            "data/images/001942.jpg",
+            "data/images/002647.jpg",
+            "data/images/005780.jpg",
+            "data/images/001923.jpg",
+            "data/images/007077.jpg",
+            "data/images/001924.jpg",
+            "data/images/000185.jpg"
+          ],
+          "fashionclip": [
+            "data/images/008225.jpg",
+            "data/images/002647.jpg",
+            "data/images/005046.jpg",
+            "data/images/015855.jpg",
+            "data/images/006313.jpg",
+            "data/images/037386.jpg",
+            "data/images/040591.jpg",
+            "data/images/005382.jpg",
+            "data/images/001924.jpg",
+            "data/images/004268.jpg"
+          ],
+          "siglip2": [
+            "data/images/008225.jpg",
+            "data/images/038548.jpg",
+            "data/images/040591.jpg",
+            "data/images/006313.jpg",
+            "data/images/037386.jpg",
+            "data/images/007120.jpg",
+            "data/images/005382.jpg",
+            "data/images/005046.jpg",
+            "data/images/006176.jpg",
+            "data/images/015855.jpg"
+          ],
+          "rrf": [
+            "data/images/008225.jpg",
+            "data/images/006313.jpg",
+            "data/images/040591.jpg",
+            "data/images/037386.jpg",
+            "data/images/005046.jpg",
+            "data/images/038548.jpg",
+            "data/images/005382.jpg",
+            "data/images/015855.jpg",
+            "data/images/002647.jpg",
+            "data/images/007120.jpg"
+          ],
+          "normskor": [
+            "data/images/008225.jpg",
+            "data/images/038548.jpg",
+            "data/images/040591.jpg",
+            "data/images/006313.jpg",
+            "data/images/037386.jpg",
+            "data/images/005046.jpg",
+            "data/images/005382.jpg",
+            "data/images/015855.jpg",
+            "data/images/001924.jpg",
+            "data/images/001923.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.1
+          },
+          "clip": {
+            "tur": 0.3
+          },
+          "fashionclip": {
+            "tur": 0.2
+          },
+          "siglip2": {
+            "tur": 0.1
+          },
+          "rrf": {
+            "tur": 0.1
+          },
+          "normskor": {
+            "tur": 0.3
+          }
+        }
+      },
+      {
+        "sorgu": "test_tshirt_8",
+        "bolge": "Pantolon",
+        "foto": "test_tshirt.jpg",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/000119.jpg",
+            "data/images/000181.jpg",
+            "data/images/000298.jpg",
+            "data/images/032692.jpg",
+            "data/images/000371.jpg",
+            "data/images/003509.jpg",
+            "data/images/000172.jpg",
+            "data/images/000244.jpg",
+            "data/images/000340.jpg",
+            "data/images/001759.jpg"
+          ],
+          "clip": [
+            "data/images/000231.jpg",
+            "data/images/000172.jpg",
+            "data/images/000326.jpg",
+            "data/images/003504.jpg",
+            "data/images/000269.jpg",
+            "data/images/001760.jpg",
+            "data/images/000298.jpg",
+            "data/images/000371.jpg",
+            "data/images/000340.jpg",
+            "data/images/002900.jpg"
+          ],
+          "fashionclip": [
+            "data/images/000119.jpg",
+            "data/images/000326.jpg",
+            "data/images/003416.jpg",
+            "data/images/001843.jpg",
+            "data/images/003504.jpg",
+            "data/images/000231.jpg",
+            "data/images/001835.jpg",
+            "data/images/000172.jpg",
+            "data/images/000371.jpg",
+            "data/images/002900.jpg"
+          ],
+          "siglip2": [
+            "data/images/000119.jpg",
+            "data/images/000172.jpg",
+            "data/images/003416.jpg",
+            "data/images/000181.jpg",
+            "data/images/000409.jpg",
+            "data/images/000218.jpg",
+            "data/images/000401.jpg",
+            "data/images/000326.jpg",
+            "data/images/003504.jpg",
+            "data/images/000231.jpg"
+          ],
+          "rrf": [
+            "data/images/000119.jpg",
+            "data/images/003416.jpg",
+            "data/images/000172.jpg",
+            "data/images/000326.jpg",
+            "data/images/003504.jpg",
+            "data/images/000231.jpg",
+            "data/images/000218.jpg",
+            "data/images/000181.jpg",
+            "data/images/000219.jpg",
+            "data/images/000409.jpg"
+          ],
+          "normskor": [
+            "data/images/000119.jpg",
+            "data/images/003416.jpg",
+            "data/images/000172.jpg",
+            "data/images/000326.jpg",
+            "data/images/003504.jpg",
+            "data/images/000231.jpg",
+            "data/images/000218.jpg",
+            "data/images/000219.jpg",
+            "data/images/000114.jpg",
+            "data/images/000181.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.8
+          },
+          "clip": {
+            "tur": 0.8
+          },
+          "fashionclip": {
+            "tur": 0.7
+          },
+          "siglip2": {
+            "tur": 0.8
+          },
+          "rrf": {
+            "tur": 0.8
+          },
+          "normskor": {
+            "tur": 0.8
+          }
+        }
+      },
+      {
+        "sorgu": "01429aaa6213_13",
+        "bolge": "Ayakkabı",
+        "foto": "01429aaa62136fb388c788921b77262ced1a0a3f22067ef08d3cc10e574f53e2.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Crocs/7960367.513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ashworth/7910131.332223.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/FitFlop/7966892.171789.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ALDO/8093359.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057049.382722.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Macbeth/7810901.358802.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Converse Kids/8035500.147.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/FitFlop/7997035.171789.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Converse Kids/8035500.147.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Diesel/8085838.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.4854.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Clae/7908184.236019.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Gola/7641819.121104.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ALDO/8093361.401.jpg",
+            "data/shoes/images/Shoes/Oxfords/Camper/8084235.3.jpg"
+          ],
+          "fashionclip": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Frye/7880665.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.4854.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057237.5291.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.325.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/K-Swiss/7973122.513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Frye/7493372.301559.jpg"
+          ],
+          "siglip2": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057237.5291.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Versace Collection/8087122.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Zigi/8098472.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ECCO/7973595.1513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Steve Madden/7907263.1761.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/FitFlop/8102751.91742.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/FitFlop/7966892.171789.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg"
+          ],
+          "rrf": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057237.5291.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ECCO/7973595.1513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.4854.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Frye/7880665.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Steve Madden/7907263.1761.jpg"
+          ],
+          "normskor": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057237.5291.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.4854.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Frye/7880665.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ECCO/7973595.1513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Levi's&#174; Shoes/7939191.316945.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 1.0
+          },
+          "clip": {
+            "tur": 1.0
+          },
+          "fashionclip": {
+            "tur": 1.0
+          },
+          "siglip2": {
+            "tur": 1.0
+          },
+          "rrf": {
+            "tur": 1.0
+          },
+          "normskor": {
+            "tur": 1.0
+          }
+        }
+      },
+      {
+        "sorgu": "0a9125f4e62b_4",
+        "bolge": "Hırka",
+        "foto": "0a9125f4e62b262b0293ae4f8f9ad668be71a88b670ca11ab253f097e098fbe2.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Flats/Arcopedico/7641697.1781.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos/7695952.240.jpg",
+            "data/images/049419.jpg",
+            "data/images/004286.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Fitzwell/7335897.6.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Yellow Box/8038854.401.jpg",
+            "data/images/012326.jpg",
+            "data/images/005323.jpg",
+            "data/images/008970.jpg",
+            "data/images/003040.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Stride Rite/8021257.158.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Stride Rite/8021256.585.jpg",
+            "data/images/005260.jpg",
+            "data/shoes/images/Shoes/Flats/Betsey Johnson/8114154.10159.jpg",
+            "data/images/011528.jpg",
+            "data/images/012326.jpg",
+            "data/images/007560.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Fitzwell/7335897.6.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Stride Rite/7993721.2295.jpg"
+          ],
+          "fashionclip": [
+            "data/images/038604.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.236674.jpg",
+            "data/images/049419.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/images/004685.jpg",
+            "data/images/019074.jpg",
+            "data/images/001485.jpg",
+            "data/images/004286.jpg",
+            "data/images/025135.jpg",
+            "data/images/005162.jpg"
+          ],
+          "siglip2": [
+            "data/images/019074.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Giesswein/7687350.375044.jpg",
+            "data/images/049419.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos/7695952.240.jpg",
+            "data/images/039232.jpg",
+            "data/images/007545.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/Crocs Kids/7891115.359999.jpg",
+            "data/images/006997.jpg",
+            "data/images/005162.jpg",
+            "data/images/005324.jpg"
+          ],
+          "rrf": [
+            "data/images/049419.jpg",
+            "data/images/019074.jpg",
+            "data/images/039232.jpg",
+            "data/images/004685.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.236674.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/images/005162.jpg",
+            "data/images/007545.jpg",
+            "data/images/038604.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Stride Rite/8021257.158.jpg"
+          ],
+          "normskor": [
+            "data/images/019074.jpg",
+            "data/images/049419.jpg",
+            "data/images/038604.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.236674.jpg",
+            "data/images/004685.jpg",
+            "data/images/039232.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/images/005162.jpg",
+            "data/images/007545.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Giesswein/7687350.375044.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.0
+          },
+          "fashionclip": {
+            "tur": 0.0
+          },
+          "siglip2": {
+            "tur": 0.0
+          },
+          "rrf": {
+            "tur": 0.0
+          },
+          "normskor": {
+            "tur": 0.0
+          }
+        }
+      },
+      {
+        "sorgu": "0a9125f4e62b_11",
+        "bolge": "Elbise",
+        "foto": "0a9125f4e62b262b0293ae4f8f9ad668be71a88b670ca11ab253f097e098fbe2.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/049419.jpg",
+            "data/images/000626.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos/7695952.240.jpg",
+            "data/images/000859.jpg",
+            "data/images/001302.jpg",
+            "data/images/012326.jpg",
+            "data/images/001466.jpg",
+            "data/images/001485.jpg",
+            "data/images/001775.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos Kids/7951907.3.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Shoes/Flats/Betsey Johnson/8114154.10159.jpg",
+            "data/images/046252.jpg",
+            "data/images/004006.jpg",
+            "data/images/049419.jpg",
+            "data/images/001485.jpg",
+            "data/images/000859.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/images/012326.jpg",
+            "data/images/011528.jpg"
+          ],
+          "fashionclip": [
+            "data/images/001210.jpg",
+            "data/images/038604.jpg",
+            "data/images/001215.jpg",
+            "data/images/000626.jpg",
+            "data/images/001485.jpg",
+            "data/images/004685.jpg",
+            "data/images/049419.jpg",
+            "data/images/019074.jpg",
+            "data/images/000326.jpg",
+            "data/images/027342.jpg"
+          ],
+          "siglip2": [
+            "data/shoes/images/Sandals/Flat/Flojos/7695952.240.jpg",
+            "data/images/049419.jpg",
+            "data/images/019074.jpg",
+            "data/images/005112.jpg",
+            "data/images/038604.jpg",
+            "data/images/004685.jpg",
+            "data/images/039232.jpg",
+            "data/images/000626.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/images/001302.jpg"
+          ],
+          "rrf": [
+            "data/images/038604.jpg",
+            "data/images/049419.jpg",
+            "data/images/019074.jpg",
+            "data/images/004685.jpg",
+            "data/images/000626.jpg",
+            "data/images/039232.jpg",
+            "data/images/001210.jpg",
+            "data/images/001215.jpg",
+            "data/images/005112.jpg",
+            "data/images/001302.jpg"
+          ],
+          "normskor": [
+            "data/images/049419.jpg",
+            "data/images/038604.jpg",
+            "data/images/019074.jpg",
+            "data/images/000626.jpg",
+            "data/images/001210.jpg",
+            "data/images/001215.jpg",
+            "data/images/004685.jpg",
+            "data/images/039232.jpg",
+            "data/images/005112.jpg",
+            "data/images/001485.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.0
+          },
+          "fashionclip": {
+            "tur": 0.1
+          },
+          "siglip2": {
+            "tur": 0.1
+          },
+          "rrf": {
+            "tur": 0.1
+          },
+          "normskor": {
+            "tur": 0.1
+          }
+        }
+      },
+      {
+        "sorgu": "223dad0ebc38_3",
+        "bolge": "Kazak",
+        "foto": "223dad0ebc38b53bfdb7878c2784b732fd9b91ebf3ef082725ab6a78cba5a90c.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Clogs and Mules/Keen/7654889.132787.jpg",
+            "data/images/004583.jpg",
+            "data/images/001875.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Patricia Green/7947313.2189.jpg",
+            "data/images/006932.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/FitFlop/7997004.23023.jpg",
+            "data/images/002508.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/Birki's/108961.396.jpg",
+            "data/images/006763.jpg",
+            "data/shoes/images/Shoes/Flats/Ahnu/7886414.1398.jpg"
+          ],
+          "clip": [
+            "data/images/039551.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/FitFlop/7837771.281167.jpg",
+            "data/images/004680.jpg",
+            "data/images/006932.jpg",
+            "data/images/005112.jpg",
+            "data/images/050215.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Patricia Green/7947313.2189.jpg",
+            "data/images/006325.jpg",
+            "data/images/038224.jpg",
+            "data/images/038302.jpg"
+          ],
+          "fashionclip": [
+            "data/images/040063.jpg",
+            "data/images/039551.jpg",
+            "data/images/050215.jpg",
+            "data/images/038302.jpg",
+            "data/images/039811.jpg",
+            "data/images/004680.jpg",
+            "data/images/039833.jpg",
+            "data/images/004583.jpg",
+            "data/images/002398.jpg",
+            "data/images/004286.jpg"
+          ],
+          "siglip2": [
+            "data/images/004583.jpg",
+            "data/images/040063.jpg",
+            "data/images/005436.jpg",
+            "data/images/004680.jpg",
+            "data/images/039111.jpg",
+            "data/images/038435.jpg",
+            "data/images/001875.jpg",
+            "data/images/050023.jpg",
+            "data/images/038302.jpg",
+            "data/images/040748.jpg"
+          ],
+          "rrf": [
+            "data/images/040063.jpg",
+            "data/images/004583.jpg",
+            "data/images/004680.jpg",
+            "data/images/038302.jpg",
+            "data/images/039551.jpg",
+            "data/images/050215.jpg",
+            "data/images/005436.jpg",
+            "data/images/038435.jpg",
+            "data/images/004286.jpg",
+            "data/images/039111.jpg"
+          ],
+          "normskor": [
+            "data/images/040063.jpg",
+            "data/images/004583.jpg",
+            "data/images/004680.jpg",
+            "data/images/038302.jpg",
+            "data/images/039551.jpg",
+            "data/images/005436.jpg",
+            "data/images/050215.jpg",
+            "data/images/038435.jpg",
+            "data/images/039811.jpg",
+            "data/images/039111.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.3
+          },
+          "fashionclip": {
+            "tur": 0.5
+          },
+          "siglip2": {
+            "tur": 0.4
+          },
+          "rrf": {
+            "tur": 0.5
+          },
+          "normskor": {
+            "tur": 0.6
+          }
+        }
+      },
+      {
+        "sorgu": "34603c4fd83d_3",
+        "bolge": "Kazak",
+        "foto": "34603c4fd83d90fc39371f0e69b022ab66d91400ff43705c725699c4914931b1.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/026697.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/Keen/7654889.132787.jpg",
+            "data/images/004583.jpg",
+            "data/images/001875.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Patricia Green/7947313.2189.jpg",
+            "data/images/006932.jpg",
+            "data/images/025981.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/Birki's/108961.396.jpg",
+            "data/images/000739.jpg",
+            "data/images/004286.jpg"
+          ],
+          "clip": [
+            "data/images/005112.jpg",
+            "data/images/039551.jpg",
+            "data/images/004680.jpg",
+            "data/images/006932.jpg",
+            "data/images/001485.jpg",
+            "data/images/006325.jpg",
+            "data/images/005098.jpg",
+            "data/images/005107.jpg",
+            "data/images/050215.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/FitFlop/7837771.281167.jpg"
+          ],
+          "fashionclip": [
+            "data/images/039551.jpg",
+            "data/images/050215.jpg",
+            "data/images/004583.jpg",
+            "data/images/004680.jpg",
+            "data/images/038302.jpg",
+            "data/images/039833.jpg",
+            "data/images/006325.jpg",
+            "data/images/004898.jpg",
+            "data/images/037623.jpg",
+            "data/images/001485.jpg"
+          ],
+          "siglip2": [
+            "data/images/004583.jpg",
+            "data/images/004680.jpg",
+            "data/images/005436.jpg",
+            "data/images/001875.jpg",
+            "data/images/038302.jpg",
+            "data/images/040748.jpg",
+            "data/images/004898.jpg",
+            "data/images/050023.jpg",
+            "data/images/039551.jpg",
+            "data/images/050215.jpg"
+          ],
+          "rrf": [
+            "data/images/004583.jpg",
+            "data/images/004680.jpg",
+            "data/images/039551.jpg",
+            "data/images/038302.jpg",
+            "data/images/050215.jpg",
+            "data/images/004898.jpg",
+            "data/images/005436.jpg",
+            "data/images/037623.jpg",
+            "data/images/004286.jpg",
+            "data/images/025981.jpg"
+          ],
+          "normskor": [
+            "data/images/004583.jpg",
+            "data/images/004680.jpg",
+            "data/images/039551.jpg",
+            "data/images/038302.jpg",
+            "data/images/050215.jpg",
+            "data/images/004898.jpg",
+            "data/images/005436.jpg",
+            "data/images/037623.jpg",
+            "data/images/004286.jpg",
+            "data/images/025981.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.1
+          },
+          "fashionclip": {
+            "tur": 0.4
+          },
+          "siglip2": {
+            "tur": 0.2
+          },
+          "rrf": {
+            "tur": 0.3
+          },
+          "normskor": {
+            "tur": 0.3
+          }
+        }
+      },
+      {
+        "sorgu": "4cda3a4cc296_1",
+        "bolge": "Gömlek / Bluz",
+        "foto": "4cda3a4cc2963847b492041c5f5b1da95029161abbf21ac92dd9370d8712508d.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/002514.jpg",
+            "data/images/001942.jpg",
+            "data/images/003808.jpg",
+            "data/images/003757.jpg",
+            "data/images/003761.jpg",
+            "data/images/002026.jpg",
+            "data/images/004139.jpg",
+            "data/images/004091.jpg",
+            "data/images/002338.jpg",
+            "data/images/014268.jpg"
+          ],
+          "clip": [
+            "data/images/002514.jpg",
+            "data/images/003808.jpg",
+            "data/images/003827.jpg",
+            "data/images/002234.jpg",
+            "data/images/003757.jpg",
+            "data/images/006424.jpg",
+            "data/images/002338.jpg",
+            "data/images/013478.jpg",
+            "data/images/002026.jpg",
+            "data/images/004111.jpg"
+          ],
+          "fashionclip": [
+            "data/images/004139.jpg",
+            "data/images/004091.jpg",
+            "data/images/003761.jpg",
+            "data/images/013478.jpg",
+            "data/images/003693.jpg",
+            "data/images/004092.jpg",
+            "data/images/002515.jpg",
+            "data/images/014268.jpg",
+            "data/images/002225.jpg",
+            "data/images/004111.jpg"
+          ],
+          "siglip2": [
+            "data/images/002514.jpg",
+            "data/images/004092.jpg",
+            "data/images/003761.jpg",
+            "data/images/002508.jpg",
+            "data/images/004111.jpg",
+            "data/images/004107.jpg",
+            "data/images/004028.jpg",
+            "data/images/002234.jpg",
+            "data/images/002480.jpg",
+            "data/images/004139.jpg"
+          ],
+          "rrf": [
+            "data/images/003761.jpg",
+            "data/images/004092.jpg",
+            "data/images/004139.jpg",
+            "data/images/004091.jpg",
+            "data/images/004111.jpg",
+            "data/images/002514.jpg",
+            "data/images/002234.jpg",
+            "data/images/003693.jpg",
+            "data/images/002225.jpg",
+            "data/images/003757.jpg"
+          ],
+          "normskor": [
+            "data/images/004092.jpg",
+            "data/images/003761.jpg",
+            "data/images/004139.jpg",
+            "data/images/002514.jpg",
+            "data/images/004091.jpg",
+            "data/images/004111.jpg",
+            "data/images/002234.jpg",
+            "data/images/003693.jpg",
+            "data/images/002225.jpg",
+            "data/images/003757.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.5
+          },
+          "clip": {
+            "tur": 0.5
+          },
+          "fashionclip": {
+            "tur": 0.4
+          },
+          "siglip2": {
+            "tur": 0.4
+          },
+          "rrf": {
+            "tur": 0.3
+          },
+          "normskor": {
+            "tur": 0.3
+          }
+        }
+      },
+      {
+        "sorgu": "6468dd034b9c_13",
+        "bolge": "Ayakkabı",
+        "foto": "6468dd034b9c0e7a18eaddaa8332f80f9f762fa25fec23fdd2d993c405e4dc9b.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/FitFlop/7966892.171789.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ashworth/7910131.332223.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057049.382722.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Converse Kids/8035500.147.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Macbeth/7810901.358802.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Converse/8033739.374321.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/FitFlop/7997035.171789.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SeaVees/7824712.364193.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Converse Kids/8035500.147.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Diesel/8085838.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.4854.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ALDO/8093361.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8073965.3320.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Gola/7641819.121104.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Pro-Keds/7995860.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg"
+          ],
+          "fashionclip": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Frye/7880665.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057237.5291.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Frye/7493372.301559.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.4854.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.325.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/K-Swiss/7973122.513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg"
+          ],
+          "siglip2": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057237.5291.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Versace Collection/8087122.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/FitFlop/8102751.91742.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ECCO/7973595.1513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/FitFlop/7966892.171789.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7869461.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg"
+          ],
+          "rrf": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057237.5291.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ECCO/7973595.1513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Frye/7880665.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.4854.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Versace Collection/8087122.3.jpg"
+          ],
+          "normskor": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Salvatore Ferragamo/8057237.5291.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.7836.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7746510.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/True Religion/8034201.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Cole Haan/7966442.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Frye/7880665.9.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ben Sherman/8015263.4854.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ECCO/7973595.1513.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Versace Collection/8087122.3.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 1.0
+          },
+          "clip": {
+            "tur": 1.0
+          },
+          "fashionclip": {
+            "tur": 1.0
+          },
+          "siglip2": {
+            "tur": 1.0
+          },
+          "rrf": {
+            "tur": 1.0
+          },
+          "normskor": {
+            "tur": 1.0
+          }
+        }
+      },
+      {
+        "sorgu": "6557de08f5ec_3",
+        "bolge": "Kazak",
+        "foto": "6557de08f5ecf9a73396499f3217ae00e2f487473309b87f1862eaec524e8bd7.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/010726.jpg",
+            "data/images/046070.jpg",
+            "data/images/049082.jpg",
+            "data/images/002243.jpg",
+            "data/images/037627.jpg",
+            "data/images/038298.jpg",
+            "data/images/002950.jpg",
+            "data/images/043563.jpg",
+            "data/images/008459.jpg",
+            "data/images/006770.jpg"
+          ],
+          "clip": [
+            "data/images/050215.jpg",
+            "data/images/046070.jpg",
+            "data/images/038302.jpg",
+            "data/images/037627.jpg",
+            "data/images/046298.jpg",
+            "data/images/005112.jpg",
+            "data/images/048512.jpg",
+            "data/images/000143.jpg",
+            "data/images/006782.jpg",
+            "data/images/046266.jpg"
+          ],
+          "fashionclip": [
+            "data/images/046070.jpg",
+            "data/images/039915.jpg",
+            "data/images/050215.jpg",
+            "data/images/038302.jpg",
+            "data/images/026038.jpg",
+            "data/images/008459.jpg",
+            "data/images/039232.jpg",
+            "data/images/049082.jpg",
+            "data/images/038298.jpg",
+            "data/images/037627.jpg"
+          ],
+          "siglip2": [
+            "data/images/039915.jpg",
+            "data/images/008459.jpg",
+            "data/images/037627.jpg",
+            "data/images/039232.jpg",
+            "data/images/038302.jpg",
+            "data/images/010726.jpg",
+            "data/images/038298.jpg",
+            "data/images/004680.jpg",
+            "data/images/045671.jpg",
+            "data/images/040642.jpg"
+          ],
+          "rrf": [
+            "data/images/039915.jpg",
+            "data/images/008459.jpg",
+            "data/images/038302.jpg",
+            "data/images/039232.jpg",
+            "data/images/037627.jpg",
+            "data/images/046070.jpg",
+            "data/images/050215.jpg",
+            "data/images/038298.jpg",
+            "data/images/010726.jpg",
+            "data/images/004680.jpg"
+          ],
+          "normskor": [
+            "data/images/039915.jpg",
+            "data/images/008459.jpg",
+            "data/images/037627.jpg",
+            "data/images/038302.jpg",
+            "data/images/039232.jpg",
+            "data/images/046070.jpg",
+            "data/images/050215.jpg",
+            "data/images/038298.jpg",
+            "data/images/010726.jpg",
+            "data/images/004680.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.2
+          },
+          "clip": {
+            "tur": 0.2
+          },
+          "fashionclip": {
+            "tur": 0.5
+          },
+          "siglip2": {
+            "tur": 0.5
+          },
+          "rrf": {
+            "tur": 0.5
+          },
+          "normskor": {
+            "tur": 0.5
+          }
+        }
+      },
+      {
+        "sorgu": "704239dfeb6f_1",
+        "bolge": "Gömlek / Bluz",
+        "foto": "704239dfeb6f96cbcf74b126b3b88e1e520a8cd049b03acc9d2e57f4e2486e0d.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/001859.jpg",
+            "data/images/000565.jpg",
+            "data/images/001967.jpg",
+            "data/images/002647.jpg",
+            "data/images/006932.jpg",
+            "data/images/004111.jpg",
+            "data/images/004286.jpg",
+            "data/images/037086.jpg",
+            "data/images/005407.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos Kids/7951907.3.jpg"
+          ],
+          "clip": [
+            "data/images/005346.jpg",
+            "data/images/006932.jpg",
+            "data/images/005112.jpg",
+            "data/images/004111.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos Kids/7951907.3.jpg",
+            "data/images/005626.jpg",
+            "data/images/006012.jpg",
+            "data/shoes/images/Shoes/Flats/Elizabeth and James/8065051.106.jpg",
+            "data/images/003925.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg"
+          ],
+          "fashionclip": [
+            "data/images/002647.jpg",
+            "data/images/022526.jpg",
+            "data/images/002398.jpg",
+            "data/images/005346.jpg",
+            "data/images/022521.jpg",
+            "data/images/037623.jpg",
+            "data/images/016849.jpg",
+            "data/images/002419.jpg",
+            "data/images/004907.jpg",
+            "data/images/005931.jpg"
+          ],
+          "siglip2": [
+            "data/images/001859.jpg",
+            "data/images/006012.jpg",
+            "data/images/007412.jpg",
+            "data/images/005107.jpg",
+            "data/images/005346.jpg",
+            "data/images/026894.jpg",
+            "data/images/016849.jpg",
+            "data/images/037086.jpg",
+            "data/images/001923.jpg",
+            "data/images/003905.jpg"
+          ],
+          "rrf": [
+            "data/images/005346.jpg",
+            "data/images/016849.jpg",
+            "data/images/002647.jpg",
+            "data/images/001859.jpg",
+            "data/images/037086.jpg",
+            "data/images/022521.jpg",
+            "data/images/007412.jpg",
+            "data/images/002419.jpg",
+            "data/images/022526.jpg",
+            "data/images/003621.jpg"
+          ],
+          "normskor": [
+            "data/images/002647.jpg",
+            "data/images/005346.jpg",
+            "data/images/016849.jpg",
+            "data/images/022526.jpg",
+            "data/images/022521.jpg",
+            "data/images/037086.jpg",
+            "data/images/002419.jpg",
+            "data/images/001859.jpg",
+            "data/images/003621.jpg",
+            "data/images/037623.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.2
+          },
+          "clip": {
+            "tur": 0.0
+          },
+          "fashionclip": {
+            "tur": 0.2
+          },
+          "siglip2": {
+            "tur": 0.2
+          },
+          "rrf": {
+            "tur": 0.2
+          },
+          "normskor": {
+            "tur": 0.2
+          }
+        }
+      },
+      {
+        "sorgu": "704239dfeb6f_4",
+        "bolge": "Hırka",
+        "foto": "704239dfeb6f96cbcf74b126b3b88e1e520a8cd049b03acc9d2e57f4e2486e0d.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Slippers/Slipper Flats/Sorel/7421652.41122.jpg",
+            "data/shoes/images/Sandals/Flat/Reef/7884407.373807.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7387931.236667.jpg",
+            "data/shoes/images/Boots/Mid-Calf/SKECHERS/8075975.18.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.401.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Patricia Green/8052663.401.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029122.18.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Roxy/8047884.3.jpg",
+            "data/shoes/images/Shoes/Flats/Big Buddha/8045769.1761.jpg",
+            "data/images/001505.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Slippers/Slipper Flats/Patricia Green/8052663.401.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Reef/7515287.17449.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Roxy/8047884.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Reef/7515287.224486.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Vera Bradley/8086412.372076.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.401.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.559.jpg",
+            "data/shoes/images/Sandals/Flat/Reef/8031300.249.jpg",
+            "data/shoes/images/Boots/Ankle/Haflinger Kids/7968474.1392.jpg",
+            "data/shoes/images/Shoes/Flats/Blowfish/8070343.388321.jpg"
+          ],
+          "fashionclip": [
+            "data/images/050215.jpg",
+            "data/images/027166.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Vera Bradley/8086412.372076.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.559.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8084906.559.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.401.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Roxy/8047884.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/smartdogs/8086639.395050.jpg",
+            "data/shoes/images/Shoes/Flats/Lucky Brand/8117716.289.jpg",
+            "data/images/001505.jpg"
+          ],
+          "siglip2": [
+            "data/images/050215.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/smartdogs/8086639.395050.jpg",
+            "data/shoes/images/Shoes/Flats/Lucky Brand/8117716.289.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Vera Bradley/8086412.372076.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Roxy/8047884.3.jpg",
+            "data/shoes/images/Shoes/Prewalker/Bloch Kids/7708895.188713.jpg",
+            "data/shoes/images/Boots/Ankle/Patagonia Kids/7788789.346238.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029122.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.559.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029122.18.jpg"
+          ],
+          "rrf": [
+            "data/images/050215.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Vera Bradley/8086412.372076.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/smartdogs/8086639.395050.jpg",
+            "data/shoes/images/Shoes/Flats/Lucky Brand/8117716.289.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Roxy/8047884.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.559.jpg",
+            "data/images/001505.jpg",
+            "data/shoes/images/Boots/Ankle/Patagonia Kids/7788789.346238.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8084906.559.jpg",
+            "data/shoes/images/Boots/Ankle/Ralph Lauren Layette Kids/8025295.157163.jpg"
+          ],
+          "normskor": [
+            "data/images/050215.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Vera Bradley/8086412.372076.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.559.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/smartdogs/8086639.395050.jpg",
+            "data/shoes/images/Shoes/Flats/Lucky Brand/8117716.289.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Roxy/8047884.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8084906.559.jpg",
+            "data/images/001505.jpg",
+            "data/shoes/images/Boots/Ankle/Patagonia Kids/7788789.346238.jpg",
+            "data/images/027166.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.0
+          },
+          "fashionclip": {
+            "tur": 0.0
+          },
+          "siglip2": {
+            "tur": 0.0
+          },
+          "rrf": {
+            "tur": 0.0
+          },
+          "normskor": {
+            "tur": 0.0
+          }
+        }
+      },
+      {
+        "sorgu": "704239dfeb6f_8",
+        "bolge": "Pantolon",
+        "foto": "704239dfeb6f96cbcf74b126b3b88e1e520a8cd049b03acc9d2e57f4e2486e0d.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Flats/Elizabeth and James/8065051.106.jpg",
+            "data/images/001714.jpg",
+            "data/images/038604.jpg",
+            "data/images/001780.jpg",
+            "data/images/000880.jpg",
+            "data/images/026805.jpg",
+            "data/images/000336.jpg",
+            "data/images/001485.jpg",
+            "data/images/000859.jpg",
+            "data/images/004006.jpg"
+          ],
+          "clip": [
+            "data/images/001457.jpg",
+            "data/images/003450.jpg",
+            "data/images/001302.jpg",
+            "data/images/000326.jpg",
+            "data/images/004006.jpg",
+            "data/images/003900.jpg",
+            "data/images/003637.jpg",
+            "data/images/000336.jpg",
+            "data/images/001210.jpg",
+            "data/images/038604.jpg"
+          ],
+          "fashionclip": [
+            "data/images/003637.jpg",
+            "data/images/000880.jpg",
+            "data/images/000326.jpg",
+            "data/images/001210.jpg",
+            "data/images/003900.jpg",
+            "data/images/001485.jpg",
+            "data/images/001780.jpg",
+            "data/images/000859.jpg",
+            "data/images/026697.jpg",
+            "data/images/038604.jpg"
+          ],
+          "siglip2": [
+            "data/images/038604.jpg",
+            "data/images/003637.jpg",
+            "data/images/000336.jpg",
+            "data/images/026805.jpg",
+            "data/images/001485.jpg",
+            "data/images/000880.jpg",
+            "data/images/001215.jpg",
+            "data/images/001210.jpg",
+            "data/images/003900.jpg",
+            "data/images/004898.jpg"
+          ],
+          "rrf": [
+            "data/images/003637.jpg",
+            "data/images/000880.jpg",
+            "data/images/038604.jpg",
+            "data/images/001210.jpg",
+            "data/images/001485.jpg",
+            "data/images/000326.jpg",
+            "data/images/003900.jpg",
+            "data/images/000336.jpg",
+            "data/images/026697.jpg",
+            "data/images/001780.jpg"
+          ],
+          "normskor": [
+            "data/images/003637.jpg",
+            "data/images/000880.jpg",
+            "data/images/038604.jpg",
+            "data/images/001210.jpg",
+            "data/images/001485.jpg",
+            "data/images/000326.jpg",
+            "data/images/003900.jpg",
+            "data/images/000336.jpg",
+            "data/images/001780.jpg",
+            "data/images/001215.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.6
+          },
+          "clip": {
+            "tur": 0.5
+          },
+          "fashionclip": {
+            "tur": 0.6
+          },
+          "siglip2": {
+            "tur": 0.5
+          },
+          "rrf": {
+            "tur": 0.6
+          },
+          "normskor": {
+            "tur": 0.7
+          }
+        }
+      },
+      {
+        "sorgu": "7e9acc10197d_9",
+        "bolge": "Şort",
+        "foto": "7e9acc10197dd9181de80d1895735e1b7c73d08fdd8a2cdfec5cdcedb6a5784a.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Reebok/8071416.373869.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8015116.81441.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Aetrex/7415368.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ECCO Sport/8034692.374659.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886313.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931187.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Golf/8016718.43716.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Mizuno/8067312.1522.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Stride Rite/7999811.410.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8014150.2551.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Saucony/7707745.755.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ryka/7884232.323523.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Aetrex/7415368.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Reebok Kids/7496534.5078.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886310.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Reebok/7975542.45801.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SKECHERS/7882757.6020.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SKECHERS/8065327.7102.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931187.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Mizuno/8067312.750.jpg"
+          ],
+          "fashionclip": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886313.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650158.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Aetrex/7415368.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Avia/7743057.273129.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7973709.220376.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Aetrex/7415186.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Orthaheel/7784870.1412.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931187.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Brooks/7414348.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Avia/7819536.300832.jpg"
+          ],
+          "siglip2": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931187.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931190.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650158.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886310.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886313.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886303.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7626936.5.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931213.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Avia/7743057.273129.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Avia/7339832.155860.jpg"
+          ],
+          "rrf": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650158.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886313.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931187.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Avia/7743057.273129.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931190.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Aetrex/7415368.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886310.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7973709.220376.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Avia/7339832.155860.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Aetrex/7415186.14.jpg"
+          ],
+          "normskor": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650158.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886313.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931187.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931190.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886310.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Aetrex/7415368.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Avia/7743057.273129.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7973709.220376.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Avia/7339832.155860.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931213.3.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.0
+          },
+          "fashionclip": {
+            "tur": 0.0
+          },
+          "siglip2": {
+            "tur": 0.0
+          },
+          "rrf": {
+            "tur": 0.0
+          },
+          "normskor": {
+            "tur": 0.0
+          }
+        }
+      },
+      {
+        "sorgu": "7e9acc10197d_13",
+        "bolge": "Ayakkabı",
+        "foto": "7e9acc10197dd9181de80d1895735e1b7c73d08fdd8a2cdfec5cdcedb6a5784a.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Sandals/Flat/Reef/8031300.3.jpg",
+            "data/shoes/images/Sandals/Flat/Sperry Top-Sider/7872156.19916.jpg",
+            "data/shoes/images/Shoes/Flats/Me Too/8133989.14.jpg",
+            "data/shoes/images/Shoes/Flats/Blowfish/8070488.388393.jpg",
+            "data/shoes/images/Shoes/Flats/Betsey Johnson/8114154.89.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.4917.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.3.jpg",
+            "data/shoes/images/Sandals/Flat/Splendid/8048588.3.jpg",
+            "data/shoes/images/Shoes/Flats/Cole Haan/7667036.76.jpg",
+            "data/shoes/images/Shoes/Flats/Ted Baker/8035170.139.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Sandals/Flat/Keen/7630111.390874.jpg",
+            "data/shoes/images/Sandals/Flat/Sperry Top-Sider/7872156.4766.jpg",
+            "data/shoes/images/Shoes/Flats/Me Too/8133989.14.jpg",
+            "data/shoes/images/Sandals/Flat/Keen/7630111.387216.jpg",
+            "data/shoes/images/Sandals/Flat/Reef/8031300.3.jpg",
+            "data/shoes/images/Shoes/Flats/Blowfish/8070488.388393.jpg",
+            "data/shoes/images/Shoes/Flats/Marc by Marc Jacobs/8063867.11196.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.5.jpg",
+            "data/shoes/images/Shoes/Flats/Betsey Johnson/8114154.89.jpg",
+            "data/shoes/images/Sandals/Flat/Roxy/8089877.764.jpg"
+          ],
+          "fashionclip": [
+            "data/shoes/images/Shoes/Flats/Burberry/8039368.183092.jpg",
+            "data/shoes/images/Sandals/Flat/KORS Michael Kors/8061617.3.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/8041718.20704.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Capezio/7633710.3.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/7974743.392850.jpg",
+            "data/shoes/images/Shoes/Flats/Bedstu/8068867.76.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Vibram FiveFingers/8146817.415821.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Justin/8085059.401.jpg",
+            "data/shoes/images/Shoes/Loafers/Joe's Jeans/8079909.2500.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Vibram FiveFingers/8146819.415822.jpg"
+          ],
+          "siglip2": [
+            "data/shoes/images/Shoes/Flats/Bloch Kids/7709282.3.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Capezio/7633710.3.jpg",
+            "data/shoes/images/Shoes/Flats/Burberry/8039368.183092.jpg",
+            "data/shoes/images/Sandals/Flat/Rocket Dog/8082606.393874.jpg",
+            "data/shoes/images/Shoes/Flats/Cole Haan/7667036.181507.jpg",
+            "data/shoes/images/Shoes/Prewalker/Bloch Kids/7827445.46730.jpg",
+            "data/shoes/images/Sandals/Flat/SKECHERS/8081442.7914.jpg",
+            "data/shoes/images/Sandals/Flat/Sperry Top-Sider/7907548.112458.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos Kids/7951907.3.jpg",
+            "data/shoes/images/Shoes/Flats/Nine West/8113479.21224.jpg"
+          ],
+          "rrf": [
+            "data/shoes/images/Shoes/Flats/Burberry/8039368.183092.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Capezio/7633710.3.jpg",
+            "data/shoes/images/Sandals/Flat/KORS Michael Kors/8061617.3.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/7974743.392850.jpg",
+            "data/shoes/images/Shoes/Loafers/Joe's Jeans/8079909.2500.jpg",
+            "data/shoes/images/Shoes/Flats/Cole Haan/7667036.181507.jpg",
+            "data/shoes/images/Shoes/Flats/Bloch Kids/7709282.3.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/8041718.20704.jpg",
+            "data/shoes/images/Shoes/Flats/Nine West/8113479.21224.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Vibram FiveFingers/8146819.415822.jpg"
+          ],
+          "normskor": [
+            "data/shoes/images/Shoes/Flats/Burberry/8039368.183092.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Capezio/7633710.3.jpg",
+            "data/shoes/images/Sandals/Flat/KORS Michael Kors/8061617.3.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/7974743.392850.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/8041718.20704.jpg",
+            "data/shoes/images/Shoes/Loafers/Joe's Jeans/8079909.2500.jpg",
+            "data/shoes/images/Shoes/Flats/Bloch Kids/7709282.3.jpg",
+            "data/shoes/images/Shoes/Flats/Cole Haan/7667036.181507.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Vibram FiveFingers/8146819.415822.jpg",
+            "data/shoes/images/Shoes/Flats/Bedstu/8068867.935.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 1.0
+          },
+          "clip": {
+            "tur": 1.0
+          },
+          "fashionclip": {
+            "tur": 1.0
+          },
+          "siglip2": {
+            "tur": 1.0
+          },
+          "rrf": {
+            "tur": 1.0
+          },
+          "normskor": {
+            "tur": 1.0
+          }
+        }
+      },
+      {
+        "sorgu": "89cd95c9fe04_8",
+        "bolge": "Pantolon",
+        "foto": "89cd95c9fe04b02ae0b1ee55ccb655e8f4552b9d2a35659bc001662b1a5400c0.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/001661.jpg",
+            "data/images/001634.jpg",
+            "data/images/001505.jpg",
+            "data/images/001299.jpg",
+            "data/images/002839.jpg",
+            "data/images/000009.jpg",
+            "data/images/001210.jpg",
+            "data/images/000198.jpg",
+            "data/images/002694.jpg",
+            "data/images/003487.jpg"
+          ],
+          "clip": [
+            "data/images/001505.jpg",
+            "data/images/000143.jpg",
+            "data/images/001299.jpg",
+            "data/images/003040.jpg",
+            "data/images/001210.jpg",
+            "data/images/001100.jpg",
+            "data/images/001661.jpg",
+            "data/images/001281.jpg",
+            "data/images/001137.jpg",
+            "data/images/000009.jpg"
+          ],
+          "fashionclip": [
+            "data/images/001210.jpg",
+            "data/images/001505.jpg",
+            "data/images/001634.jpg",
+            "data/images/000009.jpg",
+            "data/images/001344.jpg",
+            "data/images/001766.jpg",
+            "data/images/000143.jpg",
+            "data/images/001298.jpg",
+            "data/images/000198.jpg",
+            "data/images/001100.jpg"
+          ],
+          "siglip2": [
+            "data/images/000198.jpg",
+            "data/images/001215.jpg",
+            "data/images/000405.jpg",
+            "data/images/001299.jpg",
+            "data/images/001298.jpg",
+            "data/images/001210.jpg",
+            "data/images/001344.jpg",
+            "data/images/000009.jpg",
+            "data/images/001634.jpg",
+            "data/images/001505.jpg"
+          ],
+          "rrf": [
+            "data/images/001210.jpg",
+            "data/images/001505.jpg",
+            "data/images/001344.jpg",
+            "data/images/000198.jpg",
+            "data/images/001634.jpg",
+            "data/images/000009.jpg",
+            "data/images/001215.jpg",
+            "data/images/001298.jpg",
+            "data/images/001299.jpg",
+            "data/images/000405.jpg"
+          ],
+          "normskor": [
+            "data/images/001210.jpg",
+            "data/images/001505.jpg",
+            "data/images/000198.jpg",
+            "data/images/001634.jpg",
+            "data/images/000009.jpg",
+            "data/images/001344.jpg",
+            "data/images/001298.jpg",
+            "data/images/001215.jpg",
+            "data/images/001299.jpg",
+            "data/images/000405.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.7
+          },
+          "clip": {
+            "tur": 0.9
+          },
+          "fashionclip": {
+            "tur": 1.0
+          },
+          "siglip2": {
+            "tur": 1.0
+          },
+          "rrf": {
+            "tur": 1.0
+          },
+          "normskor": {
+            "tur": 1.0
+          }
+        }
+      },
+      {
+        "sorgu": "89cd95c9fe04_13",
+        "bolge": "Ayakkabı",
+        "foto": "89cd95c9fe04b02ae0b1ee55ccb655e8f4552b9d2a35659bc001662b1a5400c0.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8074235.742.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.6720.jpg",
+            "data/images/000114.jpg",
+            "data/images/000111.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.372146.jpg",
+            "data/images/000143.jpg",
+            "data/images/001100.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Rocket Dog/7205813.393610.jpg",
+            "data/images/000565.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Converse/8034055.72.jpg"
+          ],
+          "clip": [
+            "data/images/000329.jpg",
+            "data/images/001505.jpg",
+            "data/images/001299.jpg",
+            "data/images/001205.jpg",
+            "data/images/001298.jpg",
+            "data/images/000114.jpg",
+            "data/images/000957.jpg",
+            "data/images/000111.jpg",
+            "data/images/002928.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.6720.jpg"
+          ],
+          "fashionclip": [
+            "data/images/001505.jpg",
+            "data/images/001210.jpg",
+            "data/images/000329.jpg",
+            "data/images/001205.jpg",
+            "data/images/000143.jpg",
+            "data/images/001281.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8074235.742.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7976093.372135.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7549521.320536.jpg",
+            "data/images/001678.jpg"
+          ],
+          "siglip2": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8074235.742.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8014150.2551.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7976093.372135.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7549521.320536.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.6720.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Outdoor/7921351.383041.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.97669.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Vans/7980754.9270.jpg",
+            "data/images/001148.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.372146.jpg"
+          ],
+          "rrf": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8074235.742.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7976093.372135.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7549521.320536.jpg",
+            "data/images/001505.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8014150.2551.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.6720.jpg",
+            "data/images/001281.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.97669.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Outdoor/7921351.383041.jpg",
+            "data/images/001678.jpg"
+          ],
+          "normskor": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8074235.742.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7976093.372135.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8014150.2551.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7549521.320536.jpg",
+            "data/images/001505.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.6720.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Outdoor/7921351.383041.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Originals/7599376.97669.jpg",
+            "data/images/001281.jpg",
+            "data/images/000565.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.5
+          },
+          "clip": {
+            "tur": 0.1
+          },
+          "fashionclip": {
+            "tur": 0.3
+          },
+          "siglip2": {
+            "tur": 0.9
+          },
+          "rrf": {
+            "tur": 0.7
+          },
+          "normskor": {
+            "tur": 0.7
+          }
+        }
+      },
+      {
+        "sorgu": "983129ac1194_11",
+        "bolge": "Elbise",
+        "foto": "983129ac119434d6bee6469a4cf4382975fd9a4bc43882dfbbc2e76556b77a0b.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/049285.jpg",
+            "data/images/031017.jpg",
+            "data/images/020490.jpg",
+            "data/images/024248.jpg",
+            "data/images/008781.jpg",
+            "data/images/035251.jpg",
+            "data/images/014867.jpg",
+            "data/images/020774.jpg",
+            "data/images/019324.jpg",
+            "data/images/014474.jpg"
+          ],
+          "clip": [
+            "data/images/020490.jpg",
+            "data/images/031017.jpg",
+            "data/images/024248.jpg",
+            "data/images/018222.jpg",
+            "data/images/030285.jpg",
+            "data/images/010169.jpg",
+            "data/images/018821.jpg",
+            "data/images/019324.jpg",
+            "data/images/013478.jpg",
+            "data/images/023482.jpg"
+          ],
+          "fashionclip": [
+            "data/images/020490.jpg",
+            "data/images/046261.jpg",
+            "data/images/018222.jpg",
+            "data/images/010169.jpg",
+            "data/images/027342.jpg",
+            "data/images/023601.jpg",
+            "data/images/017730.jpg",
+            "data/images/031017.jpg",
+            "data/images/019241.jpg",
+            "data/images/048195.jpg"
+          ],
+          "siglip2": [
+            "data/images/023601.jpg",
+            "data/images/018222.jpg",
+            "data/images/020490.jpg",
+            "data/images/023083.jpg",
+            "data/images/020127.jpg",
+            "data/images/018817.jpg",
+            "data/images/011658.jpg",
+            "data/images/017730.jpg",
+            "data/images/026381.jpg",
+            "data/images/046261.jpg"
+          ],
+          "rrf": [
+            "data/images/020490.jpg",
+            "data/images/018222.jpg",
+            "data/images/023601.jpg",
+            "data/images/046261.jpg",
+            "data/images/023083.jpg",
+            "data/images/010169.jpg",
+            "data/images/017730.jpg",
+            "data/images/027342.jpg",
+            "data/images/011658.jpg",
+            "data/images/018817.jpg"
+          ],
+          "normskor": [
+            "data/images/020490.jpg",
+            "data/images/023601.jpg",
+            "data/images/018222.jpg",
+            "data/images/046261.jpg",
+            "data/images/023083.jpg",
+            "data/images/010169.jpg",
+            "data/images/017730.jpg",
+            "data/images/027342.jpg",
+            "data/images/011658.jpg",
+            "data/images/018817.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.4
+          },
+          "clip": {
+            "tur": 0.6
+          },
+          "fashionclip": {
+            "tur": 0.5
+          },
+          "siglip2": {
+            "tur": 0.7
+          },
+          "rrf": {
+            "tur": 0.6
+          },
+          "normskor": {
+            "tur": 0.6
+          }
+        }
+      },
+      {
+        "sorgu": "ae41729e9528_3",
+        "bolge": "Kazak",
+        "foto": "ae41729e9528a82508ef8aaac6b73c5fd9c76071a428d15b9c1b15fe82c2c6ee.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/010726.jpg",
+            "data/images/046070.jpg",
+            "data/images/037627.jpg",
+            "data/images/002243.jpg",
+            "data/images/001670.jpg",
+            "data/images/049082.jpg",
+            "data/images/040012.jpg",
+            "data/images/004834.jpg",
+            "data/images/005162.jpg",
+            "data/images/002950.jpg"
+          ],
+          "clip": [
+            "data/images/046070.jpg",
+            "data/images/050215.jpg",
+            "data/images/005112.jpg",
+            "data/images/037627.jpg",
+            "data/images/006782.jpg",
+            "data/images/038302.jpg",
+            "data/images/040748.jpg",
+            "data/images/004680.jpg",
+            "data/images/006776.jpg",
+            "data/images/023179.jpg"
+          ],
+          "fashionclip": [
+            "data/images/046070.jpg",
+            "data/images/040012.jpg",
+            "data/images/008459.jpg",
+            "data/images/038302.jpg",
+            "data/images/037627.jpg",
+            "data/images/050215.jpg",
+            "data/images/039551.jpg",
+            "data/images/010726.jpg",
+            "data/images/049082.jpg",
+            "data/images/004680.jpg"
+          ],
+          "siglip2": [
+            "data/images/008459.jpg",
+            "data/images/037627.jpg",
+            "data/images/040012.jpg",
+            "data/images/010726.jpg",
+            "data/images/050694.jpg",
+            "data/images/038302.jpg",
+            "data/images/040642.jpg",
+            "data/images/050215.jpg",
+            "data/images/037623.jpg",
+            "data/images/004556.jpg"
+          ],
+          "rrf": [
+            "data/images/008459.jpg",
+            "data/images/040012.jpg",
+            "data/images/037627.jpg",
+            "data/images/038302.jpg",
+            "data/images/010726.jpg",
+            "data/images/050215.jpg",
+            "data/images/046070.jpg",
+            "data/images/004680.jpg",
+            "data/images/039551.jpg",
+            "data/images/037623.jpg"
+          ],
+          "normskor": [
+            "data/images/040012.jpg",
+            "data/images/008459.jpg",
+            "data/images/037627.jpg",
+            "data/images/038302.jpg",
+            "data/images/046070.jpg",
+            "data/images/010726.jpg",
+            "data/images/050215.jpg",
+            "data/images/039551.jpg",
+            "data/images/004680.jpg",
+            "data/images/037623.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.2
+          },
+          "clip": {
+            "tur": 0.2
+          },
+          "fashionclip": {
+            "tur": 0.4
+          },
+          "siglip2": {
+            "tur": 0.4
+          },
+          "rrf": {
+            "tur": 0.5
+          },
+          "normskor": {
+            "tur": 0.5
+          }
+        }
+      },
+      {
+        "sorgu": "ae41729e9528_8",
+        "bolge": "Pantolon",
+        "foto": "ae41729e9528a82508ef8aaac6b73c5fd9c76071a428d15b9c1b15fe82c2c6ee.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/002398.jpg",
+            "data/images/002900.jpg",
+            "data/images/001785.jpg",
+            "data/images/001210.jpg",
+            "data/images/000326.jpg",
+            "data/images/001215.jpg",
+            "data/images/000172.jpg",
+            "data/images/003114.jpg",
+            "data/images/003627.jpg",
+            "data/images/000859.jpg"
+          ],
+          "clip": [
+            "data/images/001302.jpg",
+            "data/images/002398.jpg",
+            "data/images/000326.jpg",
+            "data/images/001714.jpg",
+            "data/images/001835.jpg",
+            "data/images/000114.jpg",
+            "data/images/001485.jpg",
+            "data/images/003504.jpg",
+            "data/images/001785.jpg",
+            "data/images/003900.jpg"
+          ],
+          "fashionclip": [
+            "data/images/001210.jpg",
+            "data/images/002393.jpg",
+            "data/images/002398.jpg",
+            "data/images/001220.jpg",
+            "data/images/029230.jpg",
+            "data/images/001215.jpg",
+            "data/images/001785.jpg",
+            "data/images/003900.jpg",
+            "data/images/000326.jpg",
+            "data/images/001843.jpg"
+          ],
+          "siglip2": [
+            "data/images/032960.jpg",
+            "data/images/000172.jpg",
+            "data/images/001775.jpg",
+            "data/images/001302.jpg",
+            "data/images/001215.jpg",
+            "data/images/002393.jpg",
+            "data/images/000114.jpg",
+            "data/images/000231.jpg",
+            "data/images/000326.jpg",
+            "data/images/001312.jpg"
+          ],
+          "rrf": [
+            "data/images/002393.jpg",
+            "data/images/001215.jpg",
+            "data/images/000172.jpg",
+            "data/images/002398.jpg",
+            "data/images/032960.jpg",
+            "data/images/001302.jpg",
+            "data/images/001220.jpg",
+            "data/images/029230.jpg",
+            "data/images/000326.jpg",
+            "data/images/001785.jpg"
+          ],
+          "normskor": [
+            "data/images/002393.jpg",
+            "data/images/001210.jpg",
+            "data/images/002398.jpg",
+            "data/images/001215.jpg",
+            "data/images/001220.jpg",
+            "data/images/032960.jpg",
+            "data/images/029230.jpg",
+            "data/images/000326.jpg",
+            "data/images/001785.jpg",
+            "data/images/000172.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.6
+          },
+          "clip": {
+            "tur": 0.7
+          },
+          "fashionclip": {
+            "tur": 0.7
+          },
+          "siglip2": {
+            "tur": 0.8
+          },
+          "rrf": {
+            "tur": 0.7
+          },
+          "normskor": {
+            "tur": 0.7
+          }
+        }
+      },
+      {
+        "sorgu": "b44a43a39cf3_3",
+        "bolge": "Kazak",
+        "foto": "b44a43a39cf3e1b095589e1344a043c2536ca929bc8d090b9c52d3700b086e03.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Clogs and Mules/Keen/7654889.132787.jpg",
+            "data/images/004583.jpg",
+            "data/images/001875.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Patricia Green/7947313.2189.jpg",
+            "data/images/006932.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/FitFlop/7997004.23023.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/Birki's/108961.396.jpg",
+            "data/images/002508.jpg",
+            "data/images/025981.jpg",
+            "data/images/000739.jpg"
+          ],
+          "clip": [
+            "data/images/039551.jpg",
+            "data/images/004680.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/FitFlop/7837771.281167.jpg",
+            "data/images/005112.jpg",
+            "data/images/006932.jpg",
+            "data/images/006325.jpg",
+            "data/images/038224.jpg",
+            "data/images/005107.jpg",
+            "data/images/050215.jpg",
+            "data/images/037623.jpg"
+          ],
+          "fashionclip": [
+            "data/images/040063.jpg",
+            "data/images/039811.jpg",
+            "data/images/050215.jpg",
+            "data/images/039551.jpg",
+            "data/images/039833.jpg",
+            "data/images/004680.jpg",
+            "data/images/004583.jpg",
+            "data/images/038302.jpg",
+            "data/images/006325.jpg",
+            "data/images/037623.jpg"
+          ],
+          "siglip2": [
+            "data/images/004583.jpg",
+            "data/images/040063.jpg",
+            "data/images/005436.jpg",
+            "data/images/004680.jpg",
+            "data/images/039111.jpg",
+            "data/images/038435.jpg",
+            "data/images/001875.jpg",
+            "data/images/050023.jpg",
+            "data/images/038302.jpg",
+            "data/images/040748.jpg"
+          ],
+          "rrf": [
+            "data/images/040063.jpg",
+            "data/images/004583.jpg",
+            "data/images/004680.jpg",
+            "data/images/039551.jpg",
+            "data/images/038302.jpg",
+            "data/images/050215.jpg",
+            "data/images/039811.jpg",
+            "data/images/005436.jpg",
+            "data/images/038435.jpg",
+            "data/images/039111.jpg"
+          ],
+          "normskor": [
+            "data/images/040063.jpg",
+            "data/images/004583.jpg",
+            "data/images/004680.jpg",
+            "data/images/005436.jpg",
+            "data/images/038435.jpg",
+            "data/images/039811.jpg",
+            "data/images/038302.jpg",
+            "data/images/039551.jpg",
+            "data/images/050215.jpg",
+            "data/images/039111.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.3
+          },
+          "fashionclip": {
+            "tur": 0.6
+          },
+          "siglip2": {
+            "tur": 0.4
+          },
+          "rrf": {
+            "tur": 0.6
+          },
+          "normskor": {
+            "tur": 0.6
+          }
+        }
+      },
+      {
+        "sorgu": "bbfbf55c58b3_7",
+        "bolge": "Mont / Palto",
+        "foto": "bbfbf55c58b344144e79e082b8b55937e44d1be74e6bb223bf1cd4c9f2cef8c8.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/009562.jpg",
+            "data/images/019324.jpg",
+            "data/images/014462.jpg",
+            "data/shoes/images/Sandals/Flat/Roxy Kids/8095026.1412.jpg",
+            "data/images/004297.jpg",
+            "data/shoes/images/Sandals/Flat/Splendid/8048588.185015.jpg",
+            "data/shoes/images/Shoes/Flats/Ted Baker/8035167.6863.jpg",
+            "data/images/046261.jpg",
+            "data/images/000143.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.4917.jpg"
+          ],
+          "clip": [
+            "data/images/046252.jpg",
+            "data/shoes/images/Sandals/Flat/Roxy Kids/8095026.1412.jpg",
+            "data/images/009562.jpg",
+            "data/images/046266.jpg",
+            "data/shoes/images/Shoes/Flats/Ted Baker/8035167.6863.jpg",
+            "data/images/027342.jpg",
+            "data/shoes/images/Sandals/Flat/Splendid/8048588.185015.jpg",
+            "data/shoes/images/Sandals/Flat/Crocs/8041031.300511.jpg",
+            "data/shoes/images/Sandals/Flat/Reef/7557470.39688.jpg",
+            "data/images/019027.jpg"
+          ],
+          "fashionclip": [
+            "data/images/009562.jpg",
+            "data/images/027342.jpg",
+            "data/images/019324.jpg",
+            "data/images/019027.jpg",
+            "data/images/004336.jpg",
+            "data/images/046252.jpg",
+            "data/images/014462.jpg",
+            "data/images/026381.jpg",
+            "data/images/049419.jpg",
+            "data/images/004685.jpg"
+          ],
+          "siglip2": [
+            "data/images/009562.jpg",
+            "data/images/046252.jpg",
+            "data/images/004297.jpg",
+            "data/images/019324.jpg",
+            "data/images/046266.jpg",
+            "data/images/026805.jpg",
+            "data/images/027342.jpg",
+            "data/images/004336.jpg",
+            "data/images/014462.jpg",
+            "data/images/004685.jpg"
+          ],
+          "rrf": [
+            "data/images/009562.jpg",
+            "data/images/019324.jpg",
+            "data/images/046252.jpg",
+            "data/images/027342.jpg",
+            "data/images/004336.jpg",
+            "data/images/014462.jpg",
+            "data/images/046266.jpg",
+            "data/images/026805.jpg",
+            "data/images/004685.jpg",
+            "data/images/004297.jpg"
+          ],
+          "normskor": [
+            "data/images/009562.jpg",
+            "data/images/027342.jpg",
+            "data/images/046252.jpg",
+            "data/images/019324.jpg",
+            "data/images/004297.jpg",
+            "data/images/004336.jpg",
+            "data/images/026805.jpg",
+            "data/images/046266.jpg",
+            "data/images/014462.jpg",
+            "data/images/004685.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.1
+          },
+          "fashionclip": {
+            "tur": 0.2
+          },
+          "siglip2": {
+            "tur": 0.2
+          },
+          "rrf": {
+            "tur": 0.2
+          },
+          "normskor": {
+            "tur": 0.2
+          }
+        }
+      },
+      {
+        "sorgu": "bbfbf55c58b3_8",
+        "bolge": "Pantolon",
+        "foto": "bbfbf55c58b344144e79e082b8b55937e44d1be74e6bb223bf1cd4c9f2cef8c8.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Sandals/Flat/Roxy Kids/8095026.1412.jpg",
+            "data/images/009562.jpg",
+            "data/images/004297.jpg",
+            "data/shoes/images/Sandals/Flat/Splendid/8048588.185015.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.4917.jpg",
+            "data/images/039232.jpg",
+            "data/images/006894.jpg",
+            "data/images/000143.jpg",
+            "data/shoes/images/Sandals/Flat/Burberry/8068860.166371.jpg",
+            "data/images/005617.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Sandals/Flat/Roxy Kids/8095026.1412.jpg",
+            "data/images/046252.jpg",
+            "data/shoes/images/Sandals/Flat/Splendid/8048588.185015.jpg",
+            "data/images/000626.jpg",
+            "data/images/019027.jpg",
+            "data/images/046266.jpg",
+            "data/images/001135.jpg",
+            "data/images/008970.jpg",
+            "data/images/011528.jpg",
+            "data/images/009562.jpg"
+          ],
+          "fashionclip": [
+            "data/images/005422.jpg",
+            "data/shoes/images/Shoes/Flats/Ted Baker/8035167.6863.jpg",
+            "data/images/009562.jpg",
+            "data/images/019027.jpg",
+            "data/images/025135.jpg",
+            "data/images/038604.jpg",
+            "data/images/004336.jpg",
+            "data/images/001485.jpg",
+            "data/images/006894.jpg",
+            "data/images/027342.jpg"
+          ],
+          "siglip2": [
+            "data/images/005422.jpg",
+            "data/images/005431.jpg",
+            "data/images/004297.jpg",
+            "data/images/007582.jpg",
+            "data/images/009562.jpg",
+            "data/images/019074.jpg",
+            "data/images/006894.jpg",
+            "data/images/025135.jpg",
+            "data/images/046252.jpg",
+            "data/images/004685.jpg"
+          ],
+          "rrf": [
+            "data/images/005422.jpg",
+            "data/images/009562.jpg",
+            "data/images/025135.jpg",
+            "data/images/005431.jpg",
+            "data/images/006894.jpg",
+            "data/images/004685.jpg",
+            "data/images/004336.jpg",
+            "data/images/027342.jpg",
+            "data/images/019027.jpg",
+            "data/images/026805.jpg"
+          ],
+          "normskor": [
+            "data/images/005422.jpg",
+            "data/images/009562.jpg",
+            "data/images/025135.jpg",
+            "data/images/005431.jpg",
+            "data/images/019027.jpg",
+            "data/images/006894.jpg",
+            "data/images/004336.jpg",
+            "data/images/027342.jpg",
+            "data/images/004685.jpg",
+            "data/images/007582.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.1
+          },
+          "clip": {
+            "tur": 0.1
+          },
+          "fashionclip": {
+            "tur": 0.1
+          },
+          "siglip2": {
+            "tur": 0.0
+          },
+          "rrf": {
+            "tur": 0.0
+          },
+          "normskor": {
+            "tur": 0.0
+          }
+        }
+      },
+      {
+        "sorgu": "cf027c9b641f_8",
+        "bolge": "Pantolon",
+        "foto": "cf027c9b641f8d093277f8e18fbc15a5b6250245f656473c628745dd6aea614b.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Slippers/Slipper Flats/BOSS Black/8053214.3600.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/UGG/8137805.241641.jpg",
+            "data/shoes/images/Shoes/Flats/Me Too/7635236.1839.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/FitFlop/7837771.111800.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Yellow Box/8038854.401.jpg",
+            "data/shoes/images/Shoes/Flats/Gabriella Rocha/8043673.361215.jpg",
+            "data/shoes/images/Sandals/Flat/Orthaheel/7789999.3.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos Kids/7951907.3.jpg",
+            "data/shoes/images/Shoes/Flats/Designer's Touch Kids/7160412.15.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Sanuk/7992943.139.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Shoes/Flats/Betsey Johnson/8114154.10159.jpg",
+            "data/shoes/images/Sandals/Flat/Splendid/8048588.185015.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos Kids/7951907.3.jpg",
+            "data/shoes/images/Sandals/Flat/Crocs/8041031.300511.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.4917.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/shoes/images/Sandals/Flat/Roxy Kids/8095026.1412.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/Birki's/7793525.90672.jpg",
+            "data/shoes/images/Sandals/Flat/OluKai/8084329.394231.jpg",
+            "data/shoes/images/Sandals/Flat/Flojos/7695952.240.jpg"
+          ],
+          "fashionclip": [
+            "data/shoes/images/Shoes/Flats/Ted Baker/8035167.6863.jpg",
+            "data/images/004685.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Vera Bradley/8086412.372076.jpg",
+            "data/shoes/images/Sandals/Flat/Roxy Kids/8095026.1412.jpg",
+            "data/images/000626.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/7974743.392850.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Heelys/7724899.265759.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/UGG/8137805.241641.jpg",
+            "data/shoes/images/Shoes/Flats/Bedstu/8068867.935.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/UGG Kids/8126047.7516.jpg"
+          ],
+          "siglip2": [
+            "data/shoes/images/Sandals/Flat/Flojos/7695952.240.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/shoes/images/Boots/Knee High/Gabriella Rocha/7586611.947.jpg",
+            "data/images/004685.jpg",
+            "data/shoes/images/Shoes/Flats/Designer's Touch Kids/7160412.15.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029155.3.jpg",
+            "data/images/004286.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/images/025135.jpg",
+            "data/images/001485.jpg"
+          ],
+          "rrf": [
+            "data/images/004685.jpg",
+            "data/shoes/images/Shoes/Flats/Designer's Touch Kids/7160412.15.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/7974743.392850.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Heelys/7724899.265759.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/images/001485.jpg",
+            "data/images/000626.jpg",
+            "data/shoes/images/Boots/Knee High/Gabriella Rocha/7586611.947.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Vera Bradley/8086412.372076.jpg",
+            "data/images/004286.jpg"
+          ],
+          "normskor": [
+            "data/images/004685.jpg",
+            "data/shoes/images/Shoes/Flats/Designer's Touch Kids/7160412.15.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/images/001485.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Vera Bradley/8086412.372076.jpg",
+            "data/shoes/images/Boots/Knee High/Gabriella Rocha/7586611.947.jpg",
+            "data/shoes/images/Shoes/Flats/Corso Como/7974743.392850.jpg",
+            "data/images/000626.jpg",
+            "data/images/004286.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Heelys/7724899.265759.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.0
+          },
+          "fashionclip": {
+            "tur": 0.0
+          },
+          "siglip2": {
+            "tur": 0.1
+          },
+          "rrf": {
+            "tur": 0.1
+          },
+          "normskor": {
+            "tur": 0.1
+          }
+        }
+      },
+      {
+        "sorgu": "cf027c9b641f_13",
+        "bolge": "Ayakkabı",
+        "foto": "cf027c9b641f8d093277f8e18fbc15a5b6250245f656473c628745dd6aea614b.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931187.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886312.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931208.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931183.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931213.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7929054.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/7534306.6700.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/7497950.2563.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931190.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/116001.401.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/7497950.2563.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931187.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650492.751.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886312.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/7854386.408.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931190.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/7534306.238635.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/8023710.699.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7837796.755.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/7534306.6700.jpg"
+          ],
+          "fashionclip": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886312.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931181.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7929054.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/7534306.6700.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7626931.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7944390.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650158.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886313.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/8023710.699.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931183.401.jpg"
+          ],
+          "siglip2": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7929054.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931183.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931181.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7944390.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7626931.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/8023710.699.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931208.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931182.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7929054.744.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650158.14.jpg"
+          ],
+          "rrf": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7929054.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931181.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7944390.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7626931.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931183.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/8023710.699.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650158.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931182.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886312.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7929054.744.jpg"
+          ],
+          "normskor": [
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7929054.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931183.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931181.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7944390.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7626931.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/8023710.699.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7650158.14.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/7931182.10623.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886312.401.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7929054.744.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 1.0
+          },
+          "clip": {
+            "tur": 1.0
+          },
+          "fashionclip": {
+            "tur": 1.0
+          },
+          "siglip2": {
+            "tur": 1.0
+          },
+          "rrf": {
+            "tur": 1.0
+          },
+          "normskor": {
+            "tur": 1.0
+          }
+        }
+      },
+      {
+        "sorgu": "e74b9fc0754b_1",
+        "bolge": "Gömlek / Bluz",
+        "foto": "e74b9fc0754b068d3d2759a0211f1374e92313de96236c3a8960c27221e8f7bc.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/002485.jpg",
+            "data/images/002235.jpg",
+            "data/images/003947.jpg",
+            "data/images/003735.jpg",
+            "data/images/002032.jpg",
+            "data/images/004111.jpg",
+            "data/images/000754.jpg",
+            "data/images/004037.jpg",
+            "data/images/002279.jpg",
+            "data/images/004092.jpg"
+          ],
+          "clip": [
+            "data/images/004111.jpg",
+            "data/images/001946.jpg",
+            "data/images/003735.jpg",
+            "data/images/002485.jpg",
+            "data/images/003808.jpg",
+            "data/images/002225.jpg",
+            "data/images/002514.jpg",
+            "data/images/001942.jpg",
+            "data/images/001961.jpg",
+            "data/images/002464.jpg"
+          ],
+          "fashionclip": [
+            "data/images/003947.jpg",
+            "data/images/002471.jpg",
+            "data/images/002256.jpg",
+            "data/images/002465.jpg",
+            "data/images/004092.jpg",
+            "data/images/003761.jpg",
+            "data/images/002235.jpg",
+            "data/images/003693.jpg",
+            "data/images/002225.jpg",
+            "data/images/002380.jpg"
+          ],
+          "siglip2": [
+            "data/images/004092.jpg",
+            "data/images/002514.jpg",
+            "data/images/002508.jpg",
+            "data/images/004106.jpg",
+            "data/images/002235.jpg",
+            "data/images/004111.jpg",
+            "data/images/002465.jpg",
+            "data/images/004086.jpg",
+            "data/images/002471.jpg",
+            "data/images/004116.jpg"
+          ],
+          "rrf": [
+            "data/images/004092.jpg",
+            "data/images/002471.jpg",
+            "data/images/002465.jpg",
+            "data/images/002235.jpg",
+            "data/images/003761.jpg",
+            "data/images/002256.jpg",
+            "data/images/002485.jpg",
+            "data/images/004086.jpg",
+            "data/images/004037.jpg",
+            "data/images/003947.jpg"
+          ],
+          "normskor": [
+            "data/images/004092.jpg",
+            "data/images/002471.jpg",
+            "data/images/002465.jpg",
+            "data/images/002235.jpg",
+            "data/images/003761.jpg",
+            "data/images/002256.jpg",
+            "data/images/003947.jpg",
+            "data/images/002485.jpg",
+            "data/images/004037.jpg",
+            "data/images/004086.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.4
+          },
+          "clip": {
+            "tur": 0.7
+          },
+          "fashionclip": {
+            "tur": 0.6
+          },
+          "siglip2": {
+            "tur": 0.5
+          },
+          "rrf": {
+            "tur": 0.5
+          },
+          "normskor": {
+            "tur": 0.5
+          }
+        }
+      },
+      {
+        "sorgu": "fe84e42b7420_2",
+        "bolge": "Tişört / Üst",
+        "foto": "fe84e42b7420c90371e942894fab1da81f9bede219b73bd5acc3af1e1e7ed1da.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/shoes/images/Sandals/Flat/Orthaheel/7789999.3.jpg",
+            "data/shoes/images/Shoes/Loafers/Nine West/8113664.61780.jpg",
+            "data/shoes/images/Shoes/Flats/Me Too/7635236.1839.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.3.jpg",
+            "data/shoes/images/Shoes/Flats/Gabriella Rocha/8043673.361215.jpg",
+            "data/shoes/images/Shoes/Flats/Walking Cradles/7684858.1839.jpg",
+            "data/shoes/images/Shoes/Flats/Romantic Soles/8025936.296246.jpg",
+            "data/shoes/images/Shoes/Flats/Stuart Weitzman for The Cool People/7977300.89.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/BOSS Black/8053214.3600.jpg",
+            "data/shoes/images/Shoes/Loafers/Lacoste/8073361.401.jpg"
+          ],
+          "clip": [
+            "data/shoes/images/Shoes/Flats/Stuart Weitzman/7718785.82.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.4917.jpg",
+            "data/shoes/images/Shoes/Flats/Stuart Weitzman for The Cool People/7977300.89.jpg",
+            "data/shoes/images/Sandals/Flat/OluKai/8084329.394234.jpg",
+            "data/shoes/images/Shoes/Flats/Ted Baker/8035167.6863.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.3.jpg",
+            "data/shoes/images/Sandals/Flat/Joie/8141855.19.jpg",
+            "data/shoes/images/Shoes/Flats/Marc by Marc Jacobs/8063867.11196.jpg",
+            "data/shoes/images/Shoes/Flats/Blowfish/8070488.388393.jpg",
+            "data/shoes/images/Sandals/Flat/OluKai/8084329.394231.jpg"
+          ],
+          "fashionclip": [
+            "data/shoes/images/Shoes/Flats/Ted Baker/8035167.6863.jpg",
+            "data/images/009562.jpg",
+            "data/shoes/images/Shoes/Flats/MICHAEL Michael Kors/8064654.72.jpg",
+            "data/shoes/images/Shoes/Flats/Stuart Weitzman for The Cool People/7977300.89.jpg",
+            "data/shoes/images/Boots/Knee High/Robert Clergerie/7999985.3.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Heelys/7724899.265759.jpg",
+            "data/images/046252.jpg",
+            "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Capezio/7633710.3.jpg",
+            "data/shoes/images/Shoes/Flats/Stuart Weitzman/7718785.82.jpg"
+          ],
+          "siglip2": [
+            "data/images/046252.jpg",
+            "data/images/009562.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/shoes/images/Boots/Knee High/Robert Clergerie/7999985.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029155.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Giesswein/7687350.375044.jpg",
+            "data/shoes/images/Sandals/Flat/Havaianas/7783637.3.jpg",
+            "data/shoes/images/Shoes/Flats/French Sole/7519866.552.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Acorn/7149932.3683.jpg",
+            "data/shoes/images/Shoes/Flats/Designer's Touch Kids/7160412.15.jpg"
+          ],
+          "rrf": [
+            "data/images/009562.jpg",
+            "data/images/046252.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/shoes/images/Boots/Knee High/Robert Clergerie/7999985.3.jpg",
+            "data/shoes/images/Shoes/Flats/MICHAEL Michael Kors/8064654.72.jpg",
+            "data/shoes/images/Shoes/Flats/French Sole/7519866.552.jpg",
+            "data/shoes/images/Sandals/Flat/Havaianas/7783637.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029155.3.jpg",
+            "data/shoes/images/Sandals/Flat/DV by Dolce Vita/8122654.4917.jpg",
+            "data/shoes/images/Shoes/Flats/Stuart Weitzman/7718785.82.jpg"
+          ],
+          "normskor": [
+            "data/images/009562.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/images/046252.jpg",
+            "data/shoes/images/Boots/Knee High/Robert Clergerie/7999985.3.jpg",
+            "data/shoes/images/Shoes/Flats/MICHAEL Michael Kors/8064654.72.jpg",
+            "data/shoes/images/Shoes/Flats/French Sole/7519866.552.jpg",
+            "data/shoes/images/Shoes/Flats/Stuart Weitzman/7718785.82.jpg",
+            "data/shoes/images/Sandals/Flat/Havaianas/7783637.3.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029155.3.jpg",
+            "data/shoes/images/Shoes/Flats/Burberry/8039368.183092.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.0
+          },
+          "clip": {
+            "tur": 0.0
+          },
+          "fashionclip": {
+            "tur": 0.1
+          },
+          "siglip2": {
+            "tur": 0.1
+          },
+          "rrf": {
+            "tur": 0.1
+          },
+          "normskor": {
+            "tur": 0.1
+          }
+        }
+      },
+      {
+        "sorgu": "fe84e42b7420_5",
+        "bolge": "Ceket",
+        "foto": "fe84e42b7420c90371e942894fab1da81f9bede219b73bd5acc3af1e1e7ed1da.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/002465.jpg",
+            "data/images/003726.jpg",
+            "data/images/002509.jpg",
+            "data/images/007022.jpg",
+            "data/images/005243.jpg",
+            "data/images/004829.jpg",
+            "data/images/001485.jpg",
+            "data/images/000816.jpg",
+            "data/images/006325.jpg",
+            "data/images/000821.jpg"
+          ],
+          "clip": [
+            "data/images/003726.jpg",
+            "data/images/000821.jpg",
+            "data/images/000432.jpg",
+            "data/images/000816.jpg",
+            "data/images/002465.jpg",
+            "data/images/004829.jpg",
+            "data/images/000792.jpg",
+            "data/images/000698.jpg",
+            "data/images/004086.jpg",
+            "data/images/000677.jpg"
+          ],
+          "fashionclip": [
+            "data/images/000816.jpg",
+            "data/images/003726.jpg",
+            "data/images/000677.jpg",
+            "data/images/002465.jpg",
+            "data/images/000787.jpg",
+            "data/images/001855.jpg",
+            "data/images/000792.jpg",
+            "data/images/001485.jpg",
+            "data/images/006325.jpg",
+            "data/images/004086.jpg"
+          ],
+          "siglip2": [
+            "data/images/000792.jpg",
+            "data/images/004086.jpg",
+            "data/images/000787.jpg",
+            "data/images/000698.jpg",
+            "data/images/000821.jpg",
+            "data/images/000677.jpg",
+            "data/images/000816.jpg",
+            "data/images/000432.jpg",
+            "data/images/002480.jpg",
+            "data/images/002508.jpg"
+          ],
+          "rrf": [
+            "data/images/000816.jpg",
+            "data/images/000787.jpg",
+            "data/images/000792.jpg",
+            "data/images/000677.jpg",
+            "data/images/004086.jpg",
+            "data/images/000698.jpg",
+            "data/images/003726.jpg",
+            "data/images/000821.jpg",
+            "data/images/002465.jpg",
+            "data/images/002508.jpg"
+          ],
+          "normskor": [
+            "data/images/000816.jpg",
+            "data/images/000787.jpg",
+            "data/images/000792.jpg",
+            "data/images/004086.jpg",
+            "data/images/000677.jpg",
+            "data/images/003726.jpg",
+            "data/images/000698.jpg",
+            "data/images/000821.jpg",
+            "data/images/002465.jpg",
+            "data/images/002508.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.2
+          },
+          "clip": {
+            "tur": 0.6
+          },
+          "fashionclip": {
+            "tur": 0.4
+          },
+          "siglip2": {
+            "tur": 0.7
+          },
+          "rrf": {
+            "tur": 0.6
+          },
+          "normskor": {
+            "tur": 0.6
+          }
+        }
+      },
+      {
+        "sorgu": "fe84e42b7420_8",
+        "bolge": "Pantolon",
+        "foto": "fe84e42b7420c90371e942894fab1da81f9bede219b73bd5acc3af1e1e7ed1da.png",
+        "sonuclar": {
+          "mevcut_sistem": [
+            "data/images/000880.jpg",
+            "data/images/001274.jpg",
+            "data/images/001485.jpg",
+            "data/shoes/images/Slippers/Slipper Flats/Daniel Green/8029155.3.jpg",
+            "data/shoes/images/Shoes/Clogs and Mules/FitFlop/7997004.3.jpg",
+            "data/images/028496.jpg",
+            "data/images/001792.jpg",
+            "data/images/000432.jpg",
+            "data/images/006325.jpg",
+            "data/images/026805.jpg"
+          ],
+          "clip": [
+            "data/images/000880.jpg",
+            "data/images/001485.jpg",
+            "data/images/001780.jpg",
+            "data/images/001302.jpg",
+            "data/images/004006.jpg",
+            "data/images/001714.jpg",
+            "data/images/001284.jpg",
+            "data/shoes/images/Boots/Knee High/Stuart Weitzman/7648138.197162.jpg",
+            "data/images/029230.jpg",
+            "data/images/001236.jpg"
+          ],
+          "fashionclip": [
+            "data/images/028496.jpg",
+            "data/images/029230.jpg",
+            "data/images/001485.jpg",
+            "data/images/001785.jpg",
+            "data/images/006325.jpg",
+            "data/images/001792.jpg",
+            "data/images/000880.jpg",
+            "data/images/004934.jpg",
+            "data/images/001284.jpg",
+            "data/images/001729.jpg"
+          ],
+          "siglip2": [
+            "data/images/028496.jpg",
+            "data/images/006325.jpg",
+            "data/images/001780.jpg",
+            "data/images/001785.jpg",
+            "data/images/026805.jpg",
+            "data/images/001775.jpg",
+            "data/images/000432.jpg",
+            "data/images/033599.jpg",
+            "data/images/000880.jpg",
+            "data/images/001485.jpg"
+          ],
+          "rrf": [
+            "data/images/028496.jpg",
+            "data/images/006325.jpg",
+            "data/images/001785.jpg",
+            "data/images/001485.jpg",
+            "data/images/029230.jpg",
+            "data/images/001780.jpg",
+            "data/images/000880.jpg",
+            "data/images/001284.jpg",
+            "data/images/001215.jpg",
+            "data/images/004934.jpg"
+          ],
+          "normskor": [
+            "data/images/028496.jpg",
+            "data/images/006325.jpg",
+            "data/images/029230.jpg",
+            "data/images/001785.jpg",
+            "data/images/001485.jpg",
+            "data/images/000880.jpg",
+            "data/images/001780.jpg",
+            "data/images/001284.jpg",
+            "data/images/004934.jpg",
+            "data/images/001215.jpg"
+          ]
+        },
+        "sonuc": {
+          "mevcut_sistem": {
+            "tur": 0.5
+          },
+          "clip": {
+            "tur": 0.8
+          },
+          "fashionclip": {
+            "tur": 0.8
+          },
+          "siglip2": {
+            "tur": 0.6
+          },
+          "rrf": {
+            "tur": 0.8
+          },
+          "normskor": {
+            "tur": 0.8
+          }
+        }
+      }
+    ],
+    "ozet": {
+      "mevcut_sistem": {
+        "tur": 0.3416666666666666
+      },
+      "clip": {
+        "tur": 0.40555555555555556
+      },
+      "fashionclip": {
+        "tur": 0.48055555555555546
+      },
+      "siglip2": {
+        "tur": 0.513888888888889
+      },
+      "rrf": {
+        "tur": 0.5055555555555556
+      },
+      "normskor": {
+        "tur": 0.5194444444444445
+      }
+    },
+    "bootstrap": {
+      "fashionclip-clip": {
+        "tur": {
+          "diff": 0.07500000000000001,
+          "low": 0.02777777777777777,
+          "high": 0.12500000000000003,
+          "significant": true
+        }
+      },
+      "fashionclip-siglip2": {
+        "tur": {
+          "diff": -0.033333333333333326,
+          "low": -0.08888888888888889,
+          "high": 0.01666666666666666,
+          "significant": false
+        }
+      },
+      "siglip2-clip": {
+        "tur": {
+          "diff": 0.10833333333333332,
+          "low": 0.04166666666666668,
+          "high": 0.18055555555555552,
+          "significant": true
+        }
+      },
+      "rrf-fashionclip": {
+        "tur": {
+          "diff": 0.024999999999999998,
+          "low": -0.008333333333333338,
+          "high": 0.061111111111111116,
+          "significant": false
+        }
+      },
+      "normskor-fashionclip": {
+        "tur": {
+          "diff": 0.03888888888888888,
+          "low": 0.005555555555555548,
+          "high": 0.075,
+          "significant": true
+        }
+      },
+      "normskor-siglip2": {
+        "tur": {
+          "diff": 0.005555555555555546,
+          "low": -0.02777777777777779,
+          "high": 0.038888888888888876,
+          "significant": false
+        }
+      }
+    }
+  }
+}

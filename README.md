@@ -2,6 +2,25 @@
 
 Giyim ve ayakkabı kataloğunda görselle, Türkçe metinle veya ikisini birleştirerek arama yapar.
 
+## Modeller
+
+| Görev | Model |
+|---|---|
+| Arama (görsel, metin, görsel + metin) | FashionCLIP `patrickjohncyh/fashion-clip` |
+| Kıyafet/ayakkabı doğrulaması ve ürün türü tahmini | CLIP `openai/clip-vit-base-patch32` |
+| Tıklayarak ürün seçme | SegFormer `sayeed99/segformer-b3-fashion` |
+
+Arama indeksi `data/embeddings/fashionclip/` (index.faiss + catalog.csv) dosyalarındadır ve GitHub'da yoktur. Bu klasörü ortak veriyle birlikte kopyala ya da oluştur:
+
+```bash
+python eval/embed_full_fashionclip.py
+python eval/build_fashionclip_index.py
+```
+
+### Eski CLIP sistemine dönüş
+
+`GIYBUL_SEARCH_MODEL=clip` ortam değişkeniyle başlat (PowerShell: `$env:GIYBUL_SEARCH_MODEL = "clip"`). Kalıcı yapmak için `src/model_config.py` içindeki `DEFAULT_MODEL` değerini değiştir. FashionCLIP indeksi yoksa uygulama hata mesajında bunu belirtir; sessizce başka modele geçmez.
+
 ## Çalıştırma
 
 Python 3.12 ile bir sanal ortam oluştur ve requirements.txt içindeki paketleri kur. Mevcut çalışan Python ortamını da kullanabilirsin. PowerShell örneği:
@@ -26,7 +45,7 @@ Görselle aramada renk paleti, ürün maskesinin güvenilir olduğu alanlardan �
 
 ## Görsel aramada benzerlik
 
-**Görselle Ara** modunda FAISS adayları CLIP, renk, doku ve şekil skorlarıyla yeniden sıralanır. Sonuç kartındaki **Benzerlik detayları**, hesaplanabilen bileşenleri gösterir. Segmentasyon doku veya şekil için yeterli ürün alanı bulamazsa ilgili ağırlık CLIP ve renk taban skoruna döner. Büyük veri ve embedding dosyalarına ortak konumdan erişilir.
+**Görselle Ara** modunda FAISS adayları model benzerliği (kartta "CLIP" etiketiyle), renk, doku ve şekil skorlarıyla yeniden sıralanır. Sonuç kartındaki **Benzerlik detayları**, hesaplanabilen bileşenleri gösterir. Segmentasyon doku veya şekil için yeterli ürün alanı bulamazsa ilgili ağırlık model benzerliği ve renk taban skoruna döner. Büyük veri ve embedding dosyalarına ortak konumdan erişilir.
 
 ```powershell
 & .\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_product*.py' -v

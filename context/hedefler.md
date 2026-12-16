@@ -4,7 +4,8 @@ Bu dosya GiyBul projesinin aktif hedeflerini, önceliklerini ve başarı ölçü
 
 ## Aktif hedefler
 
-- Çalışır durumdaki CLIP + FAISS görsel benzerlik arama altyapısını korumak.
+- FashionCLIP + FAISS arama altyapısını korumak; eski CLIP sistemine dönüş ayarını çalışır tutmak.
+- Sonraki aşama (ayrı ayrı): ayakkabı renk etiketi hatası ve hibrit aramadaki renk uyumsuzluğu.
 - Streamlit arayüzünde görsel yükleme ve sonuç gösterimini koruyup test etmek.
 - Kapsam dahilindeki sorgularda en yakın en fazla 10 sonucu ürün görseli, kategori ve benzerlik skoruyla göstermek; ürün adı yalnızca katalogda güvenilir biçimde mevcutsa sunmak.
 - Türkçe metin ve görsel + metin modlarını gerçek katalog sorgularıyla doğrulamak.
@@ -27,12 +28,12 @@ Bu sıra teknik bağımlılıklara göre önerilmiştir. Her önemli uygulama, k
 ## Mevcut teknik durum
 
 - **Katalog:** 102.615 ürün görseli: 52.591 giyim, 50.024 ayakkabı.
-- **Model:** `openai/clip-vit-base-patch32`; 512 boyutlu L2-normalize özellik vektörleri.
-- **Özellikler:** `data/embeddings/full/` altında 103 parça; yeniden çıkarılmaları gerekmiyor.
-- **FAISS indeksi:** `data/embeddings/full_index.faiss` (102.615 vektör).
-- **Katalog:** `data/embeddings/full_catalog.csv`.
+- **Arama modeli:** `patrickjohncyh/fashion-clip` (512 boyut); kapsam doğrulaması ve tür tahmini `openai/clip-vit-base-patch32`. Ayar: `src/model_config.py`.
+- **Eski CLIP özellikleri:** `data/embeddings/full/` altında 103 parça (geri dönüş için korunur).
+- **Ana FAISS indeksi:** `data/embeddings/fashionclip/index.faiss` (102.612 vektör). Geri dönüş: `data/embeddings/full_index.faiss` (102.615).
+- **Ana katalog dosyası:** `data/embeddings/fashionclip/catalog.csv`. Tam katalog: `data/embeddings/full_catalog.csv`.
 - **Çalışan kodlar:** `src/run_search.py`, `src/encode_query.py`, `src/search_faiss.py`, `src/visualize_results.py`, `src/color_similarity.py`, `src/image_validator.py`.
-- **Çalışan akış:** Terminalde katalog numarası veya Tkinter ile harici görsel seçme → CLIP → FAISS → görselleştirme. Hibrit yeniden sıralama, Zero-Shot doğrulaması ve düşük benzerlik uyarısı entegre edildi.
+- **Çalışan akış:** Streamlit (`app.py`) görsel, metin ve görsel + metin aramasını alt süreçlerle çalıştırır. Terminal akışı `src/run_search.py` ile sürer.
 - **Test:** Windows üzerinde katalog ve harici görsel araması çalıştı. Renk modülü beş ürünle denendi; hibrit entegrasyon, kategori kontrolü ve düşük benzerlik uyarısı kullanıcı testlerinde başarılı oldu.
 - **Teknik kısıt:** CLIP/PyTorch ve FAISS aynı süreçte `segmentation fault` oluşturabildiği için aşamalar ayrı Python süreçlerinde çalıştırılıyor; web arayüzünde de bu ayrım korunmalı.
 
