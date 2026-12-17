@@ -2,7 +2,8 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SHARED_ROOT = Path(os.environ.get("GIYBUL_SHARED_ROOT") or ROOT.parent / "FindSimilar").expanduser().resolve()
+# Veri proje klasorunun icindedir; baska bir kopyadaki veriyi kullanmak icin GIYBUL_SHARED_ROOT verilir.
+SHARED_ROOT = Path(os.environ.get("GIYBUL_SHARED_ROOT") or ROOT).expanduser().resolve()
 SHARED_EMBEDDINGS = SHARED_ROOT / "data" / "embeddings"
 INDEX_PATH = SHARED_EMBEDDINGS / "full_index.faiss"
 CATALOG_PATH = SHARED_EMBEDDINGS / "full_catalog.csv"

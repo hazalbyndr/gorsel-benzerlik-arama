@@ -17,8 +17,12 @@ from streamlit_image_coordinates import streamlit_image_coordinates
 from src.query_intent import parse_query
 from src.project_paths import ROOT, catalog_image_path
 
+sys.path.insert(0, str(ROOT / "src"))
+from model_config import SEARCH
+
 
 APP_NAME = "GiyBul"
+MODEL_LABEL = {"fashionclip": "FashionCLIP", "clip": "CLIP"}[SEARCH.name]
 
 SRC = ROOT / "src"
 UPLOAD_DIR = ROOT / "data" / "queries"
@@ -194,6 +198,8 @@ def run_script(output_dir, filename, *args):
         errors="replace",
         stdin=subprocess.DEVNULL,
         env={
+            # Modeller yerel onbellekten yuklenir; ilk indirme icin HF_HUB_OFFLINE=0 verilir.
+            "HF_HUB_OFFLINE": "1",
             **os.environ,
             "PYTHONIOENCODING": "utf-8",
             "GIYBUL_QUERY_OUTPUT_DIR": str(output_dir)
@@ -548,7 +554,7 @@ def render_results(data, mode):
                         with st.expander("Benzerlik detayları"):
 
                             for key, label in (
-                                ("clip_score", "CLIP"),
+                                ("clip_score", MODEL_LABEL),
                                 ("text_score", "Metin"),
                                 ("image_score", "Görsel"),
                                 ("color_score", "Renk"),
@@ -870,7 +876,7 @@ st.markdown(f"""
 <div class="footer-custom">
     <strong>{APP_NAME}.</strong><br>
     Görsel ve metin tabanlı kıyafet ve ayakkabı keşfi<br>
-    CLIP · FAISS · Computer Vision<br>
+    {MODEL_LABEL} · FAISS · Computer Vision<br>
     © 2026
 </div>
 """, unsafe_allow_html=True)

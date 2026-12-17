@@ -9,3 +9,5 @@ streamlit
 sentencepiece
 sacremoses
 streamlit-image-coordinates
+scipy
+torchvision

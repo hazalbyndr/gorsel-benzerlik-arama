@@ -58,6 +58,10 @@ Bu sıra teknik bağımlılıklara göre önerilmiştir. Her önemli uygulama, k
 - `data/embeddings/full_index.faiss`.
 - `data/embeddings/full_catalog.csv`.
 
+## İleride yapılacak geliştirmeler
+
+- Telefon fotoğraflarının EXIF yön bilgisi uygulanmıyor; fotoğraf yan dönebilir (`app.py`, yüklenen görselin açıldığı yer). 17 Aralık 2026'da kullanıcı kararıyla demo sonrasına bırakıldı.
+
 ## Zaman sınırları
 
 - **Son teslim tarihi: 22 Aralık 2026.**

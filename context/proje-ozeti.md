@@ -38,6 +38,10 @@ Görsel, metin ve görsel + metin aramaları FashionCLIP ve kendi indeksiyle (`d
 
 Bilinen açık sorunlar: ayakkabılarda renk etiketi olmadığı için renkli ayakkabı aramaları giyim getirebiliyor; hibrit aramada renk uyumu zayıf.
 
+### Demo hazırlığı (17 Aralık 2026)
+
+Demo bu bilgisayarda yapılacak; geliştirme `demo-hazirlik` dalındadır. Uygulama modelleri yerel önbellekten yükler ve ağ tamamen kapalıyken görsel, metin, görsel + metin aramaları ve ürün seçme çalıştı. Veri yolu artık proje klasörünün adına bağlı değildir (`GIYBUL_SHARED_ROOT` verilmezse proje kökü).
+
 ### Metnin etkisi kaydırıcısı (16 Aralık 2026)
 
 Görsel + Metin modunda ağırlıklar varsayılan olarak metne göre otomatik seçilir. Kullanıcı "Metnin etkisini kendim ayarlayayım" seçeneğini açarsa kaydırıcıdaki pay yazılan metne (%0–100), kalanı fotoğrafa verilir; bu durumda metin ve görsel benzerlik puanları aday havuzu içinde 0–1 aralığına ölçeklenip sıralanır. Kural `src/smart_search.py` içindedir. 71 kıyafet + renk sorgusunda %50, otomatik ayara göre renk uyumunu artırdı, %100 ürün türünü bozdu; FashionCLIP ile SigLIP2 arasında %50 ve altında tür/renkte anlamlı fark çıkmadı (`eval/results/text_weight/RAPOR.md`). 60 ayakkabı sorgusunda da FashionCLIP + %50 + 70 aday en dengeli sonuç verdi; 300 aday ürün türünü düşürdü. Otomatik ayar henüz değiştirilmedi. Marqo-FashionSigLIP 20.792 görsellik alt katalogda aynı ürünü bulmada FashionCLIP’ten iyi, görsel + metin renk sorgularında benzer çıktı; sonrasında tam katalog karşılaştırması yapıldı (`eval/results/marqo_full/RAPOR.md`): Marqo aynı ürünü bulmada iyi, metin ve görsel + metinde benzer, gerçek fotoğraflarda ve maliyette geride. 17 Aralık 2026’da kullanıcı ana model olarak FashionCLIP’te kesin karar verdi ve model araştırmasını kapattı; dört modelin nihai karşılaştırması `eval/results/final_comparison/RAPOR.md` dosyasındadır.
