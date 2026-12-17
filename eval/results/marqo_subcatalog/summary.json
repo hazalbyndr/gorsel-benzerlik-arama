@@ -1,0 +1,645 @@
+{
+  "gorsel_sayisi": 20792,
+  "Aynı ürün (tüm görünümler), n=200": {
+    "fashionclip": {
+      "hit_at_1": {
+        "ortalama": 0.65,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 200
+      },
+      "hit_at_10": {
+        "ortalama": 0.91,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 200
+      },
+      "mrr": {
+        "ortalama": 0.7423730158730157,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 200
+      }
+    },
+    "siglip2": {
+      "hit_at_1": {
+        "ortalama": 0.66,
+        "fashionclipten": {
+          "fark": 0.01,
+          "low": -0.055,
+          "high": 0.07
+        },
+        "n": 200
+      },
+      "hit_at_10": {
+        "ortalama": 0.915,
+        "fashionclipten": {
+          "fark": 0.005,
+          "low": -0.04,
+          "high": 0.05
+        },
+        "n": 200
+      },
+      "mrr": {
+        "ortalama": 0.7553392857142858,
+        "fashionclipten": {
+          "fark": 0.01296626984126984,
+          "low": -0.02972822420634921,
+          "high": 0.05577906746031745
+        },
+        "n": 200
+      }
+    },
+    "marqo": {
+      "hit_at_1": {
+        "ortalama": 0.785,
+        "fashionclipten": {
+          "fark": 0.135,
+          "low": 0.075,
+          "high": 0.195
+        },
+        "n": 200
+      },
+      "hit_at_10": {
+        "ortalama": 0.96,
+        "fashionclipten": {
+          "fark": 0.05,
+          "low": 0.015,
+          "high": 0.085
+        },
+        "n": 200
+      },
+      "mrr": {
+        "ortalama": 0.8533809523809524,
+        "fashionclipten": {
+          "fark": 0.11100793650793651,
+          "low": 0.07105466269841271,
+          "high": 0.15206805555555553
+        },
+        "n": 200
+      }
+    }
+  },
+  "Aynı ürün (arka/yan gizli), n=196": {
+    "fashionclip": {
+      "hit_at_1": {
+        "ortalama": 0.4642857142857143,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 196
+      },
+      "hit_at_10": {
+        "ortalama": 0.7806122448979592,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 196
+      },
+      "mrr": {
+        "ortalama": 0.5630021056041463,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 196
+      }
+    },
+    "siglip2": {
+      "hit_at_1": {
+        "ortalama": 0.4387755102040816,
+        "fashionclipten": {
+          "fark": -0.025510204081632654,
+          "low": -0.08673469387755102,
+          "high": 0.04081632653061224
+        },
+        "n": 196
+      },
+      "hit_at_10": {
+        "ortalama": 0.7653061224489796,
+        "fashionclipten": {
+          "fark": -0.015306122448979591,
+          "low": -0.0663265306122449,
+          "high": 0.04081632653061224
+        },
+        "n": 196
+      },
+      "mrr": {
+        "ortalama": 0.549082847424684,
+        "fashionclipten": {
+          "fark": -0.013919258179462263,
+          "low": -0.06173089771622936,
+          "high": 0.03370424360220278
+        },
+        "n": 196
+      }
+    },
+    "marqo": {
+      "hit_at_1": {
+        "ortalama": 0.5816326530612245,
+        "fashionclipten": {
+          "fark": 0.11734693877551021,
+          "low": 0.05102040816326531,
+          "high": 0.17857142857142858
+        },
+        "n": 196
+      },
+      "hit_at_10": {
+        "ortalama": 0.8418367346938775,
+        "fashionclipten": {
+          "fark": 0.061224489795918366,
+          "low": 0.01020408163265306,
+          "high": 0.11224489795918367
+        },
+        "n": 196
+      },
+      "mrr": {
+        "ortalama": 0.6758645124716552,
+        "fashionclipten": {
+          "fark": 0.11286240686750891,
+          "low": 0.06832396946873986,
+          "high": 0.15763909135082604
+        },
+        "n": 196
+      }
+    }
+  },
+  "Kıyafet görsel+metin, otomatik, n=71": {
+    "fashionclip": {
+      "tur": {
+        "ortalama": 0.591549295774648,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 71
+      },
+      "etiket": {
+        "ortalama": 0.3873239436619718,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 71
+      },
+      "piksel": {
+        "ortalama": 0.20563380281690138,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 71
+      },
+      "benzerlik": {
+        "ortalama": 0.8558787527218671,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 71
+      }
+    },
+    "siglip2": {
+      "tur": {
+        "ortalama": 0.6014084507042253,
+        "fashionclipten": {
+          "fark": 0.009859154929577466,
+          "low": -0.012676056338028171,
+          "high": 0.0323943661971831
+        },
+        "n": 71
+      },
+      "etiket": {
+        "ortalama": 0.3971830985915493,
+        "fashionclipten": {
+          "fark": 0.009859154929577464,
+          "low": -0.008450704225352114,
+          "high": 0.02676056338028169
+        },
+        "n": 71
+      },
+      "piksel": {
+        "ortalama": 0.2154929577464789,
+        "fashionclipten": {
+          "fark": 0.009859154929577464,
+          "low": -0.018309859154929574,
+          "high": 0.03521126760563381
+        },
+        "n": 71
+      },
+      "benzerlik": {
+        "ortalama": 0.8514300819853662,
+        "fashionclipten": {
+          "fark": -0.004448670736500915,
+          "low": -0.007948760604354697,
+          "high": -0.0015910399421839657
+        },
+        "n": 71
+      }
+    },
+    "marqo": {
+      "tur": {
+        "ortalama": 0.6098591549295775,
+        "fashionclipten": {
+          "fark": 0.01830985915492958,
+          "low": -0.005633802816901407,
+          "high": 0.04366197183098592
+        },
+        "n": 71
+      },
+      "etiket": {
+        "ortalama": 0.3985915492957746,
+        "fashionclipten": {
+          "fark": 0.011267605633802816,
+          "low": -0.009859154929577464,
+          "high": 0.03380281690140845
+        },
+        "n": 71
+      },
+      "piksel": {
+        "ortalama": 0.21690140845070424,
+        "fashionclipten": {
+          "fark": 0.01126760563380282,
+          "low": -0.01408450704225352,
+          "high": 0.03661971830985915
+        },
+        "n": 71
+      },
+      "benzerlik": {
+        "ortalama": 0.8512864280754412,
+        "fashionclipten": {
+          "fark": -0.004592324646425919,
+          "low": -0.007126569747924805,
+          "high": -0.0021835122100064466
+        },
+        "n": 71
+      }
+    }
+  },
+  "Kıyafet görsel+metin, %50, n=71": {
+    "fashionclip": {
+      "tur": {
+        "ortalama": 0.5718309859154931,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 71
+      },
+      "etiket": {
+        "ortalama": 0.3830985915492958,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 71
+      },
+      "piksel": {
+        "ortalama": 0.3126760563380282,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 71
+      },
+      "benzerlik": {
+        "ortalama": 0.8455316004618793,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 71
+      }
+    },
+    "siglip2": {
+      "tur": {
+        "ortalama": 0.576056338028169,
+        "fashionclipten": {
+          "fark": 0.004225352112676056,
+          "low": -0.021126760563380285,
+          "high": 0.02957746478873239
+        },
+        "n": 71
+      },
+      "etiket": {
+        "ortalama": 0.3873239436619718,
+        "fashionclipten": {
+          "fark": 0.004225352112676055,
+          "low": -0.015492957746478875,
+          "high": 0.021126760563380285
+        },
+        "n": 71
+      },
+      "piksel": {
+        "ortalama": 0.29014084507042254,
+        "fashionclipten": {
+          "fark": -0.022535211267605635,
+          "low": -0.04647887323943662,
+          "high": -0.0014084507042253492
+        },
+        "n": 71
+      },
+      "benzerlik": {
+        "ortalama": 0.8420786437853961,
+        "fashionclipten": {
+          "fark": -0.0034529566764831543,
+          "low": -0.006620642144075582,
+          "high": -0.00036055267276898363
+        },
+        "n": 71
+      }
+    },
+    "marqo": {
+      "tur": {
+        "ortalama": 0.5802816901408451,
+        "fashionclipten": {
+          "fark": 0.00845070422535211,
+          "low": -0.01408450704225352,
+          "high": 0.029577464788732404
+        },
+        "n": 71
+      },
+      "etiket": {
+        "ortalama": 0.3887323943661972,
+        "fashionclipten": {
+          "fark": 0.0056338028169014105,
+          "low": -0.011267605633802818,
+          "high": 0.02394366197183099
+        },
+        "n": 71
+      },
+      "piksel": {
+        "ortalama": 0.3436619718309859,
+        "fashionclipten": {
+          "fark": 0.030985915492957743,
+          "low": 0.009859154929577457,
+          "high": 0.05352112676056338
+        },
+        "n": 71
+      },
+      "benzerlik": {
+        "ortalama": 0.8398529375103158,
+        "fashionclipten": {
+          "fark": -0.005678662951563445,
+          "low": -0.008662423470490415,
+          "high": -0.0028463223240744904
+        },
+        "n": 71
+      }
+    }
+  },
+  "Ayakkabı görsel+metin, otomatik, n=60": {
+    "fashionclip": {
+      "tur": {
+        "ortalama": 0.7083333333333334,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 60
+      },
+      "ana_renk": {
+        "ortalama": 0.4383333333333334,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 60
+      },
+      "piksel": {
+        "ortalama": 0.5566666666666666,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 60
+      },
+      "benzerlik": {
+        "ortalama": 0.9106280148029328,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 60
+      }
+    },
+    "siglip2": {
+      "tur": {
+        "ortalama": 0.6966666666666665,
+        "fashionclipten": {
+          "fark": -0.011666666666666665,
+          "low": -0.04,
+          "high": 0.01333333333333333
+        },
+        "n": 60
+      },
+      "ana_renk": {
+        "ortalama": 0.4216666666666667,
+        "fashionclipten": {
+          "fark": -0.016666666666666666,
+          "low": -0.061666666666666675,
+          "high": 0.028333333333333335
+        },
+        "n": 60
+      },
+      "piksel": {
+        "ortalama": 0.5566666666666666,
+        "fashionclipten": {
+          "fark": 1.0177044392397268e-17,
+          "low": -0.04499999999999999,
+          "high": 0.04500000000000001
+        },
+        "n": 60
+      },
+      "benzerlik": {
+        "ortalama": 0.900678613781929,
+        "fashionclipten": {
+          "fark": -0.009949401021003723,
+          "low": -0.01850550370911757,
+          "high": -0.00366686354080836
+        },
+        "n": 60
+      }
+    },
+    "marqo": {
+      "tur": {
+        "ortalama": 0.7050000000000001,
+        "fashionclipten": {
+          "fark": -0.0033333333333333353,
+          "low": -0.026666666666666665,
+          "high": 0.018333333333333333
+        },
+        "n": 60
+      },
+      "ana_renk": {
+        "ortalama": 0.4316666666666667,
+        "fashionclipten": {
+          "fark": -0.006666666666666666,
+          "low": -0.051666666666666666,
+          "high": 0.036666666666666674
+        },
+        "n": 60
+      },
+      "piksel": {
+        "ortalama": 0.5466666666666666,
+        "fashionclipten": {
+          "fark": -0.01,
+          "low": -0.051666666666666666,
+          "high": 0.030000000000000002
+        },
+        "n": 60
+      },
+      "benzerlik": {
+        "ortalama": 0.9020723909139633,
+        "fashionclipten": {
+          "fark": -0.00855562388896942,
+          "low": -0.013777387390534083,
+          "high": -0.004387171541651091
+        },
+        "n": 60
+      }
+    }
+  },
+  "Ayakkabı görsel+metin, %50, n=60": {
+    "fashionclip": {
+      "tur": {
+        "ortalama": 0.6766666666666666,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 60
+      },
+      "ana_renk": {
+        "ortalama": 0.755,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 60
+      },
+      "piksel": {
+        "ortalama": 0.8266666666666667,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 60
+      },
+      "benzerlik": {
+        "ortalama": 0.8866539696852366,
+        "fashionclipten": {
+          "fark": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "n": 60
+      }
+    },
+    "siglip2": {
+      "tur": {
+        "ortalama": 0.6616666666666666,
+        "fashionclipten": {
+          "fark": -0.014999999999999998,
+          "low": -0.05333333333333334,
+          "high": 0.018333333333333344
+        },
+        "n": 60
+      },
+      "ana_renk": {
+        "ortalama": 0.6750000000000002,
+        "fashionclipten": {
+          "fark": -0.08,
+          "low": -0.12000000000000001,
+          "high": -0.041666666666666664
+        },
+        "n": 60
+      },
+      "piksel": {
+        "ortalama": 0.77,
+        "fashionclipten": {
+          "fark": -0.056666666666666664,
+          "low": -0.09499999999999999,
+          "high": -0.02
+        },
+        "n": 60
+      },
+      "benzerlik": {
+        "ortalama": 0.8773159166177114,
+        "fashionclipten": {
+          "fark": -0.009338053067525227,
+          "low": -0.019918747569123905,
+          "high": -0.0007536767671505687
+        },
+        "n": 60
+      }
+    },
+    "marqo": {
+      "tur": {
+        "ortalama": 0.6683333333333333,
+        "fashionclipten": {
+          "fark": -0.008333333333333335,
+          "low": -0.05,
+          "high": 0.028333333333333335
+        },
+        "n": 60
+      },
+      "ana_renk": {
+        "ortalama": 0.745,
+        "fashionclipten": {
+          "fark": -0.009999999999999998,
+          "low": -0.05500000000000001,
+          "high": 0.03833333333333334
+        },
+        "n": 60
+      },
+      "piksel": {
+        "ortalama": 0.8383333333333333,
+        "fashionclipten": {
+          "fark": 0.011666666666666669,
+          "low": -0.033333333333333326,
+          "high": 0.06333333333333334
+        },
+        "n": 60
+      },
+      "benzerlik": {
+        "ortalama": 0.8776831517616908,
+        "fashionclipten": {
+          "fark": -0.008970817923545838,
+          "low": -0.017249795223275823,
+          "high": -0.0021594499051570903
+        },
+        "n": 60
+      }
+    }
+  }
+}

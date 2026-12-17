@@ -1,0 +1,950 @@
+[
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/016106.jpg",
+  "relevant": [
+   "data/images/016108.jpg",
+   "data/images/016109.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/016868.jpg",
+  "relevant": [
+   "data/images/016871.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/017014.jpg",
+  "relevant": [
+   "data/images/017017.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/040124.jpg",
+  "relevant": [
+   "data/images/040127.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/028574.jpg",
+  "relevant": [
+   "data/images/028577.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/034607.jpg",
+  "relevant": [
+   "data/images/034610.jpg",
+   "data/images/034611.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/037201.jpg",
+  "relevant": [
+   "data/images/037203.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/001621.jpg",
+  "relevant": [
+   "data/images/001624.jpg",
+   "data/images/001625.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/047182.jpg",
+  "relevant": [
+   "data/images/047184.jpg",
+   "data/images/047185.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/024925.jpg",
+  "relevant": [
+   "data/images/024927.jpg",
+   "data/images/024928.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/017604.jpg",
+  "relevant": [
+   "data/images/017607.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/029693.jpg",
+  "relevant": [
+   "data/images/029696.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/039369.jpg",
+  "relevant": []
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/002106.jpg",
+  "relevant": [
+   "data/images/002109.jpg",
+   "data/images/002110.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/023780.jpg",
+  "relevant": [
+   "data/images/023783.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/033838.jpg",
+  "relevant": [
+   "data/images/033841.jpg",
+   "data/images/033842.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/027805.jpg",
+  "relevant": [
+   "data/images/027808.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/021587.jpg",
+  "relevant": [
+   "data/images/021590.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/013266.jpg",
+  "relevant": [
+   "data/images/013269.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/017834.jpg",
+  "relevant": [
+   "data/images/017837.jpg",
+   "data/images/017838.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/050681.jpg",
+  "relevant": [
+   "data/images/050684.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/000528.jpg",
+  "relevant": []
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/049256.jpg",
+  "relevant": [
+   "data/images/049258.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/031666.jpg",
+  "relevant": [
+   "data/images/031669.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/019192.jpg",
+  "relevant": [
+   "data/images/019195.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/036150.jpg",
+  "relevant": [
+   "data/images/036153.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/046437.jpg",
+  "relevant": [
+   "data/images/046440.jpg",
+   "data/images/046441.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/026890.jpg",
+  "relevant": [
+   "data/images/026893.jpg",
+   "data/images/026894.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/051019.jpg",
+  "relevant": [
+   "data/images/051022.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/035574.jpg",
+  "relevant": [
+   "data/images/035576.jpg",
+   "data/images/035577.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/026295.jpg",
+  "relevant": [
+   "data/images/026298.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/028179.jpg",
+  "relevant": [
+   "data/images/028182.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/039177.jpg",
+  "relevant": [
+   "data/images/039179.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/004063.jpg",
+  "relevant": [
+   "data/images/004066.jpg",
+   "data/images/004067.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/031548.jpg",
+  "relevant": [
+   "data/images/031551.jpg",
+   "data/images/031552.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/052307.jpg",
+  "relevant": [
+   "data/images/052309.jpg",
+   "data/images/052310.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/033057.jpg",
+  "relevant": [
+   "data/images/033060.jpg",
+   "data/images/033061.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/004251.jpg",
+  "relevant": [
+   "data/images/004253.jpg",
+   "data/images/004254.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/020924.jpg",
+  "relevant": [
+   "data/images/020927.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_katalog",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/024621.jpg",
+  "relevant": [
+   "data/images/024623.jpg",
+   "data/images/024624.jpg"
+  ]
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/erkek-ofis-k_1.png",
+  "region": "Gömlek / Bluz"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/erkek-ofis-k_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/images_2.png",
+  "region": "Tişört / Üst"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/images_5.png",
+  "region": "Ceket"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/images_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/testceket_5.png",
+  "region": "Ceket"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/testceket_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/test_tshirt_1.png",
+  "region": "Gömlek / Bluz"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/test_tshirt_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/01429aaa6213_13.png",
+  "region": "Ayakkabı"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/0a9125f4e62b_4.png",
+  "region": "Hırka"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/0a9125f4e62b_11.png",
+  "region": "Elbise"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/223dad0ebc38_3.png",
+  "region": "Kazak"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/34603c4fd83d_3.png",
+  "region": "Kazak"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/4cda3a4cc296_1.png",
+  "region": "Gömlek / Bluz"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/6468dd034b9c_13.png",
+  "region": "Ayakkabı"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/6557de08f5ec_3.png",
+  "region": "Kazak"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/704239dfeb6f_1.png",
+  "region": "Gömlek / Bluz"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/704239dfeb6f_4.png",
+  "region": "Hırka"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/704239dfeb6f_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/7e9acc10197d_9.png",
+  "region": "Şort"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/7e9acc10197d_13.png",
+  "region": "Ayakkabı"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/89cd95c9fe04_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/89cd95c9fe04_13.png",
+  "region": "Ayakkabı"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/983129ac1194_11.png",
+  "region": "Elbise"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/ae41729e9528_3.png",
+  "region": "Kazak"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/ae41729e9528_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/b44a43a39cf3_3.png",
+  "region": "Kazak"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/bbfbf55c58b3_7.png",
+  "region": "Mont / Palto"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/bbfbf55c58b3_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/cf027c9b641f_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/cf027c9b641f_13.png",
+  "region": "Ayakkabı"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/e74b9fc0754b_1.png",
+  "region": "Gömlek / Bluz"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/fe84e42b7420_2.png",
+  "region": "Tişört / Üst"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/fe84e42b7420_5.png",
+  "region": "Ceket"
+ },
+ {
+  "set": "gorsel_gercek",
+  "mode": "image",
+  "image": "/Users/hazal/Projeler/FindSimilar/eval/cache/real/fe84e42b7420_8.png",
+  "region": "Pantolon"
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "kırmızı kazak",
+  "kind": "sweater",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "siyah elbise",
+  "kind": "dress",
+  "color": "black",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "mavi kot pantolon",
+  "kind": "trousers",
+  "color": "blue",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "beyaz tişört",
+  "kind": "t-shirt",
+  "color": "white",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "yeşil ceket",
+  "kind": "jacket",
+  "color": "green",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "siyah deri bot",
+  "kind": "boots",
+  "color": "black",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "beyaz spor ayakkabı",
+  "kind": "sneakers",
+  "color": "white",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "kahverengi loafer",
+  "kind": "loafers",
+  "color": "brown",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "siyah topuklu ayakkabı",
+  "kind": "heels",
+  "color": "black",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "pembe etek",
+  "kind": "skirt",
+  "color": "pink",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "gri hırka",
+  "kind": "cardigan",
+  "color": "gray",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "mor bluz",
+  "kind": "blouse",
+  "color": "purple",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "lacivert gömlek",
+  "kind": "shirt",
+  "color": "blue",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "siyah sandalet",
+  "kind": "sandals",
+  "color": "black",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "bej pantolon",
+  "kind": "trousers",
+  "color": "beige",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "kırmızı elbise",
+  "kind": "dress",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "sarı etek",
+  "kind": "skirt",
+  "color": "yellow",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "turuncu kazak",
+  "kind": "sweater",
+  "color": "orange",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "mavi gömlek",
+  "kind": "shirt",
+  "color": "blue",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "gri sweatshirt",
+  "kind": "sweatshirt",
+  "color": "gray",
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "siyah olmayan elbise",
+  "kind": "dress",
+  "color": "black",
+  "negative": true
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "beyaz olmayan tişört",
+  "kind": "t-shirt",
+  "color": "white",
+  "negative": true
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "topuksuz ayakkabı",
+  "kind": "flats",
+  "color": null,
+  "negative": false
+ },
+ {
+  "set": "metin",
+  "mode": "text",
+  "text": "çiçek desenli elbise",
+  "kind": "dress",
+  "color": null,
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "mor",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/017883.jpg",
+  "kind": "dress",
+  "color": "purple",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "mavi",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/000919.jpg",
+  "kind": "trousers",
+  "color": "blue",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "siyah",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/005164.jpg",
+  "kind": "t-shirt",
+  "color": "black",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kahverengi",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/000440.jpg",
+  "kind": "jacket",
+  "color": "brown",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/035261.jpg",
+  "kind": "skirt",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "gri",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/003727.jpg",
+  "kind": "sweater",
+  "color": "gray",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "yeşil",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/017684.jpg",
+  "kind": "dress",
+  "color": "green",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "beyaz",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/005168.jpg",
+  "kind": "t-shirt",
+  "color": "white",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "siyah",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/015891.jpg",
+  "kind": "cardigan",
+  "color": "black",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "pembe",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/008283.jpg",
+  "kind": "blouse",
+  "color": "pink",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "bej",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/028521.jpg",
+  "kind": "trousers",
+  "color": "beige",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/019505.jpg",
+  "kind": "dress",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/038217.jpg",
+  "kind": "sweater",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/028790.jpg",
+  "kind": "trousers",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/043096.jpg",
+  "kind": "t-shirt",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/001977.jpg",
+  "kind": "shirt",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/009845.jpg",
+  "kind": "blouse",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/035651.jpg",
+  "kind": "skirt",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/images/027351.jpg",
+  "kind": "jacket",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886313.3.jpg",
+  "kind": "sneakers",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/shoes/images/Boots/Mid-Calf/Geox Kids/8033933.504.jpg",
+  "kind": "boots",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/shoes/images/Sandals/Flat/Salt Water Sandal by Hoy Shoes/7532928.14.jpg",
+  "kind": "sandals",
+  "color": "red",
+  "negative": false
+ },
+ {
+  "set": "hibrit",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "image": "/Users/hazal/Projeler/FindSimilar/data/shoes/images/Shoes/Heels/Shoe Be Doo/8031527.202.jpg",
+  "kind": "heels",
+  "color": "red",
+  "negative": false
+ }
+]

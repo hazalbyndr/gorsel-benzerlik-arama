@@ -1,0 +1,23 @@
+{
+  "gorsel": {
+    "kart": 10,
+    "uyari": false,
+    "hata": false,
+    "tur": null,
+    "bekleme_s": 12.5
+  },
+  "metin": {
+    "kart": 10,
+    "uyari": false,
+    "hata": false,
+    "tur": null,
+    "bekleme_s": 7.0
+  },
+  "hibrit": {
+    "kart": 10,
+    "uyari": false,
+    "hata": false,
+    "tur": null,
+    "bekleme_s": 14.1
+  }
+}

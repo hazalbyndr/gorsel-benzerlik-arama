@@ -26,6 +26,7 @@ def search_text(
     text=None,
     image_path=None,
     visual_vector=None,
+    text_weight=None,
 ):
 
     # FAISS indeksini yukle
@@ -59,7 +60,8 @@ def search_text(
         if intent.unsupported:
             raise ValueError("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler.")
         results, inferred = rank_query(
-            index, products, query_vector, intent, image_path=image_path, visual_vector=visual_vector
+            index, products, query_vector, intent, image_path=image_path, visual_vector=visual_vector,
+            text_weight=text_weight
         )
     else:
         # Benzerlik aramasi

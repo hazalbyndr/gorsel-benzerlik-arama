@@ -36,9 +36,24 @@ def nearest(index, vector, size):
     return [(int(i), cosine(index, score)) for score, i in zip(scores[0], indices[0]) if i >= 0]
 
 
-def query_weights(intent, has_image):
+def query_weights(intent, has_image, text_weight=None):
+    weights = automatic_weights(intent, has_image)
+    if text_weight is None or not has_image:
+        return weights
+    # Kullanici kaydiricisi: yazilan metnin payi text_weight, fotografin payi 1 - text_weight olur.
+    # Metinde renk yazildiysa renk puani metne, yazilmadiysa fotografa aittir.
+    text_side = {"text", "color"} if intent.colors else {"text"}
+    totals = {side: sum(v for k, v in weights.items() if (k in text_side) == side) for side in (True, False)}
+    share = {True: text_weight, False: 1.0 - text_weight}
+    return {k: v / totals[k in text_side] * share[k in text_side] for k, v in weights.items()}
+
+
+def automatic_weights(intent, has_image):
     if not has_image:
         return {"text": 0.75, "color": 0.25} if intent.colors else {"text": 1.0}
+    only_type = intent.kinds and not (intent.colors or intent.excluded_colors or intent.modifiers or intent.remainder)
+    if only_type:  # yalniz urun turu yazildi/secildi: asil sorgu fotograftir
+        return {"image": 0.45, "text": 0.15, "shape": 0.15, "color": 0.25}
     if intent.only_color:
         return {"image": 0.42, "text": 0.10, "shape": 0.18, "color": 0.30}
     if intent.colors:
@@ -46,6 +61,11 @@ def query_weights(intent, has_image):
     if intent.excluded_colors:
         return {"image": 0.43, "text": 0.42, "shape": 0.15}
     return {"image": 0.30, "text": 0.49, "shape": 0.15, "color": 0.06}
+
+
+def stretch(values):
+    """Puanlari 0-1 araligina ceker: gorsel-metin kosinusleri cok dar bir aralikta kalir."""
+    return (values - values.min()) / max(float(values.max() - values.min()), 1e-9)
 
 
 def combine(scores, weights, type_match):
@@ -78,9 +98,9 @@ def candidate_pool(index, products, text_vector, visual_vector, intent, target, 
     return sorted(positions)
 
 
-def rank_query(index, products, text_vector, intent, *, image_path=None, visual_vector=None):
+def rank_query(index, products, text_vector, intent, *, image_path=None, visual_vector=None, text_weight=None):
     cv2.setNumThreads(1)
-    weights = query_weights(intent, visual_vector is not None)
+    weights = query_weights(intent, visual_vector is not None, text_weight)
     inferred = infer_kind(products, nearest(index, visual_vector, 16)) if visual_vector is not None else ""
     target = intent.kinds or ((inferred,) if inferred else ())
     positions = candidate_pool(index, products, text_vector, visual_vector, intent, target, weights)
@@ -90,6 +110,13 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
     embeddings = index.reconstruct_batch(np.asarray(positions, dtype=np.int64))
     text_scores = embeddings @ text_vector[0]
     visual_scores = embeddings @ visual_vector[0] if visual_vector is not None else [None] * len(positions)
+    # Kaydirici kullanildiginda siralama olceklenmis puanlarla yapilir; raporlanan puanlar ham kalir.
+    stretched = {}
+    if text_weight is not None and visual_vector is not None:
+        stretched = {
+            position: {"text": float(text), "image": float(image)}
+            for position, text, image in zip(positions, stretch(text_scores), stretch(visual_scores))
+        }
     scored = []
     for position, semantic, visual in zip(positions, text_scores, visual_scores):
         product = products[position]
@@ -102,7 +129,9 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
             "image": float(visual) if visual is not None else None,
             "color": float(bool(labels.intersection(intent.colors))) if labels and intent.colors else None,
         }
-        scored.append((combine(scores, weights, type_match), product, labels, type_match, scores))
+        scaled = stretched.get(position, {})
+        total = combine({**scores, **scaled}, weights, type_match)
+        scored.append((total, product, labels, type_match, scores, scaled))
 
     scored.sort(key=lambda item: item[0], reverse=True)
     query_color, query_shape = None, None
@@ -110,7 +139,7 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
         query_color, _, query_shape = read_features(image_path, describe=True, include_texture=False, retry_mask=True)
 
     results = []
-    for _, product, labels, type_match, scores in scored:
+    for _, product, labels, type_match, scores, scaled in scored:
         if len(results) == VISUAL_BUDGET:
             break
         path = catalog_image_path(product["image_path"])
@@ -146,7 +175,7 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
             "subcategory": product["subcategory"],
             "product_kind": product_kind(product),
             "catalog_color": product.get("color", ""),
-            "score": combine(scores, weights, type_match),
+            "score": combine({**scores, **scaled}, weights, type_match),
             "text_score": scores["text"],
             "image_score": scores["image"],
             "color_score": scores["color"],

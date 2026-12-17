@@ -77,6 +77,10 @@ def create_hybrid_vector():
 
 
 if __name__ == "__main__":
+    # Istege bagli: --text-weight=0.6 (yoksa agirliklar metne gore otomatik secilir).
+    text_weight = next((float(a.split("=", 1)[1]) for a in sys.argv if a.startswith("--text-weight=")), None)
+    sys.argv = [a for a in sys.argv if not a.startswith("--text-weight=")]
+
     if len(sys.argv) >= 3:
         search_text(
             query_path=TEXT_VECTOR_PATH,
@@ -85,6 +89,7 @@ if __name__ == "__main__":
             text=" ".join(sys.argv[2:]),
             image_path=Path(sys.argv[1]).resolve(),
             visual_vector=normalize(np.load(IMAGE_VECTOR_PATH).astype(np.float32)).reshape(1, -1),
+            text_weight=text_weight,
         )
         sys.exit(0)
 

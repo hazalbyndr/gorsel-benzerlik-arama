@@ -213,16 +213,17 @@ def execute_search(
     mode,
     image_path=None,
     text="",
-    allow_uncertain=False
+    allow_uncertain=False,
+    text_weight=None
 ):
 
     with TemporaryDirectory(prefix="giybul-") as output_dir:
         return execute_search_steps(
-            Path(output_dir), mode, image_path, text, allow_uncertain
+            Path(output_dir), mode, image_path, text, allow_uncertain, text_weight
         )
 
 
-def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain):
+def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, text_weight=None):
     if mode in {"text", "hybrid"} and parse_query(text).unsupported:
         return {"status": "unsupported_text"}
 
@@ -279,7 +280,8 @@ def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain):
 
         else:
 
-            result = run_script(output_dir, "search_hybrid.py", str(image_path), text)
+            extra = [] if text_weight is None else [f"--text-weight={text_weight}"]
+            result = run_script(output_dir, "search_hybrid.py", str(image_path), text, *extra)
             filename = "hybrid_search_results.json"
 
         if result.returncode != 0:
@@ -354,7 +356,11 @@ def clean_region_mask(mask):
     ys, xs = np.nonzero(mask)
     size = max(3, int(0.05 * max(xs.max() - xs.min(), ys.max() - ys.min())) | 1)
     closed = cv2.morphologyEx(mask.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((size, size), np.uint8))
-    closed = binary_fill_holes(closed).astype(np.uint8)
+    # Yalniz kucuk delikler doldurulur; bacak arasi gibi buyuk bosluklar arka plandir.
+    holes = (binary_fill_holes(closed) & ~closed.astype(bool)).astype(np.uint8)
+    _, hole_ids, hole_stats, _ = cv2.connectedComponentsWithStats(holes)
+    small = np.flatnonzero(hole_stats[:, cv2.CC_STAT_AREA] < 0.03 * mask.sum())
+    closed[np.isin(hole_ids, small[small > 0])] = 1
     count, components, stats, _ = cv2.connectedComponentsWithStats(closed)
     keep = [i for i in range(1, count) if stats[i, cv2.CC_STAT_AREA] >= 0.1 * stats[1:, cv2.CC_STAT_AREA].max()]
     return np.isin(components, keep)
@@ -717,6 +723,13 @@ with st.container(border=True):
             key=f"query_{mode}"
         ).strip()
 
+    text_weight = None
+    if mode == "hybrid" and st.toggle("Metnin etkisini kendim ayarlayayım", key="manual_text_weight"):
+        text_weight = st.slider(
+            "Metnin etkisi", 0, 100, 50, step=10, format="%d%%", key="text_weight",
+            help="%0: yalnız fotoğrafa benzerlik · %100: yalnız yazdığın metin",
+        ) / 100
+
     # Secilen urunun turu varsa, mevcut hibrit aramanin tur tercihi kullanilir.
     search_mode = mode
     search_text = query
@@ -724,7 +737,7 @@ with st.container(border=True):
         search_mode = "hybrid"
         search_text = f"{type_hint} {query}".strip()
 
-    search_key = (mode, image_id, query, type_hint)
+    search_key = (mode, image_id, query, type_hint, text_weight)
 
     if st.session_state.get("active_search") != search_key:
 
@@ -760,7 +773,8 @@ with st.container(border=True):
                 execute_search(
                     search_mode,
                     image_path=image_path,
-                    text=search_text
+                    text=search_text,
+                    text_weight=text_weight
                 )
             )
 
@@ -811,7 +825,8 @@ if response:
                             search_mode,
                             image_path=image_path,
                             text=search_text,
-                            allow_uncertain=True
+                            allow_uncertain=True,
+                            text_weight=text_weight
                         )
                     )
 

@@ -77,14 +77,18 @@ def resolve_kind(neighbor_kind, evidence):
 
 def infer_kind(products, hits):
     neighborhood = predict_kind(products, hits)
+    near = hits[:16]
+    shoes = sum(products[position].get("category") == "shoes" for position, _ in near)
+    # Alt tur (spor, loafer...) belirsiz olsa da komsularin cogu ayakkabiysa tur "ayakkabi"dir.
+    fallback = "shoes" if near and shoes >= 0.8 * len(near) else ""
     try:
         evidence = json.loads(TYPE_EVIDENCE_PATH.read_text(encoding="utf-8"))
         image_vector = TYPE_EVIDENCE_PATH.with_name("query_vector.npy").read_bytes()
     except (OSError, ValueError):
-        return neighborhood
+        return neighborhood or fallback
     if evidence.get("vector_sha256") != sha256(image_vector).hexdigest():
-        return neighborhood
-    return resolve_kind(neighborhood, evidence.get("scores", {}))
+        return neighborhood or fallback
+    return resolve_kind(neighborhood, evidence.get("scores", {})) or fallback
 
 
 def is_plain(product):
