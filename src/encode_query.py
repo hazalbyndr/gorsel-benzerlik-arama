@@ -14,6 +14,7 @@ from image_validator import validate_image
 # Proje yolları
 from project_paths import ROOT, QUERY_OUTPUT_DIR, TYPE_EVIDENCE_PATH
 from model_config import SEARCH, VALIDATION_MODEL_NAME
+from type_prompts import kind_probabilities
 
 # Kapsam kontrolu ve urun turu tahmini icin CLIP; arama vektoru icin SEARCH.model_name
 MODEL_NAME = VALIDATION_MODEL_NAME
@@ -137,6 +138,11 @@ else:
     search_model.eval()
     features = image_features(search_model, CLIPProcessor.from_pretrained(SEARCH.model_name), query_image)
 
+# FashionCLIP ile ayrıntılı tarifli tür olasılıkları (yalnız arama modeli CLIP'ten farklıysa)
+kind_scores = {}
+if SEARCH.model_name != MODEL_NAME:
+    kind_scores = kind_probabilities(search_model, CLIPProcessor.from_pretrained(SEARCH.model_name), features)
+
 # NumPy dizisine dönüştür
 query_vector = features.cpu().numpy().astype(np.float32)
 
@@ -148,7 +154,7 @@ output_path = QUERY_OUTPUT_DIR / "query_vector.npy"
 scores = type_similarities(model, processor, validation_features)
 np.save(output_path, query_vector)
 TYPE_EVIDENCE_PATH.write_text(
-    json.dumps({"vector_sha256": sha256(output_path.read_bytes()).hexdigest(), "scores": scores}),
+    json.dumps({"vector_sha256": sha256(output_path.read_bytes()).hexdigest(), "scores": scores, "fc_probs": kind_scores}),
     encoding="utf-8",
 )
 

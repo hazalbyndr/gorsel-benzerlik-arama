@@ -60,3 +60,12 @@ Tek etiketleyici; gerçek fotoğraf sayısı az; tarif metinleri tek seferde yaz
 
 ## Yeniden üretme
 `eval/type_recognition/` içinde sırayla: `kume.py`, `vektor_dok.py`, `cikar.py`, `olc.py`, `ek_analiz.py`, `esik.py`. `cache/` yaklaşık 414 MB (yeniden üretilebilir).
+
+## Entegrasyon (18 Aralık 2026)
+FashionCLIP + ayrıntılı tarifler hibrit aramaya bağlandı: `src/type_prompts.py` (tarifler), `encode_query.py` (olasılıkları `image_kind.json` içine `fc_probs` olarak yazar), `fashion_catalog.infer_kind(use_fashionclip=True)` (olasılık ≥ 0,80 ise türü kullanır; altında eski komşu/CLIP mantığı), `smart_search.rank_query` (yalnız burada açık). Kullanıcı metninde tür varsa o öncelikli (değişmedi). Kapatma anahtarı: `GIYBUL_FC_KIND=0`. Görsel-yalnız arama ve CLIP ayarı etkilenmez.
+
+Ölçüm (`entegrasyon.py`; metin "desenli"; ilk 10 sonucun doğru türde olma oranı, deneysel):
+- 30 gerçek yükleme: önce %83 → sonra %99.
+- 13 yeni örnek (4 tişört, 4 sweatshirt, 4 hırka katalog görseli + test_tshirt.jpg): %51 → %58. Tek etiketleyici, küçük örnek.
+- Yeni örneklerde hatalar: 1 sweatshirt görseli %92 güvenle "etek" bulundu (önce de 0/10 idi); 1 tişört şort (%64), 1 hırka ceket (%70), test_tshirt.jpg hırka (%29): eşik altında olduğu için zorlanmadı.
+- Süre: arama adımı medyan 1,36 → 1,34 sn; encode_query'ye tarif kodlama ~0,3 sn eklenir (medyan toplam 3,5 sn).

@@ -79,3 +79,6 @@ Bu dosya kesinleşmiş ve gelecekteki çalışmaları etkileyecek kararları kay
 
 ## 18 Aralık 2026 – Tıklayarak seçimde kesim kaybı alternatifleri
 - Görsel alt sınırlı havuz (floor), dengeli yeniden sıralama (balanced), yalnız yetersizse genişletme (lazy) denendi; hiçbiri kesimi renk kaybetmeden anlamlı artırmadı. Karar: `REGION_COLOR_MODE = "full"` korunur. Ayrıntı: `eval/region_color/RAPOR.md`. Yeni 7 sorguda renk kazancı doğrulandı (yanlış renk %34 → %6, deneysel).
+
+## 18 Aralık 2026 – Otomatik ürün türü (FashionCLIP) hibrit aramaya bağlandı
+- Yalnız öznitelik yazılan hibrit aramada kaynak türü FashionCLIP + ayrıntılı tarifle (`src/type_prompts.py`) bulunur; olasılık ≥ 0,80 ise tür korunur, altında zorlanmaz; metinde açık tür varsa o öncelikli. Kapatma: `GIYBUL_FC_KIND=0`. Ölçüm ve sınırlar: `eval/type_recognition/RAPOR.md` (Entegrasyon).

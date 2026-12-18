@@ -1,0 +1,667 @@
+[
+ {
+  "ad": "gercek:223dad0ebc38",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 0.82,
+  "tur_dogru_0": 3,
+  "turler_0": {
+   "t-shirt": 1,
+   "sweater": 3,
+   "shorts": 3,
+   "blouse": 1,
+   "dress": 1,
+   "cardigan": 1
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweater": 10
+  }
+ },
+ {
+  "ad": "gercek:52941c048c96",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 1,
+  "turler_0": {
+   "sweatshirt": 8,
+   "cardigan": 1,
+   "sweater": 1
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweater": 10
+  }
+ },
+ {
+  "ad": "gercek:80b5f9960f3f:r3",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 6,
+  "turler_0": {
+   "cardigan": 1,
+   "shirt": 1,
+   "sweater": 6,
+   "flats": 1,
+   "sweatshirt": 1
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweater": 10
+  }
+ },
+ {
+  "ad": "gercek:ae41729e9528:r3",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 0.98,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sweater": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweater": 10
+  }
+ },
+ {
+  "ad": "gercek:a68247661",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 8,
+  "turler_0": {
+   "sweater": 8,
+   "sweatshirt": 1,
+   "t-shirt": 1
+  },
+  "tur_dogru_1": 8,
+  "turler_1": {
+   "sweater": 8,
+   "sweatshirt": 1,
+   "t-shirt": 1
+  }
+ },
+ {
+  "ad": "gercek:2f6dec657153",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sweater": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweater": 10
+  }
+ },
+ {
+  "ad": "gercek:093c38e3443a",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sweater": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweater": 10
+  }
+ },
+ {
+  "ad": "gercek:4288a5ad9f30",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 0,
+  "turler_0": {
+   "shirt": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweater": 10
+  }
+ },
+ {
+  "ad": "gercek:0f08bae4ea9c",
+  "gercek": "sweater",
+  "fc_tahmin": "sweater",
+  "fc_olasilik": 0.99,
+  "tur_dogru_0": 0,
+  "turler_0": {
+   "shirt": 2,
+   "sweatshirt": 4,
+   "jacket": 1,
+   "t-shirt": 1,
+   "trousers": 2
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweater": 10
+  }
+ },
+ {
+  "ad": "gercek:4cda3a4cc296",
+  "gercek": "shirt",
+  "fc_tahmin": "shirt",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "shirt": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "shirt": 10
+  }
+ },
+ {
+  "ad": "gercek:5a83c201b32a:r1",
+  "gercek": "shirt",
+  "fc_tahmin": "shirt",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 5,
+  "turler_0": {
+   "shorts": 1,
+   "shirt": 5,
+   "loafers": 2,
+   "sweater": 2
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "shirt": 10
+  }
+ },
+ {
+  "ad": "gercek:e74b9fc0754b:full",
+  "gercek": "shirt",
+  "fc_tahmin": "shirt",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "shirt": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "shirt": 10
+  }
+ },
+ {
+  "ad": "gercek:13aa09fe8407",
+  "gercek": "shirt",
+  "fc_tahmin": "shirt",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "shirt": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "shirt": 10
+  }
+ },
+ {
+  "ad": "gercek:fe84e42b7420:base",
+  "gercek": "jacket",
+  "fc_tahmin": "jacket",
+  "fc_olasilik": 0.99,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "jacket": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "jacket": 10
+  }
+ },
+ {
+  "ad": "gercek:7abc91c62c78:r1",
+  "gercek": "jacket",
+  "fc_tahmin": "jacket",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "jacket": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "jacket": 10
+  }
+ },
+ {
+  "ad": "gercek:127520bb9502",
+  "gercek": "jacket",
+  "fc_tahmin": "jacket",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "jacket": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "jacket": 10
+  }
+ },
+ {
+  "ad": "gercek:b3701bf0b614",
+  "gercek": "jacket",
+  "fc_tahmin": "jacket",
+  "fc_olasilik": 0.95,
+  "tur_dogru_0": 7,
+  "turler_0": {
+   "jacket": 7,
+   "shorts": 2,
+   "shirt": 1
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "jacket": 10
+  }
+ },
+ {
+  "ad": "gercek:862585fecead:r8",
+  "gercek": "trousers",
+  "fc_tahmin": "trousers",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "trousers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "trousers": 10
+  }
+ },
+ {
+  "ad": "gercek:d76850a3ad0a",
+  "gercek": "trousers",
+  "fc_tahmin": "trousers",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "trousers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "trousers": 10
+  }
+ },
+ {
+  "ad": "gercek:f8e6fc077036",
+  "gercek": "trousers",
+  "fc_tahmin": "trousers",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "trousers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "trousers": 10
+  }
+ },
+ {
+  "ad": "gercek:5486f9faf1ba:r3",
+  "gercek": "trousers",
+  "fc_tahmin": "trousers",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "trousers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "trousers": 10
+  }
+ },
+ {
+  "ad": "gercek:983129ac1194",
+  "gercek": "dress",
+  "fc_tahmin": "dress",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "dress": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "dress": 10
+  }
+ },
+ {
+  "ad": "gercek:01429aaa6213",
+  "gercek": "sneakers",
+  "fc_tahmin": "sneakers",
+  "fc_olasilik": 0.98,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sneakers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sneakers": 10
+  }
+ },
+ {
+  "ad": "gercek:cf027c9b641f",
+  "gercek": "sneakers",
+  "fc_tahmin": "sneakers",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sneakers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sneakers": 10
+  }
+ },
+ {
+  "ad": "gercek:3e074cad920f",
+  "gercek": "sneakers",
+  "fc_tahmin": "sneakers",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sneakers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sneakers": 10
+  }
+ },
+ {
+  "ad": "gercek:6ab6ed1c1250",
+  "gercek": "sneakers",
+  "fc_tahmin": "sneakers",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sneakers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sneakers": 10
+  }
+ },
+ {
+  "ad": "gercek:175f89038892",
+  "gercek": "sneakers",
+  "fc_tahmin": "sneakers",
+  "fc_olasilik": 0.86,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sneakers": 2,
+   "flats": 4,
+   "loafers": 4
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sneakers": 10
+  }
+ },
+ {
+  "ad": "gercek:1918f6669061",
+  "gercek": "sneakers",
+  "fc_tahmin": "sneakers",
+  "fc_olasilik": 0.98,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sneakers": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sneakers": 10
+  }
+ },
+ {
+  "ad": "gercek:test.jpg",
+  "gercek": "boots",
+  "fc_tahmin": "boots",
+  "fc_olasilik": 0.97,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "boots": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "boots": 10
+  }
+ },
+ {
+  "ad": "gercek:67c37d41ca5b",
+  "gercek": "shoes",
+  "fc_tahmin": "sneakers",
+  "fc_olasilik": 0.53,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "shoes": 6,
+   "sneakers": 4
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "shoes": 6,
+   "sneakers": 4
+  }
+ },
+ {
+  "ad": "yeni:t-shirt:48670",
+  "gercek": "t-shirt",
+  "fc_tahmin": "t-shirt",
+  "fc_olasilik": 0.98,
+  "tur_dogru_0": 8,
+  "turler_0": {
+   "sweater": 1,
+   "t-shirt": 8,
+   "shorts": 1
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "t-shirt": 10
+  }
+ },
+ {
+  "ad": "yeni:t-shirt:44668",
+  "gercek": "t-shirt",
+  "fc_tahmin": "t-shirt",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "t-shirt": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "t-shirt": 10
+  }
+ },
+ {
+  "ad": "yeni:t-shirt:47225",
+  "gercek": "t-shirt",
+  "fc_tahmin": "t-shirt",
+  "fc_olasilik": 0.5,
+  "tur_dogru_0": 5,
+  "turler_0": {
+   "t-shirt": 5,
+   "shorts": 5
+  },
+  "tur_dogru_1": 5,
+  "turler_1": {
+   "t-shirt": 5,
+   "shorts": 5
+  }
+ },
+ {
+  "ad": "yeni:t-shirt:42585",
+  "gercek": "t-shirt",
+  "fc_tahmin": "shorts",
+  "fc_olasilik": 0.64,
+  "tur_dogru_0": 0,
+  "turler_0": {
+   "shorts": 10
+  },
+  "tur_dogru_1": 0,
+  "turler_1": {
+   "shorts": 10
+  }
+ },
+ {
+  "ad": "yeni:sweatshirt:40222",
+  "gercek": "sweatshirt",
+  "fc_tahmin": "skirt",
+  "fc_olasilik": 0.92,
+  "tur_dogru_0": 0,
+  "turler_0": {
+   "skirt": 10
+  },
+  "tur_dogru_1": 0,
+  "turler_1": {
+   "skirt": 10
+  }
+ },
+ {
+  "ad": "yeni:sweatshirt:4238",
+  "gercek": "sweatshirt",
+  "fc_tahmin": "sweatshirt",
+  "fc_olasilik": 0.7,
+  "tur_dogru_0": 8,
+  "turler_0": {
+   "sweatshirt": 8,
+   "sweater": 1,
+   "t-shirt": 1
+  },
+  "tur_dogru_1": 8,
+  "turler_1": {
+   "sweatshirt": 8,
+   "sweater": 1,
+   "t-shirt": 1
+  }
+ },
+ {
+  "ad": "yeni:sweatshirt:40513",
+  "gercek": "sweatshirt",
+  "fc_tahmin": "sweatshirt",
+  "fc_olasilik": 0.76,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "sweatshirt": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "sweatshirt": 10
+  }
+ },
+ {
+  "ad": "yeni:sweatshirt:40294",
+  "gercek": "sweatshirt",
+  "fc_tahmin": "sweatshirt",
+  "fc_olasilik": 0.64,
+  "tur_dogru_0": 1,
+  "turler_0": {
+   "sweater": 5,
+   "cardigan": 1,
+   "t-shirt": 2,
+   "sweatshirt": 1,
+   "blouse": 1
+  },
+  "tur_dogru_1": 1,
+  "turler_1": {
+   "sweater": 5,
+   "cardigan": 1,
+   "t-shirt": 2,
+   "sweatshirt": 1,
+   "blouse": 1
+  }
+ },
+ {
+  "ad": "yeni:cardigan:38494",
+  "gercek": "cardigan",
+  "fc_tahmin": "cardigan",
+  "fc_olasilik": 0.93,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "cardigan": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "cardigan": 10
+  }
+ },
+ {
+  "ad": "yeni:cardigan:17198",
+  "gercek": "cardigan",
+  "fc_tahmin": "cardigan",
+  "fc_olasilik": 0.9,
+  "tur_dogru_0": 2,
+  "turler_0": {
+   "sweater": 4,
+   "cardigan": 2,
+   "dress": 2,
+   "jacket": 2
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "cardigan": 10
+  }
+ },
+ {
+  "ad": "yeni:cardigan:37803",
+  "gercek": "cardigan",
+  "fc_tahmin": "cardigan",
+  "fc_olasilik": 1.0,
+  "tur_dogru_0": 10,
+  "turler_0": {
+   "cardigan": 10
+  },
+  "tur_dogru_1": 10,
+  "turler_1": {
+   "cardigan": 10
+  }
+ },
+ {
+  "ad": "yeni:cardigan:16966",
+  "gercek": "cardigan",
+  "fc_tahmin": "jacket",
+  "fc_olasilik": 0.7,
+  "tur_dogru_0": 0,
+  "turler_0": {
+   "jacket": 6,
+   "shorts": 1,
+   "blouse": 2,
+   "jumpsuit": 1
+  },
+  "tur_dogru_1": 0,
+  "turler_1": {
+   "jacket": 6,
+   "shorts": 1,
+   "blouse": 2,
+   "jumpsuit": 1
+  }
+ },
+ {
+  "ad": "yeni:test_tshirt.jpg",
+  "gercek": "t-shirt",
+  "fc_tahmin": "cardigan",
+  "fc_olasilik": 0.29,
+  "tur_dogru_0": 2,
+  "turler_0": {
+   "blouse": 4,
+   "t-shirt": 2,
+   "jacket": 1,
+   "sweatshirt": 1,
+   "sweater": 1,
+   "dress": 1
+  },
+  "tur_dogru_1": 2,
+  "turler_1": {
+   "blouse": 4,
+   "t-shirt": 2,
+   "jacket": 1,
+   "sweatshirt": 1,
+   "sweater": 1,
+   "dress": 1
+  }
+ }
+]

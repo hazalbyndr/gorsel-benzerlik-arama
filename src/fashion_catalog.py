@@ -1,4 +1,5 @@
 import json
+import os
 import re
 from hashlib import sha256
 
@@ -8,6 +9,9 @@ import numpy as np
 from project_paths import TYPE_EVIDENCE_PATH
 from query_intent import RELATED_COLORS, catalog_colors
 
+# FashionCLIP tür olasılığı bu değerin altındaysa tür zorlanmaz (eval/type_recognition/RAPOR.md: 0,70-0,80).
+# torch içe aktarılmasın diye burada tutulur (FAISS ile aynı süreçte kullanılır).
+CONFIDENCE = 0.80
 
 SUBCATEGORIES = {
     "dresses": "dress", "sweaters": "sweater", "pants": "trousers", "denim": "trousers",
@@ -76,7 +80,7 @@ def resolve_kind(neighbor_kind, evidence):
     return ""
 
 
-def infer_kind(products, hits):
+def infer_kind(products, hits, use_fashionclip=False):
     neighborhood = predict_kind(products, hits)
     near = hits[:16]
     shoes = sum(products[position].get("category") == "shoes" for position, _ in near)
@@ -89,6 +93,11 @@ def infer_kind(products, hits):
         return neighborhood or fallback
     if evidence.get("vector_sha256") != sha256(image_vector).hexdigest():
         return neighborhood or fallback
+    probabilities = evidence.get("fc_probs") or {}
+    if use_fashionclip and probabilities:
+        best = max(probabilities, key=probabilities.get)
+        if probabilities[best] >= CONFIDENCE and os.environ.get("GIYBUL_FC_KIND", "1") != "0":
+            return best
     return resolve_kind(neighborhood, evidence.get("scores", {})) or fallback
 
 

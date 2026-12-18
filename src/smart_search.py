@@ -183,7 +183,7 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
                region_color=None):
     cv2.setNumThreads(1)
     weights = query_weights(intent, visual_vector is not None, text_weight)
-    inferred = infer_kind(products, nearest(index, visual_vector, 16)) if visual_vector is not None else ""
+    inferred = infer_kind(products, nearest(index, visual_vector, 16), use_fashionclip=True) if visual_vector is not None else ""
     target = intent.kinds or ((inferred,) if inferred else ())
     positions = candidate_pool(index, products, text_vector, visual_vector, intent, target, weights)
     colors = active_colors(intent)
