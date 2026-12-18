@@ -13,12 +13,17 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+import io
+
 import streamlit as st
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 from project_paths import catalog_image_path  # noqa: E402
+
+sys.path.insert(0, str(ROOT / "eval"))
+from siglip2_secim import product_selector  # noqa: E402
 
 
 def run_step(script, *args):
@@ -63,7 +68,15 @@ else:
         by_color = st.checkbox("Ana uygulamadaki renk ve şekil sıralamasını uygula", value=True)
     query = st.file_uploader("Kıyafet veya ayakkabı görseli", type=["jpg", "jpeg", "png", "webp"])
     if query is not None:
-        st.image(query, width=220)
+        if st.toggle("Fotoğrafta birden fazla ürün var, tıklayarak seçmek istiyorum", key="siglip2_select"):
+            crop = product_selector(query, mode)
+            if crop is not None:
+                buffer = io.BytesIO()
+                crop.save(buffer, format="PNG")
+                buffer.seek(0)
+                query = buffer
+        else:
+            st.image(query, width=220)
     ready = query is not None
     if mode == "Görsel + Metin":
         text = st.text_input("Metin (örn. beyaz, kırmızı kazak)").strip()

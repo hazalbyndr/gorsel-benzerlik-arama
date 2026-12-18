@@ -48,7 +48,7 @@ def load_clip_model(model_name=MODEL_NAME):
     return tokenizer, model
 
 
-def encode_text(text):
+def encode_text(text, region_color=False):
 
     intent = parse_query(text)
     if intent.unsupported:
@@ -85,6 +85,9 @@ def encode_text(text):
 
     vector = features[:1].cpu().numpy().astype(np.float32)
 
+    if region_color:
+        save_region_colors(intent, embed)
+
     # Embedding dosyasini kaydet
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     np.save(OUTPUT_PATH, vector)
@@ -96,8 +99,25 @@ def encode_text(text):
     return vector
 
 
+def save_region_colors(intent, embed):
+    """Secilen urunun renk dagilimi: kirpigin FashionCLIP vektoru ile "a photo of a <renk> <tur>" cumleleri."""
+    import region_color
+
+    image_path = QUERY_OUTPUT_DIR / "query_vector.npy"
+    if not image_path.is_file():
+        return
+    image = torch.from_numpy(np.load(image_path).reshape(-1))
+    image = image / image.norm()
+    kind = intent.kinds[0] if intent.kinds else ""
+    texts = embed(SEARCH.model_name, region_color.color_prompts(kind))
+    probabilities = torch.softmax(100.0 * (texts @ image), dim=0).numpy()
+    region_color.save_query_colors(probabilities, kind)
+
+
 if __name__ == "__main__":
 
+    region_flag = "--region-color" in sys.argv[1:]
+    sys.argv = [a for a in sys.argv if a != "--region-color"]
     if len(sys.argv) > 1:
         text = " ".join(sys.argv[1:])
     else:
@@ -108,7 +128,7 @@ if __name__ == "__main__":
         sys.exit(1)
 
     try:
-        encode_text(text)
+        encode_text(text, region_flag)
     except UnsupportedText:
         print("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler.")
         sys.exit(4)

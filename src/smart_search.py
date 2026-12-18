@@ -11,8 +11,9 @@ from fashion_catalog import (
     catalog_colors, color_affinity, matches_constraints, matches_kind, palette_colors, infer_kind, product_kind, excluded_with_related, label_score,
 )
 from image_ranking import read_features
-from product_comparison import compare_shapes
+from product_comparison import compare_shapes, compare_textures
 from product_views import prefer_front_views
+import region_color as region
 from project_paths import catalog_image_path
 
 
@@ -134,7 +135,52 @@ def verified_pool(index, products, positions, vector, verified, table, colors):
     return sorted(found)
 
 
-def rank_query(index, products, text_vector, intent, *, image_path=None, visual_vector=None, text_weight=None):
+def final_score(scores, scaled, weights, type_match, use_fit):
+    total = combine({**scores, **scaled}, weights, type_match)
+    return region.adjusted(total, scores["color"], type_match) if use_fit else total
+
+
+def region_agreement(products, intent, visual_vector, mode):
+    """Tiklayarak secilen urun icin renk uyumu (her katalog satiri); kosullar yoksa None (eski davranis).
+    Kullanici metinde renk yazdiysa o gecerlidir."""
+    if not mode or any(part not in region.BASE_MODES for part in mode.split("+")) or visual_vector is None \
+            or intent.colors or intent.excluded_colors:
+        return None
+    query = region.load_query_colors()
+    matrix = region.aligned_probabilities(products) if query is not None else None
+    return None if matrix is None else region.agreement(query, matrix)
+
+
+def widen_for_color(index, products, positions, vector, target, agreement, mode="full"):
+    """Ayni turde ve renk uyumlu urunleri katalog genelinden gorsel benzerlige gore ekler (en cok EXTRA_LIMIT).
+    floor: ek urunun benzerligi baslangic havuzunun FLOOR_RANK. urunundan dusukse eklenmez.
+    lazy: baslangic havuzunda yeterli renk uyumlu ve gorsel olarak yakin urun varsa hic eklenmez."""
+    seen = set(positions)
+    same_kind = lambda i: not target or (matches_kind(products[i], target) and region.plausible_kind(products[i], target))
+    pool_similarity = None
+    if region.has(mode, "lazy") or region.has(mode, "floor"):
+        pool = [i for i in positions if same_kind(i)]
+        if pool:
+            pool_similarity = dict(zip(pool, index.reconstruct_batch(np.asarray(pool, dtype=np.int64)) @ vector[0]))
+    if region.has(mode, "lazy") and pool_similarity:
+        nearest_pool = sorted(pool_similarity, key=pool_similarity.get, reverse=True)[:region.LAZY_LOOKUP]
+        if sum(agreement[i] >= region.LAZY_AGREEMENT for i in nearest_pool) >= TOP_K:
+            return positions
+    extra = [i for i in np.flatnonzero(agreement >= region.EXTRA_MIN_AGREEMENT) if int(i) not in seen and same_kind(int(i))]
+    if not extra:
+        return positions
+    similarity = index.reconstruct_batch(np.asarray(extra, dtype=np.int64)) @ vector[0]
+    if region.has(mode, "floor") and pool_similarity:
+        ranked = sorted(pool_similarity.values(), reverse=True)
+        floor = ranked[min(region.FLOOR_RANK, len(ranked)) - 1] - region.FLOOR_MARGIN
+        keep = similarity >= floor
+        extra, similarity = [i for i, k in zip(extra, keep) if k], similarity[keep]
+    best = [extra[i] for i in np.argsort(-similarity)[:region.EXTRA_LIMIT]]
+    return sorted(seen | {int(i) for i in best})
+
+
+def rank_query(index, products, text_vector, intent, *, image_path=None, visual_vector=None, text_weight=None,
+               region_color=None):
     cv2.setNumThreads(1)
     weights = query_weights(intent, visual_vector is not None, text_weight)
     inferred = infer_kind(products, nearest(index, visual_vector, 16)) if visual_vector is not None else ""
@@ -148,6 +194,13 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
     if colors:
         # Renk artik sart olarak dogrulandi; siralamayi gorsel, bicim ve metin benzerligi belirler.
         weights = {name: weight for name, weight in weights.items() if name != "color"}
+    fit = None if colors else region_agreement(products, intent, visual_vector, region_color)
+    if fit is not None and "color" in weights:
+        weights = {**weights, "color": region.COLOR_WEIGHT, "texture": region.TEXTURE_WEIGHT}
+        if "shape" in weights:
+            weights["shape"] = region.SHAPE_WEIGHT
+    if fit is not None and region_color != "score":
+        positions = widen_for_color(index, products, positions, visual_vector, target, fit, region_color)
     if not positions:
         return [], inferred
 
@@ -156,7 +209,11 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
     visual_scores = embeddings @ visual_vector[0] if visual_vector is not None else [None] * len(positions)
     # Kaydirici kullanildiginda siralama olceklenmis puanlarla yapilir; raporlanan puanlar ham kalir.
     stretched = {}
-    if text_weight is not None and visual_vector is not None:
+    if fit is not None and region.has(region_color, "balanced"):
+        # Dengeli siralama: gorsel benzerlik havuz icinde 0-1'e olceklenir ve daha fazla agirlik alir.
+        weights = {**weights, "image": region.BALANCED_IMAGE_WEIGHT}
+        stretched = {position: {"image": float(image)} for position, image in zip(positions, stretch(visual_scores))}
+    elif text_weight is not None and visual_vector is not None:
         stretched = {
             position: {"text": float(text), "image": float(image)}
             for position, text, image in zip(positions, stretch(text_scores), stretch(visual_scores))
@@ -168,6 +225,8 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
             continue
         labels = catalog_colors(product.get("color"))
         type_match = matches_kind(product, target) if target else None
+        if fit is not None and type_match:
+            type_match = region.plausible_kind(product, target)
         scores = {
             "text": float(semantic),
             "image": float(visual) if visual is not None else None,
@@ -175,14 +234,20 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
         }
         if colors:
             scores["color"] = None  # sart olarak dogrulandi; puana katilmaz
+        if fit is not None:
+            scores["color"] = float(fit[position])  # secilen urunun renk dagilimiyla uyum
         scaled = stretched.get(position, {})
         total = combine({**scores, **scaled}, weights, type_match)
+        if fit is not None:
+            total = region.adjusted(total, fit[position], type_match)
         scored.append((total, product, labels, type_match, scores, scaled))
 
     scored.sort(key=lambda item: item[0], reverse=True)
-    query_color, query_shape = None, None
+    query_color, query_texture, query_shape = None, None, None
     if image_path is not None:
-        query_color, _, query_shape = read_features(image_path, describe=True, include_texture=False, retry_mask=True)
+        query_color, query_texture, query_shape = read_features(
+            image_path, describe=True, include_texture=fit is not None, retry_mask=True
+        )
 
     results = []
     for _, product, labels, type_match, scores, scaled in scored:
@@ -193,13 +258,14 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
             continue
         need_palette = (
             (not labels and (intent.colors or intent.excluded_colors))
-            or (query_color is not None and "color" in weights and not intent.colors)
+            or (query_color is not None and "color" in weights and not intent.colors and fit is None)
             or (PIXEL_COLOR and bool(intent.colors) and bool(labels))
         )
         if need_palette or query_shape is not None:
             try:
-                color, _, shape = read_features(
-                    path, describe=query_shape is not None, include_texture=False, retry_mask=query_shape is not None
+                color, texture, shape = read_features(
+                    path, describe=query_shape is not None, include_texture=fit is not None,
+                    retry_mask=query_shape is not None
                 )
             except (OSError, Image.DecompressionBombError):
                 continue
@@ -213,9 +279,14 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
                 scores["color"] = color_affinity(color, intent.colors)
             elif PIXEL_COLOR and intent.colors:
                 scores["color"] = 0.5 * scores["color"] + 0.5 * color_affinity(color, intent.colors)
+            elif fit is not None:
+                pass  # renk uyumu tablodan geldi; piksel renk benzerligi kullanilmaz
             elif query_color is not None and not intent.colors and "color" in weights:
                 scores["color"] = calculate_color_similarity(query_color, color)
             scores["shape"] = compare_shapes(query_shape, shape)
+            if fit is not None:
+                match = compare_textures(query_texture, texture)
+                scores["texture"] = match.score if match is not None else None
 
         results.append({
             "image_path": product["image_path"],
@@ -223,11 +294,12 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
             "subcategory": product["subcategory"],
             "product_kind": product_kind(product),
             "catalog_color": product.get("color", ""),
-            "score": combine({**scores, **scaled}, weights, type_match),
+            "score": final_score(scores, scaled, weights, type_match, fit is not None),
             "text_score": scores["text"],
             "image_score": scores["image"],
             "color_score": scores["color"],
             "shape_score": scores.get("shape"),
+            "texture_score": scores.get("texture"),
         })
 
     results.sort(key=lambda item: item["score"], reverse=True)

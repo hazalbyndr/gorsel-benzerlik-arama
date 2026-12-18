@@ -28,6 +28,7 @@ def search_text(
     image_path=None,
     visual_vector=None,
     text_weight=None,
+    region_color=None,
 ):
 
     # FAISS indeksini yukle
@@ -64,7 +65,7 @@ def search_text(
         color_filter = bool(active_colors(intent))
         results, inferred = rank_query(
             index, products, query_vector, intent, image_path=image_path, visual_vector=visual_vector,
-            text_weight=text_weight
+            text_weight=text_weight, region_color=region_color,
         )
     else:
         # Benzerlik aramasi

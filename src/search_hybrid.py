@@ -79,7 +79,9 @@ def create_hybrid_vector():
 if __name__ == "__main__":
     # Istege bagli: --text-weight=0.6 (yoksa agirliklar metne gore otomatik secilir).
     text_weight = next((float(a.split("=", 1)[1]) for a in sys.argv if a.startswith("--text-weight=")), None)
-    sys.argv = [a for a in sys.argv if not a.startswith("--text-weight=")]
+    # Istege bagli: --region-color=score|full (yalniz tiklayarak urun secme akisi).
+    region_color = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--region-color=")), None)
+    sys.argv = [a for a in sys.argv if not a.startswith(("--text-weight=", "--region-color="))]
 
     if len(sys.argv) >= 3:
         search_text(
@@ -90,6 +92,7 @@ if __name__ == "__main__":
             image_path=Path(sys.argv[1]).resolve(),
             visual_vector=normalize(np.load(IMAGE_VECTOR_PATH).astype(np.float32)).reshape(1, -1),
             text_weight=text_weight,
+            region_color=region_color,
         )
         sys.exit(0)
 

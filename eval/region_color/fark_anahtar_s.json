@@ -1,0 +1,255 @@
+{
+ "gomlek_krem": {
+  "1": {
+   "path": "data/images/001976.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "2": {
+   "path": "data/images/001855.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "3": {
+   "path": "data/images/001942.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "4": {
+   "path": "data/images/002514.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "5": {
+   "path": "data/images/002337.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "6": {
+   "path": "data/images/002040.jpg",
+   "in": [
+    "full"
+   ]
+  }
+ },
+ "gomlek_siyah": {
+  "1": {
+   "path": "data/images/002167.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "2": {
+   "path": "data/images/002465.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "3": {
+   "path": "data/images/002389.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "4": {
+   "path": "data/images/002343.jpg",
+   "in": [
+    "full"
+   ]
+  }
+ },
+ "gomlek_yesil": {
+  "1": {
+   "path": "data/images/002543.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "2": {
+   "path": "data/images/002497.jpg",
+   "in": [
+    "full"
+   ]
+  }
+ },
+ "kazak_yesil": {
+  "1": {
+   "path": "data/images/039867.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "2": {
+   "path": "data/images/039837.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "3": {
+   "path": "data/images/038469.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "4": {
+   "path": "data/images/038461.jpg",
+   "in": [
+    "shape03"
+   ]
+  }
+ },
+ "kazak_pembe": {
+  "1": {
+   "path": "data/images/038588.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "2": {
+   "path": "data/images/038477.jpg",
+   "in": [
+    "full"
+   ]
+  }
+ },
+ "kazak_beyaz": {},
+ "ceket_gribej": {
+  "1": {
+   "path": "data/images/026619.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "2": {
+   "path": "data/images/026740.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "3": {
+   "path": "data/images/026709.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "4": {
+   "path": "data/images/026245.jpg",
+   "in": [
+    "shape03"
+   ]
+  }
+ },
+ "ceket_siyah": {
+  "1": {
+   "path": "data/images/000792.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "2": {
+   "path": "data/images/026731.jpg",
+   "in": [
+    "shape03"
+   ]
+  }
+ },
+ "pantolon_bej": {
+  "1": {
+   "path": "data/images/001039.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "2": {
+   "path": "data/images/028463.jpg",
+   "in": [
+    "full"
+   ]
+  }
+ },
+ "pantolon_lacivert": {
+  "1": {
+   "path": "data/images/001714.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "2": {
+   "path": "data/images/001290.jpg",
+   "in": [
+    "shape03"
+   ]
+  }
+ },
+ "etek_kirmizi": {},
+ "ayakkabi_lacivert": {
+  "1": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/ECCO/7973595.1513.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "2": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Josef Seibel/7755924.309153.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "3": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Levi's&#174; Kids/7943210.9.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "4": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/SLVR/8087240.395160.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "5": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Clae/7606594.368254.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "6": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7973627.9.jpg",
+   "in": [
+    "shape03"
+   ]
+  }
+ },
+ "ayakkabi_siyah": {
+  "1": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Versace Collection/8087122.3.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "2": {
+   "path": "data/shoes/images/Shoes/Oxfords/Ted Baker/8078725.391877.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "3": {
+   "path": "data/shoes/images/Shoes/Oxfords/Camper/7846169.3.jpg",
+   "in": [
+    "shape03"
+   ]
+  },
+  "4": {
+   "path": "data/shoes/images/Shoes/Oxfords/Donald J Pliner/8023036.370851.jpg",
+   "in": [
+    "full"
+   ]
+  }
+ },
+ "ayakkabi_beyaz": {}
+}

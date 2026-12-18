@@ -220,16 +220,17 @@ def execute_search(
     image_path=None,
     text="",
     allow_uncertain=False,
-    text_weight=None
+    text_weight=None,
+    region_color=None
 ):
 
     with TemporaryDirectory(prefix="giybul-") as output_dir:
         return execute_search_steps(
-            Path(output_dir), mode, image_path, text, allow_uncertain, text_weight
+            Path(output_dir), mode, image_path, text, allow_uncertain, text_weight, region_color
         )
 
 
-def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, text_weight=None):
+def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, text_weight=None, region_color=None):
     if mode in {"text", "hybrid"} and parse_query(text).unsupported:
         return {"status": "unsupported_text"}
 
@@ -260,7 +261,7 @@ def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, te
         if mode in ["text", "hybrid"]:
 
             result = run_script(
-                output_dir, "encode_text.py", text
+                output_dir, "encode_text.py", text, *(["--region-color"] if region_color else [])
             )
 
             if result.returncode == 4:
@@ -287,6 +288,8 @@ def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, te
         else:
 
             extra = [] if text_weight is None else [f"--text-weight={text_weight}"]
+            if region_color:
+                extra.append(f"--region-color={region_color}")
             result = run_script(output_dir, "search_hybrid.py", str(image_path), text, *extra)
             filename = "hybrid_search_results.json"
 
@@ -319,6 +322,8 @@ def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, te
 # ==========================================
 
 SELECT_VIEW_WIDTH = 480
+# Tiklayarak secilen urunun renk uyumu: "full" = renk uyumu + renge duyarli genisletilmis havuz (src/region_color.py).
+REGION_COLOR_MODE = "full"
 REGION_PALETTE = [
     (107, 71, 125), (214, 120, 160), (60, 120, 190), (230, 140, 60),
     (50, 160, 110), (200, 70, 70), (90, 90, 200),
@@ -797,7 +802,8 @@ with st.container(border=True):
                     search_mode,
                     image_path=image_path,
                     text=search_text,
-                    text_weight=text_weight
+                    text_weight=text_weight,
+                    region_color=REGION_COLOR_MODE if type_hint else None
                 )
             )
 
@@ -849,7 +855,8 @@ if response:
                             image_path=image_path,
                             text=search_text,
                             allow_uncertain=True,
-                            text_weight=text_weight
+                            text_weight=text_weight,
+                            region_color=REGION_COLOR_MODE if type_hint else None
                         )
                     )
 
