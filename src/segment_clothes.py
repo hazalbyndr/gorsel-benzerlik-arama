@@ -20,6 +20,8 @@ from project_paths import QUERY_OUTPUT_DIR
 MODEL_NAME = "sayeed99/segformer-b3-fashion"
 MAX_SIDE = 1024
 MIN_AREA_RATIO = 0.02
+# Boydan kombin fotoğraflarında ayakkabı fotoğrafın %0,1-1,6'sını kaplar; yalnız bu sınıf için düşük eşik.
+MIN_AREA_BY_REGION = {13: 0.001}
 
 # Modelin sınıf numarası -> (bölge numarası, Türkçe ad). Ayakkabılar tek bölgede birleşir.
 CLASS_TO_REGION = {
@@ -66,7 +68,7 @@ def main():
     regions = []
     for region_id, name in sorted(names.items()):
         area = float((labels == region_id).mean())
-        if area >= MIN_AREA_RATIO:
+        if area >= MIN_AREA_BY_REGION.get(region_id, MIN_AREA_RATIO):
             regions.append({"id": region_id, "name": name, "area": round(area, 4)})
         else:
             labels[labels == region_id] = 0
