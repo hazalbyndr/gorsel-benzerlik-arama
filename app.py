@@ -362,10 +362,11 @@ DETAIL_ROWS = (
 )
 
 
-def render_results(data, mode, query=""):
+def render_results(data, mode, query="", selected_kind=None):
 
     results = data.get("results", [])
-    kind = data.get("detected_kind")
+    # Kullanici fotografta bir urun sectiyse baslikta onun turu gosterilir (yalniz gosterim).
+    kind = selected_kind or data.get("detected_kind")
 
     if mode == "text":
         title = escape(query) or "Sonuçlar"
@@ -681,6 +682,7 @@ else:
 
 type_hint = ""
 text_weight = None
+selected_kind = None
 
 with panel:
 
@@ -690,20 +692,13 @@ with panel:
 
     if mode in ["image", "hybrid"] and image is not None:
 
+        original_image_id = image_id
+
         with st.container(key="refimg"):
             st.image(image, use_container_width=True)
 
-        if work and response and response.get("status") == "success":
-
-            kind = response["data"].get("detected_kind")
-
-            if kind:
-
-                st.markdown(
-                    f'<div class="gb-reflabel"><b>{escape(kind)}</b>'
-                    '<span>Tahmin edilen ürün türü</span></div>',
-                    unsafe_allow_html=True
-                )
+        # Tur etiketi, secim sonradan yapilsa da guncel kalsin diye yer tutucuya yazilir.
+        kind_slot = st.empty()
 
         if mode == "hybrid" and image is not None and st.toggle(
             "Metnin etkisini kendim ayarlayayım", value=True, key="manual_text_weight",
@@ -727,6 +722,30 @@ with panel:
                 image = crop
                 image_id = crop_id
                 image_path = UPLOAD_DIR / f"{image_id}.png"
+
+        # Kullanici bir bolge sectiyse etiket sectigi urunun turunu gosterir;
+        # secmediyse aramanin tahmin ettigi tur gosterilir (yalniz arayuz etiketi).
+        label, kind = None, None
+        info = st.session_state.get("segments", {}).get(original_image_id)
+        selected_region = st.session_state.get(f"selected_region_{original_image_id}")
+
+        if st.session_state.get(f"select_toggle_{mode}") and info and selected_region:
+
+            kind = {r["id"]: r["name"] for r in info["regions"]}.get(selected_region)
+            label = "Seçilen ürün türü"
+            selected_kind = kind
+
+        elif work and response and response.get("status") == "success":
+
+            kind = response["data"].get("detected_kind")
+            label = "Tahmin edilen ürün türü"
+
+        if kind:
+
+            kind_slot.markdown(
+                f'<div class="gb-reflabel"><b>{escape(kind)}</b><span>{label}</span></div>',
+                unsafe_allow_html=True
+            )
 
 
 # Secilen urunun turu varsa, mevcut hibrit aramanin tur tercihi kullanilir.
@@ -854,7 +873,8 @@ with main:
             render_results(
                 response["data"],
                 mode,
-                query
+                query,
+                selected_kind
             )
 
 
