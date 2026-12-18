@@ -37,6 +37,22 @@ Veri varsayılan olarak proje klasöründeki `data/` altından okunur; klasörü
 
 Uygulama ve `src/run_search.py` modelleri yalnız yerel önbellekten yükler (`HF_HUB_OFFLINE=1`). Yeni bir bilgisayarda modeller henüz inmemişse ilk çalıştırmayı internet açıkken `HF_HUB_OFFLINE=0` ile yap (PowerShell: `$env:HF_HUB_OFFLINE = "0"`) ve görsel, metin (çeviri gerektiren bir sorgu) ile ürün seçmeyi birer kez dene. Dört model gerekir: FashionCLIP, CLIP, `Helsinki-NLP/opus-mt-tr-en` ve SegFormer.
 
+## Yeni arayüz (siyah-beyaz, editoryal)
+
+Arayüz yalnızca görünümü değiştirir; arama kodu aynıdır. Dosyalar git deposundadır, ek paket gerekmez (Streamlit 1.68 ile denendi):
+
+- `ui/giybul.css`: tüm görünüm kuralları.
+- `static/giybul/`: yazı tipleri (Inter ve Fraunces, açık lisanslı) ve ana sayfa fotoğrafları. Hepsi yerelden sunulur, internet gerekmez.
+- `.streamlit/config.toml`: yerel dosya sunumunu (`enableStaticServing`) ve siyah-beyaz temayı açar. **Bu dosya olmadan yazı tipleri ve fotoğraflar yüklenmez.** Uygulamayı proje kökünden başlat; başka klasörden başlatırsan `.streamlit` klasörü bulunmaz.
+
+Yeni bilgisayarda sıra: sanal ortamı kur, `requirements.txt` paketlerini yükle, katalog tablolarını üret (aşağıda), uygulamayı başlat:
+
+```bash
+.venv/bin/python -m streamlit run app.py --server.port 8505
+```
+
+Aynı veriyi kullanan ikinci bir proje kopyasından çalıştırırken `GIYBUL_SHARED_ROOT` değişkenine verinin bulunduğu proje kökünü ver; yüklenen görseller her kopyanın kendi `data/queries` klasörüne yazılır, böylece iki uygulama çakışmaz. Eski arayüze dönmek için `demo-hazirlik` dalını kullan.
+
 ## Katalog tabloları (yeni bilgisayarda bir kez)
 
 `data/` git dışındadır. Hibrit aramadaki renk, ürün türü ve desen/malzeme kapıları mevcut FashionCLIP embedding'lerinden üretilen üç tabloya bakar; yeni embedding üretilmez. Tablo yoksa ilgili kapı kapalı kalır, arama eski davranışla çalışır. Proje kökünde sırayla çalıştır (her biri birkaç saniye; katalog değişirse yeniden üret):

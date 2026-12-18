@@ -63,12 +63,16 @@ class DemoSetupTest(unittest.TestCase):
     def test_image_score_is_labelled_with_the_search_model(self):
         code = """
 written = []
-app.st.write = lambda text: written.append(text)
+app.st.markdown = lambda text, **k: written.append(text)
 app.render_results({"results": [{"image_path": "yok.jpg", "score": 0.5, "clip_score": 0.9}]}, "image")
 print(written)
 """
-        self.assertIn("FashionCLIP 0.900", in_app(code))
-        self.assertIn("'CLIP 0.900'", in_app(code, GIYBUL_SEARCH_MODEL="clip"))
+        fashionclip = in_app(code)
+        self.assertIn("<span>FashionCLIP<br>", fashionclip)
+        self.assertIn("0.900", fashionclip)
+        clip = in_app(code, GIYBUL_SEARCH_MODEL="clip")
+        self.assertIn("<span>CLIP<br>", clip)
+        self.assertIn("0.900", clip)
 
     def test_terminal_flow_loads_without_tkinter(self):
         code = "import sys; sys.modules['tkinter'] = None; sys.path.insert(0, 'src'); import run_search"

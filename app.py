@@ -29,159 +29,21 @@ UPLOAD_DIR = ROOT / "data" / "queries"
 
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
+from html import escape
+
 st.set_page_config(
     page_title=f"{APP_NAME} | Kıyafet ve Ayakkabı Keşfi",
-    page_icon="🛍️",
+    page_icon=str(ROOT / "static" / "giybul" / "favicon.png"),
     layout="wide",
     initial_sidebar_state="collapsed"
 )
 
-
-# ==========================================
-# ARAYUZ TASARIMI
-# ==========================================
-
-st.markdown("""
-<style>
-
-    .block-container {
-        max-width: 1400px;
-        padding-top: 2rem;
-        padding-bottom: 2rem;
-    }
-
-    #MainMenu {
-        visibility: hidden;
-    }
-
-    footer {
-        visibility: hidden;
-    }
-
-    [data-testid="stAppDeployButton"] {
-        display: none;
-    }
-
-    .hero {
-        background: linear-gradient(
-            125deg, #27232e, #51365e, #765387
-        );
-        color: white;
-        border-radius: 24px;
-        padding: 40px;
-        margin-bottom: 24px;
-    }
-
-    .brand {
-        font-size: 38px;
-        font-weight: 800;
-        letter-spacing: -2px;
-        margin-bottom: 22px;
-    }
-
-    .brand span {
-        color: #d9b5ed;
-    }
-
-    .hero-title {
-        font-size: clamp(28px, 4vw, 42px);
-        font-weight: 700;
-        line-height: 1.2;
-        margin-bottom: 14px;
-    }
-
-    .hero-description {
-        color: #e9dfee;
-        font-size: 16px;
-        max-width: 750px;
-        line-height: 1.7;
-    }
-
-    .statistics {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 45px;
-        margin-top: 28px;
-        border-top: 1px solid #ffffff30;
-        padding-top: 24px;
-    }
-
-    .stat-number {
-        font-size: 27px;
-        font-weight: 700;
-    }
-
-    .stat-label {
-        font-size: 13px;
-        color: #e5d6eb;
-    }
-
-    div[data-testid="stVerticalBlockBorderWrapper"] {
-        border-radius: 18px;
-    }
-
-    div.stButton > button {
-        border-radius: 12px;
-        min-height: 46px;
-        font-weight: 600;
-    }
-
-    div.stButton > button[kind="primary"] {
-        background-color: #6b477d;
-        color: white;
-        border: 1px solid #6b477d;
-    }
-
-    div.stButton > button[kind="primary"]:hover {
-        background-color: #51345f;
-        color: white;
-        border-color: #51345f;
-    }
-
-    [data-testid="stFileUploaderDropzone"] {
-        border: 1px dashed #ab92bc;
-        border-radius: 15px;
-        padding: 20px;
-    }
-
-    [data-testid="stImage"] img {
-        border-radius: 12px;
-    }
-
-    [data-testid="stTextInput"] input {
-        min-height: 44px;
-    }
-
-    .section-label {
-        color: #9272a4;
-        font-size: 12px;
-        letter-spacing: 2px;
-        font-weight: 700;
-        margin-top: 18px;
-        margin-bottom: 8px;
-    }
-
-    .footer-custom {
-        text-align: center;
-        padding: 25px 10px;
-        color: #99929f;
-        font-size: 13px;
-        line-height: 1.8;
-    }
-
-    @media (max-width: 600px) {
-        .hero {
-            padding: 24px;
-        }
-
-        .statistics {
-            gap: 20px;
-        }
-    }
-
-</style>
-""", unsafe_allow_html=True)
-
+# Arayuz gorunumu ui/giybul.css dosyasindadir; yazi tipleri ve gorseller static/giybul altindan sunulur.
+STATIC = "/app/static/giybul"
+st.markdown(
+    f"<style>{(ROOT / 'ui' / 'giybul.css').read_text(encoding='utf-8')}</style>",
+    unsafe_allow_html=True
+)
 
 # ==========================================
 # ARAMA MOTORU
@@ -461,38 +323,64 @@ def image_path_for_segmentation(image, image_id):
     return path
 
 
+
 # ==========================================
 # URUN KARTLARI
 # ==========================================
 
-def prepare_product_image(path):
+def prepare_product_image(path, category=None):
+    """Gorseli 3:4 kartina getirir; kiyafetler ortadan kirpilir, ayakkabilar kesilmeden bosluklu yerlestirilir."""
 
     with Image.open(path) as image:
 
         image = ImageOps.exif_transpose(image)
         image = image.convert("RGB")
 
-        # Gorselleri kesmeden esit boyuta getir
-        return ImageOps.pad(
+        if category == "shoes":
+            return ImageOps.pad(
+                image,
+                (360, 480),
+                method=Image.Resampling.LANCZOS,
+                color=image.getpixel((2, 2))
+            )
+
+        return ImageOps.fit(
             image,
-            (360, 440),
+            (360, 480),
             method=Image.Resampling.LANCZOS,
-            color=(247, 245, 243)
+            centering=(0.5, 0.38)
         )
 
 
-def render_results(data, mode):
+DETAIL_ROWS = (
+    ("clip_score", MODEL_LABEL, "modelin ölçtüğü genel benzerlik"),
+    ("image_score", "Görsel", "referans fotoğrafa benzerlik"),
+    ("text_score", "Metin", "yazdığın tarife uyum"),
+    ("color_score", "Renk", "renk uyumu"),
+    ("texture_score", "Doku", "doku benzerliği"),
+    ("shape_score", "Şekil", "biçim benzerliği"),
+)
+
+
+def render_results(data, mode, query=""):
 
     results = data.get("results", [])
+    kind = data.get("detected_kind")
+
+    if mode == "text":
+        title = escape(query) or "Sonuçlar"
+    elif kind and query:
+        title = f"{escape(kind)}, <em>{escape(query)}</em>"
+    elif kind:
+        title = escape(kind)
+    else:
+        title = "Benzer ürünler"
 
     st.markdown(
-        '<div class="section-label">ÜRÜN KEŞFİ</div>',
+        f'<div class="gb-title"><h2>{title}</h2>'
+        f'<p>{len(results)} ürün · benzerliğe göre</p></div>',
         unsafe_allow_html=True
     )
-
-    st.header("Senin için seçtiklerimiz")
-    if data.get("detected_kind"):
-        st.caption(f"Görselden tahmin edilen ürün türü · {data['detected_kind']}")
 
     if data.get("low_similarity", False):
 
@@ -530,214 +418,306 @@ def render_results(data, mode):
             "Liste başka renklerle tamamlanmadı."
         )
 
-    else:
+    with st.container(key="scorehelp"):
+        st.markdown(
+            "Benzerlik skoru nedir?",
+            help="0 ile 1 arası; yüksek değer aramana daha yakın demektir. Doğruluk oranı değildir."
+    )
 
-        st.caption(
-            f"Aramana en yakın {len(results)} ürün listeleniyor."
-        )
+    # Her satirda 4 urun
+    for start in range(0, len(results), 4):
 
-    # Her satirda 5 urun
-    for start in range(0, len(results), 5):
+        columns = st.columns(4, gap="medium")
 
-        columns = st.columns(5)
-
-        for j, product in enumerate(
-            results[start:start + 5]
-        ):
+        for j, product in enumerate(results[start:start + 4]):
 
             rank = start + j + 1
 
             with columns[j]:
 
-                with st.container(border=True):
+                try:
 
-                    product_path = (
-                        catalog_image_path(product["image_path"])
+                    st.image(
+                        prepare_product_image(
+                            catalog_image_path(product["image_path"]),
+                            product.get("category")
+                        ),
+                        use_container_width=True
                     )
 
-                    try:
+                except Exception:
 
-                        product_image = (
-                            prepare_product_image(product_path)
+                    st.info("Görsel bulunamadı.")
+
+                st.markdown(
+                    f'<div class="gb-cap"><span class="gb-no">{rank:02d}</span>'
+                    f'<span class="sc">Skor {float(product["score"]):.3f}</span></div>',
+                    unsafe_allow_html=True
+                )
+
+                if mode in {"image", "hybrid"}:
+
+                    with st.popover("Benzerlik detayı", use_container_width=True):
+
+                        st.markdown(
+                            '<div class="gb-det-h">Değerler 0 ile 1 arasındadır; '
+                            'yüksek değer daha yakın demektir.</div>',
+                            unsafe_allow_html=True
                         )
 
-                        st.image(
-                            product_image,
-                            use_container_width=True
-                        )
+                        catalog_color = product.get("catalog_color")
 
-                    except Exception:
+                        if catalog_color:
 
-                        st.info("Görsel bulunamadı.")
+                            st.markdown(
+                                f'<div class="gb-det"><span>Katalog etiketi<br><small style="color:#6e6e73;'
+                                f'font-weight:400">katalogdaki renk adı; ürünün gerçek rengi olmayabilir</small></span>'
+                                f'<span>{escape(str(catalog_color))}</span></div>',
+                                unsafe_allow_html=True
+                            )
 
-                    st.markdown(
-                        f"**Öneri {rank:02d}**"
-                    )
-
-                    score = float(product["score"])
-
-                    st.caption(
-                        f"Benzerlik skoru: {score:.3f}"
-                    )
-
-                    if mode in {"image", "hybrid"}:
-
-                        with st.expander("Benzerlik detayları"):
-
-                            for key, label in (
-                                ("clip_score", MODEL_LABEL),
-                                ("text_score", "Metin"),
-                                ("image_score", "Görsel"),
-                                ("color_score", "Renk"),
-                                ("texture_score", "Doku"),
-                                ("shape_score", "Şekil"),
-                            ):
-                                value = product.get(key)
-                                if value is not None:
-                                    st.write(f"{label} {value:.3f}")
+                        for key, label, hint in DETAIL_ROWS:
+                            value = product.get(key)
+                            if value is not None:
+                                st.markdown(
+                                    f'<div class="gb-det"><span>{label}'
+                                    f'<br><small style="color:#6e6e73;font-weight:400">{hint}</small>'
+                                    f'</span><span>{value:.3f}</span></div>',
+                                    unsafe_allow_html=True
+                                )
 
 
 # ==========================================
-# UST BASLIK
+# ORNEK ARAMALAR
 # ==========================================
+
+SAMPLE_QUERIES = {
+    "text": ["siyah deri bot", "çizgili kazak", "beyaz elbise", "kürklü mont"],
+    "hybrid": ["çizgili", "beyaz", "kürklü", "deri"],
+}
+
+
+def use_sample(mode, sample):
+    st.session_state[f"query_{mode}"] = sample
+    if mode == "text":
+        # Yalniz metinle aramada ornek secilince arama dogrudan baslar.
+        st.session_state["sample_go"] = True
+
+
+# ==========================================
+# SAYFA
+# ==========================================
+
+work = bool(st.session_state.get("searched"))
+SELECT_VIEW_WIDTH = 340 if work else 480
 
 st.markdown(f"""
-<div class="hero">
-<div class="brand">{APP_NAME}<span>.</span></div>
-<div class="hero-title">Aradığın tarz, bir arama uzağında.</div>
-<div class="hero-description">
-Görsel ve metin tabanlı kıyafet ve ayakkabı keşfi.
-Beğendiğin ürünü yükle veya hayalindeki ürünü
-Türkçe tarif et. Sana en yakın seçenekleri keşfet.
-</div>
+<div class="gb-nav">
+<a class="gb-logo" href="/" target="_self">Giy<span>Bul</span></a>
+<ul>
+<li class="on"><a href="#calisma">Arama Motoru</a></li>
+</ul>
+<div class="sp"></div>
 </div>
 """, unsafe_allow_html=True)
+
+if not work:
+
+    st.markdown("""
+<div class="gb-intro">
+<div class="gb-eyebrow">Görsel moda araması</div>
+<h1>Gördüğünü bul.<br><em>Tarzını</em> keşfet.</h1>
+<div class="gb-sub">Bir fotoğraf yükle veya aradığın ürünü tarif et.</div>
+</div>
+""", unsafe_allow_html=True)
+
+else:
+
+    st.markdown("<div style='height:18px'></div>", unsafe_allow_html=True)
+
+st.markdown('<div id="calisma"></div>', unsafe_allow_html=True)
 
 # ==========================================
 # ARAMA YONTEMI
 # ==========================================
 
-st.markdown(
-    '<div class="section-label">TARZINI KEŞFET</div>',
-    unsafe_allow_html=True
-)
+with st.container(key="seg"):
 
-st.subheader("Nasıl aramak istersin?")
-
-search_mode = st.radio(
-    "Arama yöntemi",
-    [
-        "Görselle Ara",
-        "Metinle Ara",
-        "Görsel + Metin"
-    ],
-    horizontal=True,
-    label_visibility="collapsed"
-)
+    search_choice = st.segmented_control(
+        "Arama yöntemi",
+        ["Görsel", "Metin", "Görsel + Metin"],
+        default="Görsel + Metin",
+        key="search_mode",
+        label_visibility="collapsed"
+    ) or "Görsel + Metin"
 
 mode = {
-    "Görselle Ara": "image",
-    "Metinle Ara": "text",
+    "Görsel": "image",
+    "Metin": "text",
     "Görsel + Metin": "hybrid"
-}[search_mode]
+}[search_choice]
 
 image = None
 image_path = None
 image_id = None
 query = ""
-
+upload_error = False
+uploaded_file = None
 
 # ==========================================
-# ARAMA FORMU
+# BIRLESIK ARAMA CUBUGU
 # ==========================================
 
-with st.container(border=True):
+with st.container(key="composer"):
 
-    if mode == "image":
-
-        st.subheader("Beğendiğin ürünü yükle")
-
-        st.caption(
-            "Bir kıyafet veya ayakkabı görseli yükle. "
-            "Görsel olarak benzer ürünleri senin için bulalım."
-        )
-
-    elif mode == "text":
-
-        st.subheader("Hayalindeki ürünü tarif et")
-
-        st.caption(
-            "Renk, desen, kumaş veya ürün türünü "
-            "Türkçe olarak yazabilirsin."
-        )
-
+    if mode == "hybrid":
+        upload_col, text_col, button_col = st.columns([1.5, 3.2, 1], vertical_alignment="center")
+    elif mode == "image":
+        (upload_col, button_col), text_col = st.columns([4, 1], vertical_alignment="center"), None
     else:
+        (text_col, button_col), upload_col = st.columns([4, 1], vertical_alignment="center"), None
 
-        st.subheader("İlham al, kendi tarzını oluştur")
+    if upload_col is not None:
 
-        st.caption(
-            "Bir referans görsel yükle ve değiştirmek "
-            "istediğin özellikleri Türkçe belirt."
-        )
-
-    if mode in ["image", "hybrid"]:
-
-        left, right = st.columns([2, 1])
-
-        with left:
+        with upload_col:
 
             uploaded_file = st.file_uploader(
                 "Ürün görselini yükle",
                 type=["jpg", "jpeg", "png", "webp"],
-                key=f"upload_{mode}"
+                key=f"upload_{mode}",
+                label_visibility="collapsed"
             )
 
-        with right:
+    if text_col is not None:
 
-            if uploaded_file is not None:
+        with text_col:
 
-                try:
+            query = st.text_input(
+                "Ürün açıklaması",
+                placeholder=(
+                    "Ne değişsin?  örn. çizgili, bordo, kürklü"
+                    if mode == "hybrid"
+                    else "Tarif et  örn. siyah deri bot"
+                ),
+                key=f"query_{mode}",
+                label_visibility="collapsed"
+            ).strip()
 
-                    image = Image.open(
-                        uploaded_file
-                    ).convert("RGB")
+    if uploaded_file is not None:
 
-                    image_id = hashlib.sha256(
-                        uploaded_file.getvalue()
-                    ).hexdigest()
+        try:
 
-                    image_path = (
-                        UPLOAD_DIR / f"{image_id}.png"
-                    )
+            image = Image.open(uploaded_file).convert("RGB")
 
-                    st.image(
-                        image,
-                        caption="Referans görsel",
-                        width=230
-                    )
+            image_id = hashlib.sha256(
+                uploaded_file.getvalue()
+            ).hexdigest()
 
-                except Exception:
+            image_path = UPLOAD_DIR / f"{image_id}.png"
 
-                    image = None
-                    image_id = None
-                    image_path = None
+        except Exception:
 
-                    st.error("Geçerli bir görsel yükle.")
+            image = None
+            image_id = None
+            image_path = None
+            upload_error = True
 
-            else:
+    ready = (
+        (mode == "image" and image is not None)
+        or (mode == "text" and bool(query))
+        or (mode == "hybrid" and image is not None and bool(query))
+    )
 
-                st.info(
-                    "Yüklediğin ürünün ön izlemesi "
-                    "burada görünecek."
-                )
+    with button_col:
 
-    type_hint = ""
+        search_clicked = st.button(
+            "Keşfet",
+            type="primary",
+            use_container_width=True,
+            disabled=not ready,
+            key="search_button"
+        )
+
+MODE_HELP = {
+    "image": "Bir kıyafet veya ayakkabı fotoğrafı yükle. Görsel olarak benzer ürünleri bulur.",
+    "text": "Renk, desen, kumaş veya ürün türünü Türkçe yazabilirsin. Örn. siyah deri bot.",
+    "hybrid": "Referans fotoğrafı yükle ve yalnızca değiştirmek istediğin özelliği yaz. Örn. çizgili.",
+}
+
+if not work:
+    with st.container(key="modehint"):
+        st.markdown("Bu yöntem nasıl çalışır?", help=MODE_HELP[mode])
+
+# Yalniz metinle aramada ornek secimi aramayi dogrudan baslatir.
+search_clicked = st.session_state.pop("sample_go", False) and ready or search_clicked
+
+if not work and mode != "image":
+
+    with st.container(key="chips"):
+
+        samples = SAMPLE_QUERIES[mode]
+        chip_cols = st.columns(len(samples) + 1)
+        chip_cols[0].markdown('<div class="gb-dene" style="margin-top:6px">Dene</div>', unsafe_allow_html=True)
+
+        for chip_col, sample in zip(chip_cols[1:], samples):
+
+            chip_col.button(
+                sample,
+                key=f"sample_{mode}_{sample}",
+                on_click=use_sample,
+                args=(mode, sample)
+            )
+
+# ==========================================
+# ONIZLEME VE SECENEKLER
+# ==========================================
+
+response = st.session_state.get("response")
+
+if work and mode in ("image", "hybrid"):
+    panel, main = st.columns([1.2, 3], gap="large")
+else:
+    panel, main = st.container(key="opts"), st.container()
+
+type_hint = ""
+text_weight = None
+
+with panel:
+
+    if upload_error:
+
+        st.error("Geçerli bir görsel yükle.")
 
     if mode in ["image", "hybrid"] and image is not None:
 
+        with st.container(key="refimg"):
+            st.image(image, use_container_width=True)
+
+        if work and response and response.get("status") == "success":
+
+            kind = response["data"].get("detected_kind")
+
+            if kind:
+
+                st.markdown(
+                    f'<div class="gb-reflabel"><b>{escape(kind)}</b>'
+                    '<span>Tahmin edilen ürün türü</span></div>',
+                    unsafe_allow_html=True
+                )
+
+        if mode == "hybrid" and image is not None and st.toggle(
+            "Metnin etkisini kendim ayarlayayım", value=True, key="manual_text_weight",
+            help="Kapatırsan ağırlık yazdığın metne göre otomatik seçilir."
+        ):
+            text_weight = st.slider(
+                "Metnin etkisi", 0, 100, 50, step=10, format="%d%%", key="text_weight",
+                help="%0: yalnız fotoğrafa benzerlik · %100: yalnız yazdığın metin",
+            ) / 100
+
         if st.toggle(
-            "Fotoğrafta birden fazla ürün var, tıklayarak seçmek istiyorum",
-            key=f"select_toggle_{mode}"
+            "Fotoğraftan ürün seç",
+            key=f"select_toggle_{mode}",
+            help="Fotoğrafta birden fazla ürün varsa aramak istediğine tıklayarak seçebilirsin."
         ):
 
             crop, crop_id, type_hint = product_selector(image, image_id)
@@ -748,171 +728,153 @@ with st.container(border=True):
                 image_id = crop_id
                 image_path = UPLOAD_DIR / f"{image_id}.png"
 
-    if mode in ["text", "hybrid"]:
 
-        query = st.text_input(
-            "Ürün açıklaması",
-            placeholder=(
-                "Örn: Mor renkli"
-                if mode == "hybrid"
-                else "Örn: Siyah deri bot"
-            ),
-            key=f"query_{mode}"
-        ).strip()
+# Secilen urunun turu varsa, mevcut hibrit aramanin tur tercihi kullanilir.
+search_mode = mode
+search_text = query
+if type_hint:
+    search_mode = "hybrid"
+    search_text = f"{type_hint} {query}".strip()
 
-    text_weight = None
-    if mode == "hybrid" and st.toggle(
-        "Metnin etkisini kendim ayarlayayım", value=True, key="manual_text_weight",
-        help="Kapatırsan ağırlık yazdığın metne göre otomatik seçilir."
-    ):
-        text_weight = st.slider(
-            "Metnin etkisi", 0, 100, 50, step=10, format="%d%%", key="text_weight",
-            help="%0: yalnız fotoğrafa benzerlik · %100: yalnız yazdığın metin",
-        ) / 100
+search_key = (mode, image_id, query, type_hint, text_weight)
 
-    # Secilen urunun turu varsa, mevcut hibrit aramanin tur tercihi kullanilir.
-    search_mode = mode
-    search_text = query
-    if type_hint:
-        search_mode = "hybrid"
-        search_text = f"{type_hint} {query}".strip()
+if st.session_state.get("active_search") != search_key:
 
-    search_key = (mode, image_id, query, type_hint, text_weight)
+    st.session_state["active_search"] = search_key
+    st.session_state["response"] = None
+    response = None
 
-    if st.session_state.get("active_search") != search_key:
+if search_clicked and ready:
 
-        st.session_state["active_search"] = search_key
-        st.session_state["response"] = None
+    if image is not None:
+        image.save(image_path)
 
-    ready = (
-        (mode == "image" and image is not None)
-        or (mode == "text" and bool(query))
-        or (
-            mode == "hybrid"
-            and image is not None
-            and bool(query)
-        )
-    )
-
-    if st.button(
-        "🔍 Ürünleri keşfet",
-        type="primary",
-        use_container_width=True,
-        disabled=not ready
+    with st.spinner(
+        "Kataloğumuz taranıyor, sana en uygun "
+        "ürünler aranıyor..."
     ):
 
-        if image is not None:
-            image.save(image_path)
-
-        with st.spinner(
-            "Kataloğumuz taranıyor, sana en uygun "
-            "ürünler aranıyor..."
-        ):
-
-            st.session_state["response"] = (
-                execute_search(
-                    search_mode,
-                    image_path=image_path,
-                    text=search_text,
-                    text_weight=text_weight,
-                    region_color=REGION_COLOR_MODE if type_hint else None
-                )
+        st.session_state["response"] = (
+            execute_search(
+                search_mode,
+                image_path=image_path,
+                text=search_text,
+                text_weight=text_weight,
+                region_color=REGION_COLOR_MODE if type_hint else None
             )
+        )
 
+    st.session_state["searched"] = True
+    st.session_state["last_query"] = query
+    st.rerun()
 
 # ==========================================
 # UYARILAR VE SONUCLAR
 # ==========================================
 
-response = st.session_state.get("response")
+with main:
 
-if response:
+    if work and not response:
 
-    status = response["status"]
-
-    if status == "unsupported_text":
-        st.warning("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler. Bir ürün türü, renk veya stil yazabilirsin.")
-
-    elif status == "unsupported":
-
-
-        st.error(
-            f"{APP_NAME} yalnızca kıyafet ve ayakkabı "
-            "görsellerini destekler. "
-            "Lütfen farklı bir ürün görseli yükle."
+        st.markdown(
+            '<div class="gb-note">Arama ayarlarını değiştirdin. '
+            'Yeni sonuçlar için <b>Keşfet</b> düğmesine bas.</div>',
+            unsafe_allow_html=True
         )
 
-    elif status == "uncertain":
+    if response:
 
-        st.warning(
-            "Yüklediğin görselin kategorisi kesin "
-            "olarak belirlenemedi. "
-            "Yine de devam etmek ister misin?"
-        )
+        status = response["status"]
 
-        col1, col2 = st.columns(2)
+        if status == "unsupported_text":
+            st.warning("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler. Bir ürün türü, renk veya stil yazabilirsin.")
 
-        with col1:
+        elif status == "unsupported":
 
-            if st.button(
-                "Aramaya devam et",
-                use_container_width=True
-            ):
+            st.error(
+                f"{APP_NAME} yalnızca kıyafet ve ayakkabı "
+                "görsellerini destekler. "
+                "Lütfen farklı bir ürün görseli yükle."
+            )
 
-                with st.spinner("Ürünler aranıyor..."):
+        elif status == "uncertain":
 
-                    st.session_state["response"] = (
-                        execute_search(
-                            search_mode,
-                            image_path=image_path,
-                            text=search_text,
-                            allow_uncertain=True,
-                            text_weight=text_weight,
-                            region_color=REGION_COLOR_MODE if type_hint else None
+            st.warning(
+                "Yüklediğin görselin kategorisi kesin "
+                "olarak belirlenemedi. "
+                "Yine de devam etmek ister misin?"
+            )
+
+            col1, col2 = st.columns(2)
+
+            with col1:
+
+                if st.button(
+                    "Aramaya devam et",
+                    use_container_width=True
+                ):
+
+                    with st.spinner("Ürünler aranıyor..."):
+
+                        st.session_state["response"] = (
+                            execute_search(
+                                search_mode,
+                                image_path=image_path,
+                                text=search_text,
+                                allow_uncertain=True,
+                                text_weight=text_weight,
+                                region_color=REGION_COLOR_MODE if type_hint else None
+                            )
                         )
-                    )
 
-                st.rerun()
+                    st.rerun()
 
-        with col2:
+            with col2:
 
-            if st.button(
-                "İptal",
-                use_container_width=True
-            ):
+                if st.button(
+                    "İptal",
+                    use_container_width=True
+                ):
 
-                st.session_state["response"] = None
-                st.rerun()
+                    st.session_state["response"] = None
+                    st.rerun()
 
-    elif status == "error":
+        elif status == "error":
 
-        st.error(
-            "Arama sırasında bir hata oluştu."
-        )
+            st.error(
+                "Arama sırasında bir hata oluştu."
+            )
 
-        with st.expander("Teknik hata detayları"):
+            with st.expander("Teknik hata detayları"):
 
-            st.code(response["message"])
+                st.code(response["message"])
 
-    elif status == "success":
+        elif status == "success":
 
-        render_results(
-            response["data"],
-            mode
-        )
+            render_results(
+                response["data"],
+                mode,
+                query
+            )
 
 
 # ==========================================
-# ALT BILGI
+# FOTOGRAF DIZISI VE ALT BILGI
 # ==========================================
 
-st.divider()
+if not work:
+
+    st.markdown(f"""
+<div class="gb-sky">
+<figure class="gb-tile gb-k1" style="margin:0"><img src="{STATIC}/img/k1.jpg" alt=""><span>Kazak</span></figure>
+<figure class="gb-tile gb-k2" style="margin:0"><img src="{STATIC}/img/k2.jpg" alt=""><span>Hırka</span></figure>
+<figure class="gb-tile shoe gb-k3" style="margin:0"><img src="{STATIC}/img/k3.jpg" alt=""><span>Ayakkabı</span></figure>
+<figure class="gb-tile gb-k4" style="margin:0"><img src="{STATIC}/img/k4.jpg" alt=""><span>Elbise</span></figure>
+<figure class="gb-tile gb-k5" style="margin:0"><img src="{STATIC}/img/k5.jpg" alt=""><span>Gömlek</span></figure>
+<figure class="gb-tile shoe gb-k6" style="margin:0"><img src="{STATIC}/img/k6.jpg" alt=""><span>Bot</span></figure>
+</div>
+""", unsafe_allow_html=True)
 
 st.markdown(f"""
-<div class="footer-custom">
-    <strong>{APP_NAME}.</strong><br>
-    Görsel ve metin tabanlı kıyafet ve ayakkabı keşfi<br>
-    {MODEL_LABEL} · FAISS · Computer Vision<br>
-    © 2026
-</div>
+<div class="gb-foot"><span>{APP_NAME} · 2026</span><span>{MODEL_LABEL} · FAISS</span></div>
 """, unsafe_allow_html=True)

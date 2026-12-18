@@ -38,6 +38,10 @@ Görsel, metin ve görsel + metin aramaları FashionCLIP ve kendi indeksiyle (`d
 
 Bilinen açık sorunlar: ayakkabılarda renk etiketi olmadığı için renkli ayakkabı aramaları giyim getirebiliyor; hibrit aramada renk uyumu zayıf.
 
+### Yeni arayüz (19 Aralık 2026)
+
+`arayuz-b` dalında Streamlit arayüzü siyah-beyaz, minimal ve editoryal bir tasarımla yenilendi (`ui/giybul.css`, `static/giybul/`, `.streamlit/config.toml`). Ana sayfada başlık, bütünleşik arama çubuğu ve örnek aramalar; arama sonrası solda referans görsel ve kontroller (metnin etkisi, fotoğraftan ürün seç), sağda dört sütunlu sonuçlar bulunur. Arama, tür tanıma, özellik kapıları, segmentasyon ve çevrim dışı çalışma değişmedi. Eski arayüz `demo-hazirlik` dalındadır. Kurulum ve çalıştırma README'dedir.
+
 ### Renk eşleştirme (17 Aralık 2026)
 
 Kırmızı/bordo, beyaz/krem, mavi/lacivert ve pembe/fuşya ayrı renklerdir; yakın tonlar kademeli ve daha düşük puan alır (`src/query_intent.py`, `src/fashion_catalog.py`). Ölçüm ve kalan sorunlar: `eval/results/color_stages/RAPOR.md`. Katalog renk etiketleri güvenilir değildir; tek başına doğruluk ölçütü olarak kullanılmaz.

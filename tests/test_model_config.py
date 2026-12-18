@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 sys.path.insert(0, str(SRC))
 
-from project_paths import CATALOG_PATH, INDEX_PATH, SHARED_EMBEDDINGS  # noqa: E402
+from project_paths import CATALOG_PATH, INDEX_PATH, SHARED_EMBEDDINGS, SHARED_ROOT  # noqa: E402
 
 CLIP = "openai/clip-vit-base-patch32"
 FASHION = "patrickjohncyh/fashion-clip"
@@ -59,6 +59,17 @@ class ConfigTest(unittest.TestCase):
         self.assertEqual(image_validator.MODEL_NAME, CLIP)
 
 
+def sample_tshirt():
+    """Kataloğdan bir tişört görseli; kişisel dosyaya bağlı kalmamak için."""
+    import csv
+    with open(CATALOG_PATH, encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            path = SHARED_ROOT / row["image_path"]
+            if row.get("subcategory") == "tees" and path.exists():
+                return path
+    raise FileNotFoundError("Katalogda tişört görseli bulunamadı")
+
+
 class EncodingTest(unittest.TestCase):
     """Gerçek modellerle: arama vektörü seçilen modelden, ürün türü kanıtı hep CLIP'ten."""
 
@@ -69,7 +80,7 @@ class EncodingTest(unittest.TestCase):
         for model in ("clip", None):
             out = Path(cls.tmp.name) / (model or "default")
             out.mkdir()
-            for script, args in (("encode_query.py", [ROOT / "test_tshirt.jpg", "--web", "--allow-uncertain"]),
+            for script, args in (("encode_query.py", [sample_tshirt(), "--web", "--allow-uncertain"]),
                                  ("encode_text.py", ["kırmızı kazak"])):
                 result = run(script, *args, model=model, out_dir=out)
                 assert result.returncode == 0, result.stderr[-800:]
