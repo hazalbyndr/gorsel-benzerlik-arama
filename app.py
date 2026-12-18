@@ -503,16 +503,27 @@ def render_results(data, mode):
         )
 
     color_filter = data.get("color_filter", False)
+    attribute_filter = data.get("attribute_filter", False)
 
     if not results:
 
         st.info(
+            "Aradığın özelliklerde (renk, desen veya malzeme) bu ürüne uygun ürün bulunamadı. "
+            "Başka bir özellik deneyebilirsin."
+            if attribute_filter else
             "Aradığın renkte ürün bulunamadı. Başka bir renk deneyebilirsin."
             if color_filter else "Benzer ürün bulunamadı."
         )
         return
 
-    if color_filter and len(results) < 10:
+    if attribute_filter and len(results) < 10:
+
+        st.info(
+            f"Aradığın özelliklerde yalnızca {len(results)} ürün bulundu. "
+            "Liste alakasız ürünlerle tamamlanmadı."
+        )
+
+    elif color_filter and len(results) < 10:
 
         st.info(
             f"Aradığın renkte yalnızca {len(results)} ürün bulundu. "

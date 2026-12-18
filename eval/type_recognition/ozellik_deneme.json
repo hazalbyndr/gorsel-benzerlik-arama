@@ -1,0 +1,177 @@
+[
+ {
+  "sorgu": "siyah gömlek + çizgili (desen)",
+  "kaynak_hedef": [
+   "kind",
+   "shirt"
+  ],
+  "V0 mevcut": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.586,
+   "sure_sn": 4.96
+  },
+  "V1 kapı": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.573,
+   "sure_sn": 5.18
+  },
+  "V2 kapı+aritmetik": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.582,
+   "sure_sn": 4.82
+  }
+ },
+ {
+  "sorgu": "beyaz kazak + çizgili (desen)",
+  "kaynak_hedef": [
+   "kind",
+   "sweater"
+  ],
+  "V0 mevcut": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.652,
+   "sure_sn": 4.1
+  },
+  "V1 kapı": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.652,
+   "sure_sn": 4.07
+  },
+  "V2 kapı+aritmetik": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.649,
+   "sure_sn": 4.19
+  }
+ },
+ {
+  "sorgu": "lacivert pantolon + beyaz (renk)",
+  "kaynak_hedef": [
+   "kind",
+   "trousers"
+  ],
+  "V0 mevcut": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 9,
+   "kaynak_benzerlik": 0.67,
+   "sure_sn": 5.11
+  },
+  "V1 kapı": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 9,
+   "kaynak_benzerlik": 0.651,
+   "sure_sn": 6.76
+  },
+  "V2 kapı+aritmetik": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 9,
+   "kaynak_benzerlik": 0.64,
+   "sure_sn": 7.51
+  }
+ },
+ {
+  "sorgu": "mavi kazak + kırmızı (renk)",
+  "kaynak_hedef": [
+   "kind",
+   "sweater"
+  ],
+  "V0 mevcut": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 9,
+   "kaynak_benzerlik": 0.557,
+   "sure_sn": 3.92
+  },
+  "V1 kapı": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 9,
+   "kaynak_benzerlik": 0.557,
+   "sure_sn": 3.99
+  },
+  "V2 kapı+aritmetik": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 8,
+   "kaynak_benzerlik": 0.55,
+   "sure_sn": 4.06
+  }
+ },
+ {
+  "sorgu": "siyah ceket + kürklü (malzeme)",
+  "kaynak_hedef": [
+   "kind",
+   "jacket"
+  ],
+  "V0 mevcut": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 8,
+   "kaynak_benzerlik": 0.603,
+   "sure_sn": 5.41
+  },
+  "V1 kapı": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 8,
+   "kaynak_benzerlik": 0.596,
+   "sure_sn": 5.36
+  },
+  "V2 kapı+aritmetik": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 9,
+   "kaynak_benzerlik": 0.592,
+   "sure_sn": 5.19
+  }
+ },
+ {
+  "sorgu": "gri ceket + deri (malzeme)",
+  "kaynak_hedef": [
+   "kind",
+   "jacket"
+  ],
+  "V0 mevcut": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.463,
+   "sure_sn": 4.18
+  },
+  "V1 kapı": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.465,
+   "sure_sn": 4.31
+  },
+  "V2 kapı+aritmetik": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.455,
+   "sure_sn": 4.33
+  }
+ },
+ {
+  "sorgu": "krem gömlek + siyah (renk)",
+  "kaynak_hedef": [
+   "kind",
+   "shirt"
+  ],
+  "V0 mevcut": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 10,
+   "kaynak_benzerlik": 0.545,
+   "sure_sn": 4.9
+  },
+  "V1 kapı": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 8,
+   "kaynak_benzerlik": 0.559,
+   "sure_sn": 4.51
+  },
+  "V2 kapı+aritmetik": {
+   "sonuc_sayisi": 10,
+   "tur_uyumu": 8,
+   "kaynak_benzerlik": 0.552,
+   "sure_sn": 4.55
+  }
+ }
+]

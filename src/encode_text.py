@@ -90,6 +90,7 @@ def encode_text(text, region_color=False, compose_kind=False):
 
     if region_color:
         save_region_colors(intent, embed)
+    save_composed_vector(intent, embed, compose_kind and not intent.kinds)
 
     # Embedding dosyasini kaydet
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -110,6 +111,45 @@ def source_kind_word():
         return ""
     target = kind_table.source_target()
     return target[1] if target and target[0] == "kind" else ""
+
+
+def save_composed_vector(intent, embed, active):
+    """Vektor aritmetigi (deneysel): v' = v + alfa * (metin(yeni ozellik) - metin(kaynagin eski ozelligi)).
+
+    Kaynagin ilgili gruptaki degeri, ayni cumlelerle kaynak gorselden bulunur; belirsizse yalniz yeni ozellik
+    eklenir (grup ortalamasi cikarilarak). Kapaliysa veya ozellik yoksa dosya silinir."""
+    from hashlib import sha256
+
+    import attributes
+    from color_check import COLORS, PROMPT_NAMES
+
+    path = QUERY_OUTPUT_DIR / "query_vector_composed.npz"
+    path.unlink(missing_ok=True)
+    image_file = QUERY_OUTPUT_DIR / "query_vector.npy"
+    wanted = attributes.requested(intent) if active and attributes.arithmetic_enabled() else {}
+    if not wanted or not image_file.is_file():
+        return
+    image = torch.from_numpy(np.load(image_file).reshape(-1)).float()
+    image = image / image.norm()
+    kind = source_kind_word() or "garment"
+    delta = torch.zeros_like(image)
+    for group, value in wanted.items():
+        if group == "color":
+            names = list(COLORS)
+            templates = [f"a {PROMPT_NAMES.get(name, name)} {{kind}}" for name in names]
+            new = names.index(value[0])
+        else:
+            names = list(attributes.VOCABULARY[group])
+            templates = list(attributes.VOCABULARY[group].values())
+            new = names.index(value)
+        texts = embed(SEARCH.model_name, [t.format(kind=kind) for t in templates])
+        probabilities = torch.softmax(100.0 * (texts @ image), dim=0)
+        old = int(probabilities.argmax())
+        removed = texts[old] if probabilities[old] >= 0.4 and old != new else texts.mean(0)
+        delta += texts[new] - removed
+    composed = image + attributes.ALPHA * delta
+    composed = (composed / composed.norm()).numpy().astype(np.float32)
+    np.savez(path, vector=composed, source_sha256=sha256(image_file.read_bytes()).hexdigest())
 
 
 def save_region_colors(intent, embed):

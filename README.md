@@ -37,6 +37,18 @@ Veri varsayılan olarak proje klasöründeki `data/` altından okunur; klasörü
 
 Uygulama ve `src/run_search.py` modelleri yalnız yerel önbellekten yükler (`HF_HUB_OFFLINE=1`). Yeni bir bilgisayarda modeller henüz inmemişse ilk çalıştırmayı internet açıkken `HF_HUB_OFFLINE=0` ile yap (PowerShell: `$env:HF_HUB_OFFLINE = "0"`) ve görsel, metin (çeviri gerektiren bir sorgu) ile ürün seçmeyi birer kez dene. Dört model gerekir: FashionCLIP, CLIP, `Helsinki-NLP/opus-mt-tr-en` ve SegFormer.
 
+## Katalog tabloları (yeni bilgisayarda bir kez)
+
+`data/` git dışındadır. Hibrit aramadaki renk, ürün türü ve desen/malzeme kapıları mevcut FashionCLIP embedding'lerinden üretilen üç tabloya bakar; yeni embedding üretilmez. Tablo yoksa ilgili kapı kapalı kalır, arama eski davranışla çalışır. Proje kökünde sırayla çalıştır (her biri birkaç saniye; katalog değişirse yeniden üret):
+
+```bash
+.venv/bin/python src/build_color_table.py       # data/color_table_fc.npz
+.venv/bin/python src/build_kind_table.py        # data/kind_table_fc.npz
+.venv/bin/python src/build_attribute_table.py   # data/attribute_table_fc.npz (kind_table'dan sonra)
+```
+
+Windows: `.venv_windows\Scripts\python src\build_color_table.py` (diğerleri aynı biçimde). Kapatma anahtarları: `GIYBUL_KIND_GATE=0` (tür kapısı), `GIYBUL_ATTR_GATE=0` (özellik kapısı). Deneysel vektör aritmetiği varsayılan kapalıdır (`GIYBUL_ATTR_ARITH=1`).
+
 ## Segmentasyon ve renk
 
 Görselle aramada renk paleti, ürün maskesinin güvenilir olduğu alanlardan çıkarılır. Katalogdaki düz arka planlar kenar renklerinden ayrılır. Diğer sahnelerde GrabCut denenir. Maskenin merkezinde yeterli ürün alanı varsa renk hesabı merkeze odaklanır. Belirsiz maskelerde önceki merkez kırpımı kullanılır. Model üzerinde birden çok giysi ve düşük ürün/arka plan kontrastı maske kalitesini sınırlayabilir.
