@@ -38,7 +38,7 @@ class SmartSearchTests(unittest.TestCase):
         self.assertEqual(intent.excluded_colors, ("black",))
         self.assertEqual(intent.english_terms, ("purple", "dress"))
         self.assertFalse(intent.remainder)
-        self.assertEqual(catalog_colors("Black-Ivory"), {"black", "white"})
+        self.assertEqual(catalog_colors("Black-Ivory"), {"black", "cream"})
         self.assertFalse(matches_constraints({"color": "Black-Ivory"}, intent))
         self.assertTrue(matches_constraints({"color": "Purple"}, intent))
 

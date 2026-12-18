@@ -1,0 +1,198 @@
+[
+ {
+  "id": "m01",
+  "mode": "text",
+  "text": "kırmızı kazak",
+  "kind": "sweater"
+ },
+ {
+  "id": "m02",
+  "mode": "text",
+  "text": "bordo kazak",
+  "kind": "sweater"
+ },
+ {
+  "id": "m03",
+  "mode": "text",
+  "text": "kırmızı elbise",
+  "kind": "dress"
+ },
+ {
+  "id": "m04",
+  "mode": "text",
+  "text": "bordo elbise",
+  "kind": "dress"
+ },
+ {
+  "id": "m05",
+  "mode": "text",
+  "text": "beyaz pantolon",
+  "kind": "trousers"
+ },
+ {
+  "id": "m06",
+  "mode": "text",
+  "text": "krem pantolon",
+  "kind": "trousers"
+ },
+ {
+  "id": "m07",
+  "mode": "text",
+  "text": "mavi gömlek",
+  "kind": "shirt"
+ },
+ {
+  "id": "m08",
+  "mode": "text",
+  "text": "lacivert gömlek",
+  "kind": "shirt"
+ },
+ {
+  "id": "m09",
+  "mode": "text",
+  "text": "pembe etek",
+  "kind": "skirt"
+ },
+ {
+  "id": "m10",
+  "mode": "text",
+  "text": "fuşya etek",
+  "kind": "skirt"
+ },
+ {
+  "id": "m11",
+  "mode": "text",
+  "text": "bej ceket",
+  "kind": "jacket"
+ },
+ {
+  "id": "m12",
+  "mode": "text",
+  "text": "gri ceket",
+  "kind": "jacket"
+ },
+ {
+  "id": "m13",
+  "mode": "text",
+  "text": "kırmızı çizgili kazak",
+  "kind": "sweater"
+ },
+ {
+  "id": "m14",
+  "mode": "text",
+  "text": "beyaz spor ayakkabı",
+  "kind": "sneakers"
+ },
+ {
+  "id": "h01",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "kind": "sweater",
+  "image": "data/images/038268.jpg"
+ },
+ {
+  "id": "h02",
+  "mode": "hybrid",
+  "text": "bordo",
+  "kind": "sweater",
+  "image": "data/images/038268.jpg"
+ },
+ {
+  "id": "h03",
+  "mode": "hybrid",
+  "text": "krem",
+  "kind": "trousers",
+  "image": "data/images/001091.jpg"
+ },
+ {
+  "id": "h04",
+  "mode": "hybrid",
+  "text": "beyaz",
+  "kind": "trousers",
+  "image": "data/images/001091.jpg"
+ },
+ {
+  "id": "h05",
+  "mode": "hybrid",
+  "text": "lacivert",
+  "kind": "shirt",
+  "image": "data/images/002124.jpg"
+ },
+ {
+  "id": "h06",
+  "mode": "hybrid",
+  "text": "mavi",
+  "kind": "shirt",
+  "image": "data/images/002124.jpg"
+ },
+ {
+  "id": "h07",
+  "mode": "hybrid",
+  "text": "fuşya",
+  "kind": "skirt",
+  "image": "data/images/036734.jpg"
+ },
+ {
+  "id": "h08",
+  "mode": "hybrid",
+  "text": "pembe",
+  "kind": "skirt",
+  "image": "data/images/036734.jpg"
+ },
+ {
+  "id": "h09",
+  "mode": "hybrid",
+  "text": "bej",
+  "kind": "jacket",
+  "image": "data/images/000599.jpg"
+ },
+ {
+  "id": "h10",
+  "mode": "hybrid",
+  "text": "gri",
+  "kind": "jacket",
+  "image": "data/images/000599.jpg"
+ },
+ {
+  "id": "h11",
+  "mode": "hybrid",
+  "text": "beyaz",
+  "kind": "sneakers",
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ahnu/7983500.76119.jpg"
+ },
+ {
+  "id": "h12",
+  "mode": "hybrid",
+  "text": "kırmızı",
+  "kind": "sneakers",
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ahnu/7983500.76119.jpg"
+ },
+ {
+  "id": "g01",
+  "mode": "image",
+  "text": "",
+  "kind": "dress",
+  "image": "data/images/018618.jpg"
+ },
+ {
+  "id": "g02",
+  "mode": "image",
+  "text": "",
+  "kind": "sweater",
+  "image": "data/images/038268.jpg"
+ },
+ {
+  "id": "g03",
+  "mode": "image",
+  "text": "",
+  "kind": "skirt",
+  "image": "data/images/036734.jpg"
+ },
+ {
+  "id": "g04",
+  "mode": "image",
+  "text": "",
+  "kind": "sneakers",
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Ahnu/7983500.76119.jpg"
+ }
+]

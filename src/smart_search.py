@@ -5,9 +5,10 @@ import faiss
 import numpy as np
 from PIL import Image
 
+from color_check import active_colors, is_dominant, load_table, verified_paths
 from color_similarity import calculate_color_similarity
 from fashion_catalog import (
-    catalog_colors, color_affinity, matches_constraints, matches_kind, palette_colors, infer_kind, product_kind,
+    catalog_colors, color_affinity, matches_constraints, matches_kind, palette_colors, infer_kind, product_kind, excluded_with_related, label_score,
 )
 from image_ranking import read_features
 from product_comparison import compare_shapes
@@ -21,6 +22,8 @@ TOP_K = 10
 PIXEL_COLOR = os.environ.get("GIYBUL_PIXEL_COLOR") == "1"
 VISUAL_BUDGET = 150 if PIXEL_COLOR else 70
 CATALOG_BUDGET = 2500
+# Dogru renkli sonuc yetmezse benzerlik sirasindaki sonraki adaylar taranir (en fazla EXTRA_LIMIT).
+EXTRA_STEP, EXTRA_LIMIT = 100, 300
 
 
 def cosine(index, score):
@@ -98,12 +101,53 @@ def candidate_pool(index, products, text_vector, visual_vector, intent, target, 
     return sorted(positions)
 
 
+def color_verifier(products, colors, intent, target):
+    """Urunun piksel rengi istenen renk mi? Turu biliniyorsa yanlis tur de eklenmez."""
+    table = load_table()
+
+    def verified(position):
+        product = products[position]
+        shares = table.get(product["image_path"])
+        return (shares is not None and is_dominant(shares, colors)
+                and (not target or matches_kind(product, target))
+                and matches_constraints(product, intent))
+
+    return verified
+
+
+def verified_pool(index, products, positions, vector, verified, table, colors):
+    """Dogrulanan adaylar. 10'dan azsa, kataloktaki dogrulanmis urunler kaynaga benzerlik
+    sirasiyla 100'er 100'er eklenir (toplam en fazla EXTRA_LIMIT)."""
+    found = [position for position in positions if verified(position)]
+    if len(found) >= TOP_K:
+        return sorted(found)
+    seen = set(positions)
+    ok = verified_paths(table, colors)
+    extra = [i for i, product in enumerate(products) if i not in seen and product["image_path"] in ok and verified(i)]
+    if extra:
+        similarity = index.reconstruct_batch(np.asarray(extra, dtype=np.int64)) @ vector[0]
+        extra = [extra[i] for i in np.argsort(-similarity)[:EXTRA_LIMIT]]
+    for start in range(0, EXTRA_LIMIT, EXTRA_STEP):
+        if len(found) >= TOP_K:
+            break
+        found += extra[start:start + EXTRA_STEP]
+    return sorted(found)
+
+
 def rank_query(index, products, text_vector, intent, *, image_path=None, visual_vector=None, text_weight=None):
     cv2.setNumThreads(1)
     weights = query_weights(intent, visual_vector is not None, text_weight)
     inferred = infer_kind(products, nearest(index, visual_vector, 16)) if visual_vector is not None else ""
     target = intent.kinds or ((inferred,) if inferred else ())
     positions = candidate_pool(index, products, text_vector, visual_vector, intent, target, weights)
+    colors = active_colors(intent)
+    if colors:
+        vector = visual_vector if visual_vector is not None else text_vector
+        positions = verified_pool(index, products, positions, vector, color_verifier(products, colors, intent, target),
+                                  load_table(), colors)
+    if colors:
+        # Renk artik sart olarak dogrulandi; siralamayi gorsel, bicim ve metin benzerligi belirler.
+        weights = {name: weight for name, weight in weights.items() if name != "color"}
     if not positions:
         return [], inferred
 
@@ -127,8 +171,10 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
         scores = {
             "text": float(semantic),
             "image": float(visual) if visual is not None else None,
-            "color": float(bool(labels.intersection(intent.colors))) if labels and intent.colors else None,
+            "color": label_score(product.get("color"), intent) if intent.colors else None,
         }
+        if colors:
+            scores["color"] = None  # sart olarak dogrulandi; puana katilmaz
         scaled = stretched.get(position, {})
         total = combine({**scores, **scaled}, weights, type_match)
         scored.append((total, product, labels, type_match, scores, scaled))
@@ -159,9 +205,11 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
                 continue
             if intent.excluded_colors and not labels:
                 estimated = palette_colors(color)
-                if not estimated or estimated.intersection(intent.excluded_colors):
+                if not estimated or estimated.intersection(excluded_with_related(intent.excluded_colors)):
                     continue
-            if intent.colors and not labels:
+            if colors:
+                pass
+            elif intent.colors and not labels:
                 scores["color"] = color_affinity(color, intent.colors)
             elif PIXEL_COLOR and intent.colors:
                 scores["color"] = 0.5 * scores["color"] + 0.5 * color_affinity(color, intent.colors)

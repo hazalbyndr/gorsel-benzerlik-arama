@@ -4,6 +4,7 @@ import csv
 import json
 import sys
 
+from color_check import active_colors
 from query_intent import KINDS, parse_query
 from smart_search import rank_query
 
@@ -55,10 +56,12 @@ def search_text(
         raise ValueError("Metin vektoru boyutu hatali.")
 
     inferred = ""
+    color_filter = False
     if text is not None:
         intent = parse_query(text)
         if intent.unsupported:
             raise ValueError("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler.")
+        color_filter = bool(active_colors(intent))
         results, inferred = rank_query(
             index, products, query_vector, intent, image_path=image_path, visual_vector=visual_vector,
             text_weight=text_weight
@@ -106,6 +109,7 @@ def search_text(
     output = {
         "search_mode": search_mode,
         "detected_kind": KINDS[inferred][0] if inferred else None,
+        "color_filter": color_filter,
         "results": results
     }
 

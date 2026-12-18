@@ -496,14 +496,28 @@ def render_results(data, mode):
             "ürünler aşağıda listelenmiştir."
         )
 
+    color_filter = data.get("color_filter", False)
+
     if not results:
 
-        st.info("Benzer ürün bulunamadı.")
+        st.info(
+            "Aradığın renkte ürün bulunamadı. Başka bir renk deneyebilirsin."
+            if color_filter else "Benzer ürün bulunamadı."
+        )
         return
 
-    st.caption(
-        f"Aramana en yakın {len(results)} ürün listeleniyor."
-    )
+    if color_filter and len(results) < 10:
+
+        st.info(
+            f"Aradığın renkte yalnızca {len(results)} ürün bulundu. "
+            "Liste başka renklerle tamamlanmadı."
+        )
+
+    else:
+
+        st.caption(
+            f"Aramana en yakın {len(results)} ürün listeleniyor."
+        )
 
     # Her satirda 5 urun
     for start in range(0, len(results), 5):
@@ -730,7 +744,10 @@ with st.container(border=True):
         ).strip()
 
     text_weight = None
-    if mode == "hybrid" and st.toggle("Metnin etkisini kendim ayarlayayım", key="manual_text_weight"):
+    if mode == "hybrid" and st.toggle(
+        "Metnin etkisini kendim ayarlayayım", value=True, key="manual_text_weight",
+        help="Kapatırsan ağırlık yazdığın metne göre otomatik seçilir."
+    ):
         text_weight = st.slider(
             "Metnin etkisi", 0, 100, 50, step=10, format="%d%%", key="text_weight",
             help="%0: yalnız fotoğrafa benzerlik · %100: yalnız yazdığın metin",
