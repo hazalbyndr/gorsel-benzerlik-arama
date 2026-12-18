@@ -13,6 +13,7 @@ from fashion_catalog import (
 from image_ranking import read_features
 from product_comparison import compare_shapes, compare_textures
 from product_views import prefer_front_views
+import kind_table
 import region_color as region
 from project_paths import catalog_image_path
 
@@ -23,6 +24,7 @@ TOP_K = 10
 PIXEL_COLOR = os.environ.get("GIYBUL_PIXEL_COLOR") == "1"
 VISUAL_BUDGET = 150 if PIXEL_COLOR else 70
 CATALOG_BUDGET = 2500
+GATE_SEARCH = 600  # tur kapisi acikken metin ve gorsel yakinlik aramasinin aday sayisi
 # Dogru renkli sonuc yetmezse benzerlik sirasindaki sonraki adaylar taranir (en fazla EXTRA_LIMIT).
 EXTRA_STEP, EXTRA_LIMIT = 100, 300
 
@@ -179,6 +181,22 @@ def widen_for_color(index, products, positions, vector, target, agreement, mode=
     return sorted(seen | {int(i) for i in best})
 
 
+def kind_gated_pool(index, products, positions, text_vector, visual_vector, intent):
+    """Kullanici metinde tur yazmadiysa kaynak urunun (guvenilir) turunu/ust grubunu kapi olarak uygular.
+
+    Tur yalniz puan bonusu degildir: kapidan gecmeyen adaylar havuza girmez. Kapidan once havuz, kapiya uyan
+    daha cok adayla genisletilir ki kapi listeyi bosaltmasin; uygun urun azsa liste kisa kalir."""
+    if visual_vector is None or intent.kinds:
+        return positions
+    target = kind_table.source_target()
+    if target is None or kind_table.load_table() is None or not kind_table.enabled():
+        return positions
+    wider = set(positions)
+    for vector in (visual_vector, text_vector):
+        wider.update(position for position, _ in nearest(index, vector, GATE_SEARCH))
+    return kind_table.gate(products, sorted(wider), target)
+
+
 def rank_query(index, products, text_vector, intent, *, image_path=None, visual_vector=None, text_weight=None,
                region_color=None):
     cv2.setNumThreads(1)
@@ -186,6 +204,7 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
     inferred = infer_kind(products, nearest(index, visual_vector, 16), use_fashionclip=True) if visual_vector is not None else ""
     target = intent.kinds or ((inferred,) if inferred else ())
     positions = candidate_pool(index, products, text_vector, visual_vector, intent, target, weights)
+    positions = kind_gated_pool(index, products, positions, text_vector, visual_vector, intent)
     colors = active_colors(intent)
     if colors:
         vector = visual_vector if visual_vector is not None else text_vector

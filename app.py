@@ -261,7 +261,8 @@ def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, te
         if mode in ["text", "hybrid"]:
 
             result = run_script(
-                output_dir, "encode_text.py", text, *(["--region-color"] if region_color else [])
+                output_dir, "encode_text.py", text, *(["--region-color"] if region_color else []),
+                *(["--compose-kind"] if mode == "hybrid" else [])
             )
 
             if result.returncode == 4:

@@ -48,7 +48,7 @@ def load_clip_model(model_name=MODEL_NAME):
     return tokenizer, model
 
 
-def encode_text(text, region_color=False):
+def encode_text(text, region_color=False, compose_kind=False):
 
     intent = parse_query(text)
     if intent.unsupported:
@@ -56,8 +56,11 @@ def encode_text(text, region_color=False):
     terms = list(intent.english_terms)
     if intent.remainder:
         terms.append(translate_text(intent.remainder))
+    source_kind = source_kind_word() if compose_kind and not intent.kinds else ""
+    if source_kind:
+        terms.append(source_kind)  # "cizgili" + kazak kaynagi -> "striped ... sweater"
     translated_text = " ".join(terms) or "clothing or footwear"
-    if not intent.kinds and (intent.colors or intent.modifiers) and not intent.remainder:
+    if not intent.kinds and not source_kind and (intent.colors or intent.modifiers) and not intent.remainder:
         translated_text += " clothing or footwear"
 
     print("Türkçe sorgu:", text)
@@ -99,6 +102,16 @@ def encode_text(text, region_color=False):
     return vector
 
 
+def source_kind_word():
+    """Kaynak gorselin guvenilir (>= 0,80) FashionCLIP turu; guvenilmezse bos (tur zorlanmaz)."""
+    import kind_table
+
+    if not kind_table.enabled():
+        return ""
+    target = kind_table.source_target()
+    return target[1] if target and target[0] == "kind" else ""
+
+
 def save_region_colors(intent, embed):
     """Secilen urunun renk dagilimi: kirpigin FashionCLIP vektoru ile "a photo of a <renk> <tur>" cumleleri."""
     import region_color
@@ -117,7 +130,8 @@ def save_region_colors(intent, embed):
 if __name__ == "__main__":
 
     region_flag = "--region-color" in sys.argv[1:]
-    sys.argv = [a for a in sys.argv if a != "--region-color"]
+    compose_flag = "--compose-kind" in sys.argv[1:]
+    sys.argv = [a for a in sys.argv if a not in ("--region-color", "--compose-kind")]
     if len(sys.argv) > 1:
         text = " ".join(sys.argv[1:])
     else:
@@ -128,7 +142,7 @@ if __name__ == "__main__":
         sys.exit(1)
 
     try:
-        encode_text(text, region_flag)
+        encode_text(text, region_flag, compose_flag)
     except UnsupportedText:
         print("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler.")
         sys.exit(4)

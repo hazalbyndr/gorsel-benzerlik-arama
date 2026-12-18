@@ -82,3 +82,6 @@ Bu dosya kesinleşmiş ve gelecekteki çalışmaları etkileyecek kararları kay
 
 ## 18 Aralık 2026 – Otomatik ürün türü (FashionCLIP) hibrit aramaya bağlandı
 - Yalnız öznitelik yazılan hibrit aramada kaynak türü FashionCLIP + ayrıntılı tarifle (`src/type_prompts.py`) bulunur; olasılık ≥ 0,80 ise tür korunur, altında zorlanmaz; metinde açık tür varsa o öncelikli. Kapatma: `GIYBUL_FC_KIND=0`. Ölçüm ve sınırlar: `eval/type_recognition/RAPOR.md` (Entegrasyon).
+
+## 18 Aralık 2026 – Tür kapısı ve metne tür ekleme (hibrit arama)
+- Kaynak ürünün türü FashionCLIP ile ≥ 0,80 güvenle biliniyorsa tür artık puan bonusu değil kapıdır: katalog tür tablosuna (`data/kind_table_fc.npz`, mevcut embedding'lerden; `python src/build_kind_table.py`) göre farklı türdeki ürünler havuza girmez; belirsizse güvenilir üst grup (üst giyim/alt/elbise/ayakkabı) korunur; ikisi de belirsizse kapı yoktur. Kullanıcı metinde tür yazarsa uygulanmaz. Metin kaynak türle birleştirilir ("çizgili" → "çizgili kazak"). Yalnız hibrit arama; görsel/metin arama ve tıklayarak seçme değişmedi. Kapatma: `GIYBUL_KIND_GATE=0`. Eşikler (0,80; 0,25) deneyseldir. Ölçüm: `eval/type_recognition/RAPOR.md` (6 sorgu; karışık üst + çizgili: 8 ayakkabı → 0). Bilinen eksik: kaynak tasarımını koruma ve doldurmama henüz yok (3. adım).
