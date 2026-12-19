@@ -6,55 +6,45 @@ Bu dosya `context/` klasörünün ana haritasıdır. Proje bağlamını tek baş
 
 ### Her görevde oku
 
-- `proje-ozeti.md`: Projenin ne olduğunu, kapsamını ve mevcut durumunu anlamak için.
-- `kurallar-ve-sinirlar.md`: Her çalışmada geçerli sınırları ve zorunlu kuralları uygulamak için.
+- `proje-ozeti.md`: Projenin ne olduğunu, kapsamını, güncel mimarisini ve bilinen sınırlarını anlamak için.
+- `kurallar-ve-sinirlar.md`: Çalışma düzenini (Git dalları), GitHub paylaşım kurallarını, veri koruma kurallarını ve onay gerektiren işlemleri uygulamak için.
 
 ### Göreve göre oku
 
-- `hedefler.md`: Önceliklendirme, planlama, strateji veya başarı değerlendirmesi yapılırken.
+- `hedefler.md`: Önceliklendirme, planlama veya teslim hazırlığı yapılırken.
 - `kararlar.md`: Yeni karar alınırken, önceki bir karar sorgulanırken veya çelişki ihtimali varsa.
-- `kaynaklar/README.md`: Kaynak eklenecekse veya kaynaklara dayalı inceleme yapılacaksa.
-- `kaynaklar/kaynak-indeksi.md`: Belirli bir PDF, tablo, görsel, bağlantı, ses veya video aranıyorsa.
+- `gelistirme-gecmisi.md`: Eski bir sürümün (Version3–Version8), Kasım 2026 çalışmasının veya bir deneyin ayrıntısı gerekirse. Tarihsel kayıttır; güncel durum için `proje-ozeti.md`'ye bak.
 
 ## Mevcut bağlam haritası
 
 | Konum | İçeriği | Ne zaman okunmalı? |
 |---|---|---|
-| `proje-ozeti.md` | Projenin tanımı, amacı, kapsamı ve mevcut durumu | Her görevde |
-| `hedefler.md` | Aktif hedefler, öncelikler ve başarı ölçütleri | Planlama ve önceliklendirmede |
-| `kurallar-ve-sinirlar.md` | Kalıcı kurallar, sınırlar, yasaklar ve yetki gerektiren alanlar | Her görevde |
-| `kararlar.md` | Kesinleşmiş kararlar, gerekçeleri ve durumları | Karar veya değişiklik öncesinde |
-| `kaynaklar/README.md` | Kaynak sisteminin kullanım ve düzenleme kuralları | Kaynak işlemlerinde |
-| `kaynaklar/kaynak-indeksi.md` | Projede bulunan gerçek kaynakların envanteri | Kanıt veya kaynak aranırken |
-| `kaynaklar/baglantilar.md` | İnternet ve çevrim içi kaynak kayıtları | Dış bağlantı gerektiğinde |
+| `proje-ozeti.md` | Projenin tanımı, kapsamı, güncel mimarisi, arayüzü ve bilinen sınırları | Her görevde |
+| `kurallar-ve-sinirlar.md` | Kalıcı kurallar, Git/GitHub düzeni, veri ve lisans sınırları, yetki gerektiren alanlar | Her görevde |
+| `hedefler.md` | Aktif hedefler, açık konular, başarı ölçütleri ve tamamlanan hedefler | Planlama ve önceliklendirmede |
+| `kararlar.md` | Kesinleşmiş kararlar, gerekçeleri ve durumları (`yürürlükte`, `tamamlandı`, `değiştirildi`) | Karar veya değişiklik öncesinde |
+| `gelistirme-gecmisi.md` | Version3–Version8, Kasım 2026 ve Aralık 2026 deneylerinin özgün kayıtları | Tarihsel ayrıntı gerektiğinde |
 
-Not: `kaynaklar/` klasörü ve haritada adı geçen kaynak dosyaları 16 Aralık 2026 itibarıyla henüz oluşturulmamıştır; ilk kaynak eklendiğinde oluşturulacaktır.
+Depo kökündeki ilgili dosyalar: `README.md` (kurulum, çalıştırma, gerekli dosyalar, model karşılaştırma özeti), `CLAUDE.md` (Claude Code talimatları), `AGENTS.md` (Codex uyumluluk katmanı). Deney raporları `eval/**/RAPOR.md` dosyalarındadır.
+
+## Kaynaklar
+
+`context/kaynaklar/` klasörü şu an **yoktur**; ham kaynak (PDF, tablo, bağlantı vb.) eklendiğinde `kaynaklar/README.md` ve `kaynaklar/kaynak-indeksi.md` oluşturulur ve bu haritaya eklenir.
 
 ## Yeni bağlam dosyası ekleme
 
-Dosya isimleri zorunlu değildir. Projenin ihtiyacına göre `q4-plani.md`, `yeni-yil-hedefleri.md`, `hedef-kitle.md`, `ekip.md` veya başka bir dosya oluşturulabilir.
+Yeni bir bağlam dosyası yalnızca mevcut dosyalardan hiçbirinin amacına uymuyorsa oluşturulur. Eklendiğinde:
 
-Yeni bir bağlam dosyası eklendiğinde:
+1. Dosyaya açık bir ad ver ve başında amacını yaz.
+2. Dosyayı bu haritaya ekle; ne içerdiğini ve ne zaman okunacağını yaz.
+3. Dosya taşınır, yeniden adlandırılır, amacı değişir veya silinirse haritayı aynı işlemde güncelle.
 
-1. Dosyaya açık ve anlaşılır bir ad ver.
-2. Dosyanın başında amacını belirt.
-3. Dosyayı bu haritaya ekle.
-4. Haritada ne içerdiğini ve hangi durumda okunacağını yaz.
-5. Dosya taşınır, yeniden adlandırılır, amacı değişir veya silinirse haritayı aynı işlemde güncelle.
+Yalnızca içeriği güncellenen ve amacı değişmeyen dosyalar için haritayı değiştirmek gerekmez.
 
-Bir dosyanın yalnızca içeriği güncellendiyse ve amacı değişmediyse haritayı değiştirmek gerekmez.
+## Haritalama ve güncelleme ilkesi
 
-## Haritalama ilkesi
-
-- `context/` içindeki her anlamlı bağlam dosyası bu ana haritadan doğrudan veya bir alt `README.md` üzerinden ulaşılabilir olmalıdır.
-- Ana haritada tek tek ham kaynaklar listelenmez; onların envanteri `kaynaklar/kaynak-indeksi.md` içinde tutulur.
-- Haritada bulunmayan dosyalar kalıcı proje bağlamının güvenilir bir parçası kabul edilmeden önce incelenmelidir.
-- Çelişkili veya eski bilgi fark edilirse sessizce değiştirilmemeli; kullanıcıya bildirilmelidir.
-
-## Güncelleme ilkesi
-
-- Kesinleşen kalıcı bilgiler ilgili mevcut dosyaya işlenir.
-- Geçici fikirler, reddedilmiş seçenekler ve doğrulanmamış varsayımlar kalıcı bağlama eklenmez.
-- Yeni dosya yalnızca mevcut dosyalardan hiçbirinin amacına uymuyorsa oluşturulur.
-- Bağlamın tamamı her görevde denetlenmez; kullanıcı “bağlamı denetle” dediğinde kapsamlı denetim yapılır.
-
+- `context/` içindeki her anlamlı bağlam dosyası bu haritadan ulaşılabilir olmalıdır. Haritada bulunmayan dosyalar incelenmeden güvenilir sayılmaz.
+- Kesinleşen kalıcı bilgiler ilgili mevcut dosyaya işlenir; geçici fikirler, reddedilmiş seçenekler ve doğrulanmamış varsayımlar kalıcı bağlama eklenmez.
+- Eski bir bilgi değiştiğinde sessizce silinmez: karar kaydında durumu değiştirilir, ayrıntı `gelistirme-gecmisi.md`'de kalır.
+- Çelişkili veya eski bilgi fark edilirse kullanıcıya bildirilir.
+- Bağlamın tamamı her görevde denetlenmez; kullanıcı "bağlamı denetle" dediğinde kapsamlı denetim yapılır.

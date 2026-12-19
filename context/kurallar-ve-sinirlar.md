@@ -1,48 +1,60 @@
 # Kurallar ve Sınırlar
 
-Bu dosya GiyBul projesinde her zaman dikkate alınması gereken kalıcı kuralları, sınırları ve yasakları içerir.
+Bu dosya GiyBul projesinde her zaman dikkate alınması gereken kalıcı kuralları, sınırları ve yasakları içerir. Kuralların hangi tarihte ve neden değiştiği `kararlar.md` dosyasındadır.
 
-## Sürüm ve onay düzeni
+## Çalışma düzeni: Git dalları ve worktree
 
-- Başlangıç kaynak sürümü Masaüstü'ndeki `GiyBul-Version2` klasörüdür. Önemli geliştirmeyi uygulamadan önce kullanıcıya kapsamı bildir ve onay al.
-- Her onaylanan önemli geliştirmeyi son doğrulanmış GiyBul sürümünden oluşturulan yeni bir Masaüstü klasöründe yap. Sürüm numarasını artır ve önceki sürümleri koru.
-- Orijinal FindSimilar projesinin dosyalarını değiştirme. Veri setini, büyük embedding dosyalarını, FAISS indeksini ve kataloğu ortak konumundan salt okunur kullan. Sorgu çıktıları için sürümün yerel çalışma alanını veya sorguya özel geçici dizini kullan.
+- Çalışma **Git dalları ve worktree'lerle** yürütülür. Eski "her önemli geliştirme için yeni Masaüstü sürüm klasörü" düzeni (GiyBul-Version2 … Version8) bırakıldı; eski sürümler `gelistirme-gecmisi.md` içinde tarihsel kayıttır.
+- Ana çalışma klasörü `FindSimilar` deposudur; ortak veri (`data/`) bu klasörde durur. Yeni arayüz `arayuz-b` dalında, ayrı worktree'de (`FindSimilar-arayuz`) geliştirilir ve veriyi `GIYBUL_SHARED_ROOT` ile ana klasörden okur. Eski arayüz yerel `demo-hazirlik` dalındadır.
+- Önemli bir geliştirmeden önce kapsamı kullanıcıya bildir ve onay al. Her değişikliği küçük ve doğrulanabilir adımlarla yap; mevcut kıyafet ve ayakkabı sorgularının çalıştığını kontrol et.
 - Kod değişikliklerini, testleri, hata düzeltmelerini ve bağlam güncellemelerini ajan yürütür. Kullanıcıdan manuel kod değişikliği isteme.
+- Windows geliştirmesinde `.venv_windows` yorumlayıcısı, Mac'te `.venv` (Python 3.11) kullanılır. Tüm görseller tek seferde RAM'e yüklenmemelidir.
 
-## Zorunlu kurallar
+## GitHub ve paylaşım kuralları
 
-- Projenin kapsamı giyim ve ayakkabı görselleridir. Çanta kategorisi eklenmeyecek; kategori seçme/filtresi özelliği geliştirilmemelidir. Kapsam dışı sorgu doğrulaması kategori filtresi değildir.
-- Doğrulanmış katalog: 52.591 giyim + 50.024 ayakkabı = **102.615 görsel**. Görsel yolları ile katalog satırları ve FAISS indeks sırası tutarlı tutulmalıdır.
-- Çalışan CLIP + FAISS görsel arama akışı korunmalıdır: `src/run_search.py` sırasıyla `src/encode_query.py`, `src/search_faiss.py`, `src/visualize_results.py` dosyalarını **ayrı Python süreçlerinde** çalıştırır. PyTorch/CLIP ve FAISS'i tek süreçte birleştirip daha önce yaşanan `segmentation fault` hatasını yeniden tetiklemeyin.
-- Mevcut 103 CLIP embedding parçasını, `data/embeddings/full_index.faiss` ve `data/embeddings/full_catalog.csv` dosyalarını koruyun; gereksiz özellik çıkarma veya indeks oluşturma işlemi yapmayın.
-- Ana arama modeli FashionCLIP'tir (`src/model_config.py`); kapsam doğrulaması CLIP'te kalır. Her model yalnız kendi indeksi ve kataloğuyla kullanılır. `data/embeddings/fashionclip/` ve `data/embeddings/siglip2/` dosyaları da korunur.
-- Her değişikliği küçük ve doğrulanabilir adımlarla yapın; mevcut kıyafet ve ayakkabı sorgularının çalıştığını kontrol edin.
-- Benzerlik skorunu tek başına doğruluk oranı olarak sunmayın; arama kalitesini örnek sorgularla değerlendirin.
-- Aynı ürünün farklı açılarının sonuçları doldurmasını önlemek için ürün bazlı tekrar kontrolü ileride değerlendirilebilir.
+- Ortak depo herkese açık (public) olduğu için **GitHub'a yüklenen her dosya yayımlanmış sayılır.**
+- **Kullanıcı onayı olmadan** commit, push, merge, dal silme veya depo ayarı değişikliği yapma.
+- **`main` dalına** izinsiz merge etme; **force push** kullanma. Push öncesinde uzak dalın durumunu kontrol et; çakışma varsa kullanıcıya bildir.
+- Eylül ile ortak çalışılan `main` dalındaki geçmiş korunur; onun commit'lerini silme veya yeniden yazma.
+- **Depoya gönderilmez:** `data/`, veri setleri ve görselleri (DeepFashion, UT Zappos50K dahil), embedding ve FAISS dosyaları (`*.faiss`, `*.npy`, `*.npz`), model ağırlıkları ve önbellekleri, sanal ortamlar, kullanıcı yüklemeleri ve kişisel fotoğraflar, geçici dosyalar, yerel arşiv (`arsiv-yerel/`).
+- **Lisansı doğrulanmamış görseller ve kişisel fotoğraflar public depoya gönderilmez.** UT Zappos50K akademik, ticari olmayan kullanım koşuluna, DeepFashion/Marqo veri seti kendi koşullarına tabidir; yeniden dağıtım izni **henüz doğrulanmamıştır**. Bu veri setlerinden türetilen görseller (ürün kartı örnekleri, ana sayfa karoları, `eval/` altındaki sonuç görselleri dahil) izin doğrulanmadan yayımlanmaz.
+- Üçüncü taraf görseller (ör. Pexels) için kaynak ve lisans, görselin yanındaki kaynak dosyasında kayıtlı olmalıdır; doğrulanamayan lisans "doğrulandı" diye yazılmaz.
+- Dışarıya açılan geçici paylaşım bağlantıları (ör. tünel) yalnızca kullanıcının isteğiyle açılır ve kapatılır; bağlantıyı bilen herkes uygulamayı kullanabilir, yüklenen fotoğraflar yerel `data/queries/` altına yazılır.
 
-- Benzerlik eşiğini örnek testlerle belirleyin; deneysel hibrit ağırlıkları ve skorları doğruluk yüzdesi olarak sunmayın. Kapsam dışı görsel ve düşük benzerlik durumlarını ayrı ele alın. Geçerli görseli düşük ham model, renk veya hibrit skor nedeniyle reddetmeyin; ham skor uyarı eşiği deneyseldir (FashionCLIP 0.60, CLIP ayarında 0.65). Zero-Shot güveni 0.70 deneysel değeridir; desteklenmeyen sınıf bu değerin altında kalırsa terminalde kullanıcı onayı istenir.
-- Windows geliştirmesinde `.venv_windows` Python yorumlayıcısını kullanın; Mac ortamını ve veri dosyalarını koruyun.
+## Veri ve model koruması
 
-## Yapılmaması gerekenler
+- Doğrulanmış katalog: 52.591 giyim + 50.024 ayakkabı = **102.615 kayıt**; bunların 3'ünün dosyası yoktur, indekste **102.612** görsel vardır. Görsel yolları, katalog satırları ve FAISS indeks sırası tutarlı tutulmalıdır.
+- Veri setlerini, embedding dosyalarını, FAISS indekslerini, kataloğu ve model ağırlıklarını **kullanıcı onayı olmadan silme, taşıma, yeniden adlandırma veya üzerine yazma.** Gereksiz yere yeniden üretme. Ortak veriyi salt okunur kullan.
+- Korunacak dosyalar: `data/images/`, `data/shoes/`, `data/embeddings/fashionclip/` (ana indeks), `data/embeddings/full/` (103 CLIP parçası), `full_index.faiss`, `full_catalog.csv`, `data/embeddings/siglip2/`, `data/embeddings/marqo_fashionsiglip/` ve `data/*_fc.npz` tabloları. Her model yalnız kendi indeksi ve kataloğuyla kullanılır.
+- Katalog tabloları yeniden üretilebilir (yeni embedding gerekmez) ama gereksiz yere yeniden üretilmez.
+- Yeni model veya embedding oluşturma: kullanıcı isteği ve onayı olmadan yapılmaz. Algoritma geliştirme aşaması kapatılmıştır; yeni deney, model veya optimizasyon başlatılmaz.
 
-- Kullanıcı onayı olmadan orijinal veri setlerini, embedding dosyalarını, FAISS indeksini veya kataloğu silmeyin, taşımayın, yeniden adlandırmayın ya da üzerine yazmayın.
-- Çalışan dört Python dosyasını gerekçesiz baştan yazmayın; değişiklik öncesi mevcut kodu inceleyin.
-- Üç arama modunun durumunu güncel test sonuçlarına dayanarak belgeleyin.
-- Kategori seçimi/filtresi veya çanta kategorisini yeni bir kullanıcı kararı olmadan kapsama eklemeyin.
+## Arama ve mimari kuralları
 
-## Bütçe, süre ve kaynak sınırları
+- Kapsam giyim ve ayakkabıdır. Çanta kategorisi eklenmez; **kategori seçme/filtresi geliştirilmez**. Kapsam dışı sorgu doğrulaması kategori filtresi değildir. Kullanıcıya ürün türü veya renk seçtirilmez.
+- Sorgu kodlama (PyTorch), FAISS araması ve görselleştirme **ayrı Python süreçlerinde** çalışır (`app.py` ve `src/run_search.py`); PyTorch/CLIP ve FAISS'i tek süreçte birleştirip `segmentation fault` hatasını yeniden tetikleme. torch içermeyen modüllere (`src/kind_table.py`, `src/attributes.py`, `src/features.py`, `src/spell_fix.py`) torch import etme.
+- Ana arama modeli FashionCLIP'tir (`src/model_config.py`); kapsam doğrulaması ve ürün türü tahmini CLIP'te kalır. `GIYBUL_SEARCH_MODEL=clip` eski sisteme döner.
+- Çalışan arama kodlarını gerekçesiz baştan yazma; değişiklik öncesi mevcut kodu incele.
+- Benzerlik skorunu, deneysel ağırlıkları ve eşikleri doğruluk oranı olarak sunma. Geçerli görseli düşük ham model, renk veya hibrit skoru nedeniyle reddetme; ham skor uyarı eşiği deneyseldir (FashionCLIP 0,60, CLIP ayarında 0,65). Zero-Shot kapsam güveni 0,70 deneysel değerdir.
+- Kullanıcı arayüzü isteklerinde arama algoritmalarına, segmentasyona ve sonuç mantığına dokunma; tıklayarak ürün seçme mekanizmasına yeni değişiklik yapma.
+- Aynı ürünün farklı açılarının sonuçları doldurmasını önleyen ürün bazlı tekrar kontrolü ileride değerlendirilebilir (yapılmadı).
 
-- **Son teslim: 22 Aralık 2026.** Arama modları temel doğrulama kapsamındadır. Yeni analiz ve yeniden sıralama çalışmalarının sırası `hedefler.md` dosyasından izlenir.
-- Geliştirme ortamları: Apple M2, 16 GB RAM, Python 3.11 `.venv`; Windows 11, Python 3.12.0 `.venv_windows`. Tüm görseller tek seferde RAM'e yüklenmemelidir.
-- Proje iki kişi tarafından geliştirilecek; kod iş birliği GitHub üzerinden yürütülecektir.
-- `data/`, `.venv/`, `.venv_windows/`, embedding dosyaları ve indeksler GitHub'a yüklenmemeli; kurulum/veri hazırlama yönergeleri belgelenmelidir.
+## Teknik dürüstlük
 
-## Hukuki, güvenlik ve gizlilik sınırları
+- Tamamlanmamış veya doğrulanmamış özellikleri tamamlanmış gösterme. Renk ve hibrit arama iyileştirmelerini tamamen çözülmüş problem gibi anlatma; bilinen sınırlar `proje-ozeti.md` içindedir.
+- Test durumunu yalnızca gerçekten çalıştırılan testlere dayanarak bildir. Windows'ta doğrulanmayan adımları test edilmiş gibi sunma.
+- Model karşılaştırmalarında FashionCLIP'i her ölçümde en iyi modelmiş gibi gösterme.
+- Deney sonuçlarını değiştirme, yeni ölçüm uydurma; yalnız mevcut raporlardaki sayıları ve koşulları kullan.
 
-- UT Zappos50K veri setinin akademik/ticari olmayan kullanım koşullarına uyulmalı; görseller GitHub'da yeniden yayımlanmadan önce izinler doğrulanmalıdır.
-- DeepFashion/Marqo veri setinin kullanım ve yeniden dağıtım koşulları ayrıca doğrulanmalıdır.
+## Süre ve ortam
+
+- **Son teslim: 22 Aralık 2026.**
+- Geliştirme ortamları: Apple M2, 16 GB RAM, Python 3.11 `.venv`; Windows 11, Python 3.12.0 `.venv_windows`.
+- Testler dosya dosya çalıştırılır (bkz. `README.md`); tek süreçte `unittest discover` OpenMP çakışması yüzünden çöker.
 
 ## Kullanıcı onayı gerektiren işlemler
 
 - Orijinal verileri veya hazırlanmış indeks/embedding dosyalarını silmek, yeniden üretmek, yayımlamak ya da büyük çaplı yeniden düzenlemek.
+- Commit, push, merge, dal oluşturma/silme, dışarıya paylaşım (tünel, bağlantı) açma veya kapatma.
 - Proje kapsamını veya çalışan arama mimarisini kökten değiştirmek.
+- Bağlam dosyalarının amacını değiştirmek, silmek veya yeniden adlandırmak (harita güncellemesiyle birlikte).
