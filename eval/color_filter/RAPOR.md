@@ -1,5 +1,7 @@
 # Renk filtresi raporu (FashionCLIP tabanlı)
 
+> **Yayım notu:** Bu raporda anılan örnek ve deney görselleri (veri seti ürün fotoğraflarından ve gerçek fotoğraflardan türedikleri için) lisans ve gizlilik nedeniyle bu depoda yayımlanmamıştır; görsellere yapılan bağlantılar kaldırıldı. Raporun sayıları ve açıklamaları değişmemiştir.
+
 Tarih: 18 Aralık 2026. Durum: dal `demo-hazirlik`, **commit edilmedi**, push yapılmadı.
 
 ## Ne yapıldı

@@ -1,5 +1,7 @@
 # Renk eşleştirme ve hibrit arama: A, A+B, A+B+C
 
+> **Yayım notu:** Bu raporda anılan örnek ve deney görselleri (veri seti ürün fotoğraflarından ve gerçek fotoğraflardan türedikleri için) lisans ve gizlilik nedeniyle bu depoda yayımlanmamıştır; görsellere yapılan bağlantılar kaldırıldı. Raporun sayıları ve açıklamaları değişmemiştir.
+
 Tarih: 17 Aralık 2026 · dal `demo-hazirlik` · FashionCLIP, embeddingler ve FAISS indeksi değişmedi.
 
 ## Aşamalar
@@ -50,34 +52,34 @@ Anlamlı farklar:
 
 | Sorgu | Başlangıç | A | A+B | A+B+C |
 |---|---|---|---|---|
-| kırmızı kazak ([görsel](gorseller/m01.jpg)) | 2 | 5 | 9 | 9 |
-| bordo kazak ([görsel](gorseller/m02.jpg)) | 8 | 10 | 10 | 10 |
-| kırmızı elbise ([görsel](gorseller/m03.jpg)) | 10 | 10 | 10 | 10 |
-| bordo elbise ([görsel](gorseller/m04.jpg)) | 0 | 10 | 10 | 10 |
-| beyaz pantolon ([görsel](gorseller/m05.jpg)) | 6 | 9 | 7 | 7 |
-| krem pantolon ([görsel](gorseller/m06.jpg)) | 3 | 6 | 6 | 6 |
-| mavi gömlek ([görsel](gorseller/m07.jpg)) | 9 | 10 | 10 | 10 |
-| lacivert gömlek ([görsel](gorseller/m08.jpg)) | 1 | 10 | 7 | 7 |
-| pembe etek ([görsel](gorseller/m09.jpg)) | 6 | 7 | 9 | 9 |
-| fuşya etek ([görsel](gorseller/m10.jpg)) | 6 | 5 | 5 | 5 |
-| bej ceket ([görsel](gorseller/m11.jpg)) | 9 | 9 | 9 | 9 |
-| gri ceket ([görsel](gorseller/m12.jpg)) | 10 | 10 | 10 | 10 |
-| kırmızı çizgili kazak ([görsel](gorseller/m13.jpg)) | 5 | 7 | 7 | 7 |
-| beyaz spor ayakkabı ([görsel](gorseller/m14.jpg)) | 9 | 10 | 10 | 10 |
-| görsel (kazak görseli) + kırmızı ([görsel](gorseller/h01.jpg)) | 0 | 2 | 6 | 8 |
-| görsel (kazak görseli) + bordo ([görsel](gorseller/h02.jpg)) | 2 | 4 | 4 | 10 |
-| görsel (pantolon görseli) + krem ([görsel](gorseller/h03.jpg)) | 0 | 1 | 3 | 5 |
-| görsel (pantolon görseli) + beyaz ([görsel](gorseller/h04.jpg)) | 2 | 1 | 8 | 7 |
-| görsel (gömlek) + lacivert ([görsel](gorseller/h05.jpg)) | 2 | 6 | 5 | 5 |
-| görsel (gömlek) + mavi ([görsel](gorseller/h06.jpg)) | 5 | 5 | 8 | 10 |
-| görsel (etek) + fuşya ([görsel](gorseller/h07.jpg)) | 0 | 3 | 3 | 5 |
-| görsel (etek) + pembe ([görsel](gorseller/h08.jpg)) | 3 | 4 | 7 | 9 |
-| görsel (ceket) + bej ([görsel](gorseller/h09.jpg)) | 0 | 0 | 1 | 6 |
-| görsel (ceket) + gri ([görsel](gorseller/h10.jpg)) | 6 | 6 | 8 | 10 |
-| görsel (spor ayakkabı) + beyaz ([görsel](gorseller/h11.jpg)) | 0 | 0 | 0 | 10 |
-| görsel (spor ayakkabı) + kırmızı ([görsel](gorseller/h12.jpg)) | 4 | 4 | 4 | 10 |
+| kırmızı kazak | 2 | 5 | 9 | 9 |
+| bordo kazak | 8 | 10 | 10 | 10 |
+| kırmızı elbise | 10 | 10 | 10 | 10 |
+| bordo elbise | 0 | 10 | 10 | 10 |
+| beyaz pantolon | 6 | 9 | 7 | 7 |
+| krem pantolon | 3 | 6 | 6 | 6 |
+| mavi gömlek | 9 | 10 | 10 | 10 |
+| lacivert gömlek | 1 | 10 | 7 | 7 |
+| pembe etek | 6 | 7 | 9 | 9 |
+| fuşya etek | 6 | 5 | 5 | 5 |
+| bej ceket | 9 | 9 | 9 | 9 |
+| gri ceket | 10 | 10 | 10 | 10 |
+| kırmızı çizgili kazak | 5 | 7 | 7 | 7 |
+| beyaz spor ayakkabı | 9 | 10 | 10 | 10 |
+| görsel (kazak görseli) + kırmızı | 0 | 2 | 6 | 8 |
+| görsel (kazak görseli) + bordo | 2 | 4 | 4 | 10 |
+| görsel (pantolon görseli) + krem | 0 | 1 | 3 | 5 |
+| görsel (pantolon görseli) + beyaz | 2 | 1 | 8 | 7 |
+| görsel (gömlek) + lacivert | 2 | 6 | 5 | 5 |
+| görsel (gömlek) + mavi | 5 | 5 | 8 | 10 |
+| görsel (etek) + fuşya | 0 | 3 | 3 | 5 |
+| görsel (etek) + pembe | 3 | 4 | 7 | 9 |
+| görsel (ceket) + bej | 0 | 0 | 1 | 6 |
+| görsel (ceket) + gri | 6 | 6 | 8 | 10 |
+| görsel (spor ayakkabı) + beyaz | 0 | 0 | 0 | 10 |
+| görsel (spor ayakkabı) + kırmızı | 4 | 4 | 4 | 10 |
 
-Görsel sorgular (renk puanı yok): [g01](gorseller/g01.jpg), [g02](gorseller/g02.jpg), [g03](gorseller/g03.jpg), [g04](gorseller/g04.jpg).
+Görsel sorgular (renk puanı yok): g01, g02, g03, g04.
 
 ## Test sırasında bulunan ve düzeltilen hata
 
