@@ -3,6 +3,8 @@ GiyBul, moda ürünlerinin görsel ve metinsel özelliklerine göre benzer ürü
 
 Kullanıcılar bir ürün fotoğrafı yükleyerek, aradıkları ürünü metinle tarif ederek veya görsel ve metni birlikte kullanarak 102.612 görselden oluşan katalogda arama yapabilir.
 
+Proje, giyim ve ayakkabı kategorilerine odaklanarak kullanıcıların aradıkları ürünlere daha hızlı ve kolay ulaşmasını amaçlar.
+
 ## Projenin Amacı
 
 Geleneksel ürün aramalarında kullanıcıların aradıkları ürünü doğru kelimelerle ifade etmeleri her zaman mümkün değildir. GiyBul, görsel ve metinsel arama yöntemlerini bir araya getirerek bu problemi çözmeyi amaçlar.
