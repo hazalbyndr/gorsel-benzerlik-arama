@@ -1,4 +1,11 @@
 # GiyBul | Yapay Zekâ Destekli Görsel Benzerlik Arama Motoru
+## Canlı Demo
+
+[GiyBul – Uygulamayı Deneyin](https://inner-trigger-replacing-rap.trycloudflare.com)
+
+Herhangi bir kurulum yapmadan görsel, metin ve hibrit arama özelliklerini deneyebilirsiniz.
+
+**Not:** Demo geçici olarak yerel sunucu üzerinden yayınlanmaktadır. Sunucu aktif olduğu sürece erişilebilir.
 
 GiyBul, moda ürünlerinin görsel ve metinsel özelliklerine göre benzer ürünleri bulmayı sağlayan yapay zekâ destekli bir arama motorudur.
 
