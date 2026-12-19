@@ -43,6 +43,11 @@ st.set_page_config(
 
 # Arayuz gorunumu ui/giybul.css dosyasindadir; yazi tipleri ve gorseller static/giybul altindan sunulur.
 STATIC = "/app/static/giybul"
+# Ana sayfa kategori fotoğrafları: "urun" = mankensiz ürün görselleri (bkz. static/giybul/img/urun/KAYNAKLAR.md); "yedek-pexels-manken" ve "." (eski katalog) önceki sürümlerdir
+TILE_DIR = "urun"
+# Tarayıcı önbelleği eski karo görselini göstermesin diye dosya değişim zamanı adrese eklenir
+_tile_dir = ROOT / "static" / "giybul" / "img" / TILE_DIR
+TILE_V = int(max((p.stat().st_mtime for p in _tile_dir.glob("k?.jpg")), default=0))
 st.markdown(
     f"<style>{(ROOT / 'ui' / 'giybul.css').read_text(encoding='utf-8')}</style>",
     unsafe_allow_html=True
@@ -566,6 +571,16 @@ else:
 
 st.markdown('<div id="calisma"></div>', unsafe_allow_html=True)
 
+# Ana sayfadaki kategori gorselleri (?kategori=...): Metin modunda o kategoride arama baslatir.
+CATEGORY_SEARCHES = {"kazak": "kazak", "hırka": "hırka", "ayakkabı": "ayakkabı", "elbise": "elbise", "gömlek": "gömlek", "bot": "bot"}
+category = st.query_params.get("kategori")
+if category:
+    del st.query_params["kategori"]
+    if category in CATEGORY_SEARCHES:
+        st.session_state["search_mode"] = "Metin"
+        st.session_state["query_text"] = CATEGORY_SEARCHES[category]
+        st.session_state["sample_go"] = True
+
 # ==========================================
 # ARAMA YONTEMI
 # ==========================================
@@ -971,12 +986,12 @@ if not work:
 
     st.markdown(f"""
 <div class="gb-sky">
-<figure class="gb-tile gb-k1" style="margin:0"><img src="{STATIC}/img/k1.jpg" alt=""><span>Kazak</span></figure>
-<figure class="gb-tile gb-k2" style="margin:0"><img src="{STATIC}/img/k2.jpg" alt=""><span>Hırka</span></figure>
-<figure class="gb-tile shoe gb-k3" style="margin:0"><img src="{STATIC}/img/k3.jpg" alt=""><span>Ayakkabı</span></figure>
-<figure class="gb-tile gb-k4" style="margin:0"><img src="{STATIC}/img/k4.jpg" alt=""><span>Elbise</span></figure>
-<figure class="gb-tile gb-k5" style="margin:0"><img src="{STATIC}/img/k5.jpg" alt=""><span>Gömlek</span></figure>
-<figure class="gb-tile shoe gb-k6" style="margin:0"><img src="{STATIC}/img/k6.jpg" alt=""><span>Bot</span></figure>
+<a class="gb-tile gb-k1" href="?kategori=kazak" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k1.jpg?v={TILE_V}" alt=""><span>Kazak</span></a>
+<a class="gb-tile gb-k2" href="?kategori=hırka" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k2.jpg?v={TILE_V}" alt=""><span>Hırka</span></a>
+<a class="gb-tile gb-k3" href="?kategori=ayakkabı" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k3.jpg?v={TILE_V}" alt=""><span>Ayakkabı</span></a>
+<a class="gb-tile gb-k4" href="?kategori=elbise" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k4.jpg?v={TILE_V}" alt=""><span>Elbise</span></a>
+<a class="gb-tile gb-k5" href="?kategori=gömlek" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k5.jpg?v={TILE_V}" alt=""><span>Gömlek</span></a>
+<a class="gb-tile gb-k6" href="?kategori=bot" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k6.jpg?v={TILE_V}" alt=""><span>Bot</span></a>
 </div>
 """, unsafe_allow_html=True)
 
