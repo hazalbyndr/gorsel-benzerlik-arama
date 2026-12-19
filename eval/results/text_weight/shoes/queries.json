@@ -1,0 +1,362 @@
+[
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Timberland PRO/7813186.3.jpg",
+  "kind": "sneakers",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Tsukihoshi Kids/7762705.334973.jpg",
+  "kind": "sneakers",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Merrell/7813370.286792.jpg",
+  "kind": "sneakers",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance/7886285.6583.jpg",
+  "kind": "sneakers",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/DC Kids/7977462.142740.jpg",
+  "kind": "sneakers",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Levi's&#174; Kids/7943149.316906.jpg",
+  "kind": "sneakers",
+  "text": "siyah",
+  "color": "black"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Vans/7382137.374516.jpg",
+  "kind": "sneakers",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Saucony/7881561.31315.jpg",
+  "kind": "sneakers",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/adidas Kids/7276764.8313.jpg",
+  "kind": "sneakers",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/EVOLV/8024499.642.jpg",
+  "kind": "sneakers",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Superga/7423619.262459.jpg",
+  "kind": "sneakers",
+  "text": "siyah",
+  "color": "black"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Kids/8023753.10623.jpg",
+  "kind": "sneakers",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Boots/Mid-Calf/Polo Ralph Lauren Kids/7834111.306049.jpg",
+  "kind": "boots",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Boots/Mid-Calf/Geox Kids/8016661.11421.jpg",
+  "kind": "boots",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Boots/Ankle/Haflinger/7842712.642.jpg",
+  "kind": "boots",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Boots/Ankle/Robert Clergerie/7999984.3.jpg",
+  "kind": "boots",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Boots/Knee High/Rieker/7689796.138541.jpg",
+  "kind": "boots",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Boots/Ankle/Nike Kids/7979494.370591.jpg",
+  "kind": "boots",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Boots/Ankle/Naot Footwear/7829925.303857.jpg",
+  "kind": "boots",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Boots/Ankle/Bostonian/7991650.3.jpg",
+  "kind": "boots",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Boots/Mid-Calf/adidas Kids/7962150.349421.jpg",
+  "kind": "boots",
+  "text": "siyah",
+  "color": "black"
+ },
+ {
+  "image": "data/shoes/images/Boots/Knee High/Frye/7792164.352980.jpg",
+  "kind": "boots",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Boots/Knee High/Nina/8054428.3.jpg",
+  "kind": "boots",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Boots/Ankle/The North Face Kids/7969158.352388.jpg",
+  "kind": "boots",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Dyeables/8123112.933.jpg",
+  "kind": "heels",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Earthies/8018511.3465.jpg",
+  "kind": "heels",
+  "text": "siyah",
+  "color": "black"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Stuart Weitzman Bridal & Evening Collection/7977957.43851.jpg",
+  "kind": "heels",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Truth or Dare By Madonna/8104716.1334.jpg",
+  "kind": "heels",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Badgley Mischka/8067318.1402.jpg",
+  "kind": "heels",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Bandolino/7949384.1750.jpg",
+  "kind": "heels",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Ivanka Trump/8128136.291897.jpg",
+  "kind": "heels",
+  "text": "siyah",
+  "color": "black"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Nine West/8077066.36104.jpg",
+  "kind": "heels",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Rieker/8006602.254104.jpg",
+  "kind": "heels",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Anne Klein/8002073.972.jpg",
+  "kind": "heels",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Romantic Soles/7640369.50415.jpg",
+  "kind": "heels",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Heels/Lumiani/8099309.292281.jpg",
+  "kind": "heels",
+  "text": "siyah",
+  "color": "black"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Flats/Pazitos/7844871.309546.jpg",
+  "kind": "flats",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Flats/Arcopedico/7396952.173617.jpg",
+  "kind": "flats",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Slippers/Slipper Flats/Patricia Green/7529872.14.jpg",
+  "kind": "flats",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Slippers/Slipper Flats/Sorel Kids/7963435.18023.jpg",
+  "kind": "flats",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Sandals/Flat/Sam Edelman/8049101.89.jpg",
+  "kind": "flats",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Sandals/Flat/Jil Sander/7895076.327928.jpg",
+  "kind": "flats",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Flats/Vaneli/7986876.398846.jpg",
+  "kind": "flats",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Flats/Sperry Top-Sider/8003769.364965.jpg",
+  "kind": "flats",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Sandals/Flat/Bottega Veneta/8000912.385.jpg",
+  "kind": "flats",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Flats/Ros Hommerson/8035741.231.jpg",
+  "kind": "flats",
+  "text": "siyah",
+  "color": "black"
+ },
+ {
+  "image": "data/shoes/images/Sandals/Flat/Kenneth Cole Reaction Kids/7896523.329479.jpg",
+  "kind": "flats",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Flats/Frye/7648411.247343.jpg",
+  "kind": "flats",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Kenneth Cole Reaction/8084341.184651.jpg",
+  "kind": "loafers",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Sam Edelman/7982934.158.jpg",
+  "kind": "loafers",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Clarks/7993182.72.jpg",
+  "kind": "loafers",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Cole Haan/8000932.3.jpg",
+  "kind": "loafers",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Primigi Kids/8023436.3.jpg",
+  "kind": "loafers",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Cole Haan/7993483.3.jpg",
+  "kind": "loafers",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Dansko/7809133.16583.jpg",
+  "kind": "loafers",
+  "text": "mavi",
+  "color": "blue"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Sperry Top-Sider/7570040.585.jpg",
+  "kind": "loafers",
+  "text": "siyah",
+  "color": "black"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Cole Haan/8061038.383634.jpg",
+  "kind": "loafers",
+  "text": "beyaz",
+  "color": "white"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Big Buddha/7863787.552.jpg",
+  "kind": "loafers",
+  "text": "kahverengi",
+  "color": "brown"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Stacy Adams/7750081.3.jpg",
+  "kind": "loafers",
+  "text": "kırmızı",
+  "color": "red"
+ },
+ {
+  "image": "data/shoes/images/Shoes/Loafers/Clarks/7552893.82667.jpg",
+  "kind": "loafers",
+  "text": "mavi",
+  "color": "blue"
+ }
+]

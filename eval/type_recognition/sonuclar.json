@@ -1,0 +1,4810 @@
+{
+ "yontemler": {
+  "Şimdiki sistem": {
+   "tum": 0.3881511746680286,
+   "tahmin_verilen": 0.7037793667007151,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.41509433962264153,
+    "kesinlik": 0.8461538461538461
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.48717948717948717,
+    "kesinlik": 0.7037037037037037
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.14285714285714285,
+    "kesinlik": 0.8571428571428571
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.13114754098360656,
+    "kesinlik": 1.0
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.7391304347826086,
+    "kesinlik": 0.6071428571428571
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.23333333333333334,
+    "kesinlik": 0.9333333333333333
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.3,
+    "kesinlik": 0.4186046511627907
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.6666666666666666,
+    "kesinlik": 0.6666666666666666
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.6666666666666666,
+    "kesinlik": 0.8888888888888888
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.5,
+    "kesinlik": 0.75
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.4166666666666667,
+    "kesinlik": 0.6756756756756757
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.03508771929824561,
+    "kesinlik": 0.5
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.4166666666666667,
+    "kesinlik": 1.0
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.85,
+    "kesinlik": 1.0
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.7619047619047619,
+    "kesinlik": 0.47058823529411764
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.3333333333333333,
+    "kesinlik": 0.3125
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.16666666666666666,
+    "kesinlik": 0.9090909090909091
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "ust": 0.36929460580912865,
+   "ust_grubu": 0.43983402489626555,
+   "diger": 0.3943089430894309,
+   "dengeli": 0.4034667459238052,
+   "karisiklik": {
+    "sweater": {
+     "boş": 28,
+     "sweater": 22,
+     "shirt": 1,
+     "sweatshirt": 1,
+     "diğer": 1
+    },
+    "cardigan": {
+     "boş": 19,
+     "cardigan": 19,
+     "diğer": 1
+    },
+    "sweatshirt": {
+     "sweatshirt": 6,
+     "boş": 28,
+     "sweater": 3,
+     "cardigan": 2,
+     "diğer": 3
+    },
+    "t-shirt": {
+     "boş": 32,
+     "diğer": 11,
+     "shirt": 10,
+     "t-shirt": 8
+    },
+    "shirt": {
+     "shirt": 34,
+     "boş": 12
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     ""
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     ""
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     ""
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     ""
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "shirt"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     ""
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     ""
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     ""
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     ""
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     ""
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "shoes"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "shoes"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "shoes"
+    ]
+   ]
+  },
+  "SegFormer sınıfı": {
+   "tum": 0.35444330949948927,
+   "tahmin_verilen": 0.9989785495403473,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.3018867924528302,
+    "kesinlik": 0.8888888888888888
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.41025641025641024,
+    "kesinlik": 0.3404255319148936
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.8852459016393442,
+    "kesinlik": 0.1588235294117647
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.8695652173913043,
+    "kesinlik": 0.7017543859649122
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.9166666666666666,
+    "kesinlik": 0.4166666666666667
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.5833333333333334,
+    "kesinlik": 0.35353535353535354
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.9333333333333333,
+    "kesinlik": 0.6086956521739131
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.5666666666666667,
+    "kesinlik": 0.4657534246575342
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.18333333333333332,
+    "kesinlik": 1.0
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.5,
+    "kesinlik": 0.9090909090909091
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "ust": 0.5228215767634855,
+   "ust_grubu": 0.8423236514522822,
+   "diger": 0.2994579945799458,
+   "dengeli": 0.3416826475040679,
+   "karisiklik": {
+    "sweater": {
+     "t-shirt": 34,
+     "sweater": 16,
+     "diğer": 2,
+     "shirt": 1
+    },
+    "cardigan": {
+     "cardigan": 16,
+     "diğer": 23
+    },
+    "sweatshirt": {
+     "t-shirt": 35,
+     "diğer": 6,
+     "sweater": 1
+    },
+    "t-shirt": {
+     "t-shirt": 54,
+     "diğer": 5,
+     "shirt": 2
+    },
+    "shirt": {
+     "shirt": 40,
+     "t-shirt": 4,
+     "diğer": 2
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "t-shirt"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "t-shirt"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "t-shirt"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "shoes"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "shoes"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "trousers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "shoes"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "t-shirt"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "t-shirt"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "t-shirt"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "shoes"
+    ]
+   ]
+  },
+  "CLIP sıfır-örnek, basit metin": {
+   "tum": 0.5863125638406538,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.3584905660377358,
+    "kesinlik": 0.95
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.6410256410256411,
+    "kesinlik": 0.31645569620253167
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.6428571428571429,
+    "kesinlik": 0.8709677419354839
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.4426229508196721,
+    "kesinlik": 0.7105263157894737
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.6739130434782609,
+    "kesinlik": 0.30392156862745096
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.45,
+    "kesinlik": 0.4909090909090909
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.48333333333333334,
+    "kesinlik": 0.6444444444444445
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.7666666666666667,
+    "kesinlik": 0.6052631578947368
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.9,
+    "kesinlik": 0.6506024096385542
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.6,
+    "kesinlik": 0.7058823529411765
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.5,
+    "kesinlik": 0.5555555555555556
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.22807017543859648,
+    "kesinlik": 0.5416666666666666
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.75,
+    "kesinlik": 0.9782608695652174
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.875
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 1.0,
+    "kesinlik": 0.2876712328767123
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.7333333333333333,
+    "kesinlik": 0.7096774193548387
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.85,
+    "kesinlik": 0.6071428571428571
+   },
+   "ust": 0.5352697095435685,
+   "ust_grubu": 0.7966804979253111,
+   "diger": 0.6029810298102981,
+   "dengeli": 0.6020544177587248,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 3,
+     "cardigan": 24,
+     "sweater": 19,
+     "shirt": 3,
+     "diğer": 4
+    },
+    "cardigan": {
+     "diğer": 9,
+     "shirt": 5,
+     "cardigan": 25
+    },
+    "sweatshirt": {
+     "sweatshirt": 27,
+     "sweater": 1,
+     "cardigan": 7,
+     "diğer": 6,
+     "shirt": 1
+    },
+    "t-shirt": {
+     "t-shirt": 27,
+     "diğer": 23,
+     "shirt": 10,
+     "sweatshirt": 1
+    },
+    "shirt": {
+     "shirt": 31,
+     "t-shirt": 5,
+     "cardigan": 3,
+     "diğer": 7
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "shirt"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "cardigan"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "loafers"
+    ]
+   ]
+  },
+  "CLIP sıfır-örnek, ayrıntılı metin": {
+   "tum": 0.658835546475996,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.5094339622641509,
+    "kesinlik": 0.75
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.7948717948717948,
+    "kesinlik": 0.40789473684210525
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.6428571428571429,
+    "kesinlik": 0.8181818181818182
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.639344262295082,
+    "kesinlik": 0.8125
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.782608695652174,
+    "kesinlik": 0.782608695652174
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.5166666666666667,
+    "kesinlik": 0.6888888888888889
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.5157894736842106
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.85,
+    "kesinlik": 0.5666666666666667
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.7833333333333333,
+    "kesinlik": 0.7580645161290323
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.8,
+    "kesinlik": 0.7619047619047619
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.6333333333333333,
+    "kesinlik": 0.6785714285714286
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.05263157894736842,
+    "kesinlik": 0.375
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.75,
+    "kesinlik": 0.9375
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.8666666666666667,
+    "kesinlik": 0.9629629629629629
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.9523809523809523,
+    "kesinlik": 0.35714285714285715
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.08333333333333333,
+    "kesinlik": 0.5555555555555556
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.6833333333333333,
+    "kesinlik": 0.8367346938775511
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.9166666666666666,
+    "kesinlik": 0.5238095238095238
+   },
+   "ust": 0.6639004149377593,
+   "ust_grubu": 0.8381742738589212,
+   "diger": 0.6571815718157181,
+   "dengeli": 0.6707849105149257,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 2,
+     "cardigan": 19,
+     "sweater": 27,
+     "t-shirt": 1,
+     "shirt": 1,
+     "diğer": 3
+    },
+    "cardigan": {
+     "cardigan": 31,
+     "diğer": 7,
+     "shirt": 1
+    },
+    "sweatshirt": {
+     "sweatshirt": 27,
+     "sweater": 8,
+     "t-shirt": 1,
+     "diğer": 5,
+     "cardigan": 1
+    },
+    "t-shirt": {
+     "t-shirt": 39,
+     "diğer": 21,
+     "shirt": 1
+    },
+    "shirt": {
+     "shirt": 36,
+     "t-shirt": 4,
+     "sweatshirt": 2,
+     "diğer": 3,
+     "cardigan": 1
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "shirt"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "t-shirt"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "loafers"
+    ]
+   ]
+  },
+  "FashionCLIP sıfır-örnek, basit": {
+   "tum": 0.72829417773238,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.8113207547169812,
+    "kesinlik": 0.7166666666666667
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.9743589743589743,
+    "kesinlik": 0.4810126582278481
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.5952380952380952,
+    "kesinlik": 0.8064516129032258
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.4918032786885246,
+    "kesinlik": 0.7894736842105263
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.8913043478260869,
+    "kesinlik": 0.640625
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.45,
+    "kesinlik": 0.84375
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.6166666666666667,
+    "kesinlik": 0.6607142857142857
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.9,
+    "kesinlik": 0.782608695652174
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.8153846153846154
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.85,
+    "kesinlik": 0.7285714285714285
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.8032786885245902
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.3333333333333333,
+    "kesinlik": 0.5757575757575758
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 1.0,
+    "kesinlik": 0.9230769230769231
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.95,
+    "kesinlik": 0.9827586206896551
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 1.0,
+    "kesinlik": 0.39622641509433965
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.016666666666666666,
+    "kesinlik": 1.0
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.8,
+    "kesinlik": 0.8421052631578947
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.9833333333333333,
+    "kesinlik": 0.6781609195402298
+   },
+   "ust": 0.7344398340248963,
+   "ust_grubu": 0.8672199170124482,
+   "diger": 0.7262872628726287,
+   "dengeli": 0.74244585837937,
+   "karisiklik": {
+    "sweater": {
+     "sweater": 43,
+     "shirt": 2,
+     "sweatshirt": 3,
+     "cardigan": 2,
+     "diğer": 3
+    },
+    "cardigan": {
+     "diğer": 1,
+     "cardigan": 38
+    },
+    "sweatshirt": {
+     "sweatshirt": 25,
+     "sweater": 9,
+     "cardigan": 6,
+     "diğer": 2
+    },
+    "t-shirt": {
+     "t-shirt": 30,
+     "diğer": 25,
+     "shirt": 4,
+     "sweatshirt": 1,
+     "sweater": 1
+    },
+    "shirt": {
+     "shirt": 41,
+     "diğer": 1,
+     "cardigan": 2,
+     "t-shirt": 2
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "sneakers"
+    ]
+   ]
+  },
+  "FashionCLIP sıfır-örnek, ayrıntılı": {
+   "tum": 0.7517875383043923,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.8301886792452831,
+    "kesinlik": 0.8148148148148148
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.9487179487179487,
+    "kesinlik": 0.5
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.7142857142857143,
+    "kesinlik": 0.8823529411764706
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.5245901639344263,
+    "kesinlik": 0.8421052631578947
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.9130434782608695,
+    "kesinlik": 0.8936170212765957
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.55,
+    "kesinlik": 0.868421052631579
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.7166666666666667,
+    "kesinlik": 0.5443037974683544
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.9166666666666666,
+    "kesinlik": 0.7857142857142857
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.7910447761194029
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.8,
+    "kesinlik": 0.7741935483870968
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.9166666666666666,
+    "kesinlik": 0.7432432432432432
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.15789473684210525,
+    "kesinlik": 0.42857142857142855
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.9,
+    "kesinlik": 0.9642857142857143
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.8983050847457628
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 1.0,
+    "kesinlik": 0.375
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.3,
+    "kesinlik": 1.0
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.803030303030303
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.9333333333333333,
+    "kesinlik": 0.8484848484848485
+   },
+   "ust": 0.7676348547717843,
+   "ust_grubu": 0.8423236514522822,
+   "diger": 0.7466124661246613,
+   "dengeli": 0.7651141141455378,
+   "karisiklik": {
+    "sweater": {
+     "sweater": 44,
+     "t-shirt": 1,
+     "cardigan": 4,
+     "diğer": 3,
+     "sweatshirt": 1
+    },
+    "cardigan": {
+     "diğer": 2,
+     "cardigan": 37
+    },
+    "sweatshirt": {
+     "sweatshirt": 30,
+     "sweater": 6,
+     "t-shirt": 1,
+     "cardigan": 2,
+     "diğer": 3
+    },
+    "t-shirt": {
+     "t-shirt": 32,
+     "diğer": 27,
+     "shirt": 2
+    },
+    "shirt": {
+     "shirt": 42,
+     "diğer": 3,
+     "t-shirt": 1
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "sneakers"
+    ]
+   ]
+  },
+  "Ağırlıklı komşu, katalog etiketi": {
+   "tum": 0.7201225740551583,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.6981132075471698,
+    "kesinlik": 0.3894736842105263
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.6666666666666666,
+    "kesinlik": 0.6842105263157895
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.8333333333333334,
+    "kesinlik": 0.7
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.7540983606557377,
+    "kesinlik": 0.46464646464646464
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.15217391304347827,
+    "kesinlik": 0.20588235294117646
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.8,
+    "kesinlik": 0.8275862068965517
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.75,
+    "kesinlik": 0.6164383561643836
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.8153846153846154
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.6166666666666667,
+    "kesinlik": 0.925
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.75,
+    "kesinlik": 0.8333333333333334
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.9423076923076923
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.95,
+    "kesinlik": 0.95
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.9833333333333333,
+    "kesinlik": 0.9516129032258065
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.9166666666666666,
+    "kesinlik": 0.625
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.8333333333333334,
+    "kesinlik": 0.9803921568627451
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.9333333333333333,
+    "kesinlik": 0.9333333333333333
+   },
+   "ust": 0.6265560165975104,
+   "ust_grubu": 0.9377593360995851,
+   "diger": 0.7506775067750677,
+   "dengeli": 0.6854288230322066,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 10,
+     "sweater": 37,
+     "t-shirt": 5,
+     "shirt": 1
+    },
+    "cardigan": {
+     "sweater": 8,
+     "diğer": 4,
+     "cardigan": 26,
+     "sweatshirt": 1
+    },
+    "sweatshirt": {
+     "sweatshirt": 35,
+     "diğer": 3,
+     "cardigan": 1,
+     "sweater": 1,
+     "t-shirt": 2
+    },
+    "t-shirt": {
+     "t-shirt": 46,
+     "shirt": 8,
+     "diğer": 4,
+     "sweater": 3
+    },
+    "shirt": {
+     "sweater": 35,
+     "shirt": 7,
+     "diğer": 4
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "t-shirt"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "t-shirt"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "sweater"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "sweater"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "sweater"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "sweater"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "trousers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "sneakers"
+    ]
+   ]
+  },
+  "Ağırlıklı komşu, temiz etiket": {
+   "tum": 0.7599591419816139,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.7547169811320755,
+    "kesinlik": 0.5882352941176471
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.7948717948717948,
+    "kesinlik": 0.6739130434782609
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.7380952380952381,
+    "kesinlik": 0.7560975609756098
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.8360655737704918,
+    "kesinlik": 0.5151515151515151
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.7391304347826086,
+    "kesinlik": 0.576271186440678
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.8448275862068966
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.7833333333333333,
+    "kesinlik": 0.6266666666666667
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.8153846153846154
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.6166666666666667,
+    "kesinlik": 0.925
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.75,
+    "kesinlik": 0.8181818181818182
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.9423076923076923
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.95,
+    "kesinlik": 0.95
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.9833333333333333,
+    "kesinlik": 0.9516129032258065
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.9166666666666666,
+    "kesinlik": 0.625
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.8333333333333334,
+    "kesinlik": 0.9803921568627451
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.9333333333333333,
+    "kesinlik": 0.9333333333333333
+   },
+   "ust": 0.7759336099585062,
+   "ust_grubu": 0.941908713692946,
+   "diger": 0.7547425474254743,
+   "dengeli": 0.7303451864436412,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 7,
+     "sweater": 40,
+     "t-shirt": 5,
+     "shirt": 1
+    },
+    "cardigan": {
+     "sweater": 3,
+     "diğer": 4,
+     "cardigan": 31,
+     "sweatshirt": 1
+    },
+    "sweatshirt": {
+     "sweatshirt": 31,
+     "t-shirt": 3,
+     "diğer": 2,
+     "cardigan": 2,
+     "sweater": 3,
+     "shirt": 1
+    },
+    "t-shirt": {
+     "t-shirt": 51,
+     "shirt": 6,
+     "diğer": 4
+    },
+    "shirt": {
+     "shirt": 34,
+     "sweater": 7,
+     "diğer": 4,
+     "t-shirt": 1
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "trousers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "sneakers"
+    ]
+   ]
+  },
+  "Doğrusal sınıflandırıcı, katalog etiketi": {
+   "tum": 0.7170582226762002,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.7924528301886793,
+    "kesinlik": 0.3620689655172414
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.358974358974359,
+    "kesinlik": 0.7368421052631579
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.8571428571428571,
+    "kesinlik": 0.782608695652174
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.6721311475409836,
+    "kesinlik": 0.6307692307692307
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.10869565217391304,
+    "kesinlik": 0.13157894736842105
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.9,
+    "kesinlik": 0.7397260273972602
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.7833333333333333,
+    "kesinlik": 0.6527777777777778
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.8333333333333334,
+    "kesinlik": 0.8333333333333334
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.8,
+    "kesinlik": 0.9056603773584906
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.7666666666666667,
+    "kesinlik": 0.8518518518518519
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.8666666666666667,
+    "kesinlik": 0.8387096774193549
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.95,
+    "kesinlik": 0.890625
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.9833333333333333,
+    "kesinlik": 0.9672131147540983
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.7666666666666667,
+    "kesinlik": 0.6052631578947368
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.9298245614035088
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.8666666666666667,
+    "kesinlik": 0.8253968253968254
+   },
+   "ust": 0.5726141078838174,
+   "ust_grubu": 0.9087136929460581,
+   "diger": 0.7642276422764228,
+   "dengeli": 0.6771887136678217,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 6,
+     "sweater": 42,
+     "t-shirt": 4,
+     "shirt": 1
+    },
+    "cardigan": {
+     "diğer": 9,
+     "sweater": 16,
+     "cardigan": 14
+    },
+    "sweatshirt": {
+     "sweatshirt": 36,
+     "t-shirt": 3,
+     "diğer": 2,
+     "sweater": 1
+    },
+    "t-shirt": {
+     "t-shirt": 41,
+     "diğer": 8,
+     "shirt": 6,
+     "sweater": 5,
+     "sweatshirt": 1
+    },
+    "shirt": {
+     "sweater": 36,
+     "shirt": 5,
+     "diğer": 3,
+     "sweatshirt": 1,
+     "t-shirt": 1
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "sweater"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "jacket"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "sweater"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "heels"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "trousers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "trousers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "heels"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "loafers"
+    ]
+   ]
+  },
+  "Doğrusal sınıflandırıcı, temiz etiket": {
+   "tum": 0.7568947906026557,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.6981132075471698,
+    "kesinlik": 0.5692307692307692
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.8717948717948718,
+    "kesinlik": 0.6538461538461539
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.9047619047619048,
+    "kesinlik": 0.6909090909090909
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.6229508196721312,
+    "kesinlik": 0.6785714285714286
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.45652173913043476,
+    "kesinlik": 0.39622641509433965
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.8032786885245902
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.8,
+    "kesinlik": 0.6075949367088608
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.8333333333333334,
+    "kesinlik": 0.8620689655172413
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.8596491228070176
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.8833333333333333
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.8548387096774194
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.9833333333333333,
+    "kesinlik": 0.8939393939393939
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.9833333333333333,
+    "kesinlik": 0.9516129032258065
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.8166666666666667,
+    "kesinlik": 0.6125
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.8333333333333334,
+    "kesinlik": 0.9433962264150944
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.9,
+    "kesinlik": 0.9
+   },
+   "ust": 0.6970954356846473,
+   "ust_grubu": 0.91701244813278,
+   "diger": 0.7764227642276422,
+   "dengeli": 0.7280079190503618,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 8,
+     "sweater": 37,
+     "cardigan": 2,
+     "t-shirt": 2,
+     "shirt": 3,
+     "diğer": 1
+    },
+    "cardigan": {
+     "diğer": 5,
+     "cardigan": 34
+    },
+    "sweatshirt": {
+     "sweatshirt": 38,
+     "t-shirt": 2,
+     "cardigan": 1,
+     "sweater": 1
+    },
+    "t-shirt": {
+     "t-shirt": 38,
+     "shirt": 9,
+     "diğer": 8,
+     "sweater": 4,
+     "sweatshirt": 2
+    },
+    "shirt": {
+     "shirt": 21,
+     "sweater": 19,
+     "diğer": 6
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "jacket"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sweater"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "sweater"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "loafers"
+    ]
+   ]
+  },
+  "SegFormer kırpık + doğrusal": {
+   "tum": 0.4341164453524004,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.22641509433962265,
+    "kesinlik": 0.2926829268292683
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.5384615384615384,
+    "kesinlik": 0.25925925925925924
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.6428571428571429,
+    "kesinlik": 0.6136363636363636
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.3114754098360656,
+    "kesinlik": 0.7037037037037037
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.34782608695652173,
+    "kesinlik": 0.3137254901960784
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.6666666666666666,
+    "kesinlik": 0.5633802816901409
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.8,
+    "kesinlik": 0.3221476510067114
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.38333333333333336,
+    "kesinlik": 0.6388888888888888
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.6166666666666667,
+    "kesinlik": 0.37373737373737376
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.06666666666666667,
+    "kesinlik": 0.4444444444444444
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.23333333333333334,
+    "kesinlik": 0.5833333333333334
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.7666666666666667,
+    "kesinlik": 0.5168539325842697
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.75,
+    "kesinlik": 0.3082191780821918
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.21666666666666667,
+    "kesinlik": 0.6842105263157895
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.5333333333333333,
+    "kesinlik": 0.7272727272727273
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.4666666666666667,
+    "kesinlik": 0.5714285714285714
+   },
+   "ust": 0.3941908713692946,
+   "ust_grubu": 0.7178423236514523,
+   "diger": 0.44715447154471544,
+   "dengeli": 0.420390848469494,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 6,
+     "sweater": 12,
+     "diğer": 8,
+     "cardigan": 22,
+     "shirt": 4,
+     "t-shirt": 1
+    },
+    "cardigan": {
+     "diğer": 14,
+     "cardigan": 21,
+     "sweater": 1,
+     "shirt": 2,
+     "sweatshirt": 1
+    },
+    "sweatshirt": {
+     "sweatshirt": 27,
+     "diğer": 11,
+     "sweater": 2,
+     "t-shirt": 1,
+     "cardigan": 1
+    },
+    "t-shirt": {
+     "sweater": 4,
+     "diğer": 22,
+     "shirt": 8,
+     "t-shirt": 19,
+     "cardigan": 6,
+     "sweatshirt": 2
+    },
+    "shirt": {
+     "shirt": 16,
+     "diğer": 13,
+     "sweater": 14,
+     "cardigan": 1,
+     "sweatshirt": 1,
+     "t-shirt": 1
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "jacket"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "sweater"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "jacket"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "jacket"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "flats"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "t-shirt"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "t-shirt"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "loafers"
+    ]
+   ]
+  },
+  "SegFormer kırpık + komşu": {
+   "tum": 0.4964249233912155,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.6415094339622641,
+    "kesinlik": 0.5862068965517241
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.46153846153846156,
+    "kesinlik": 0.5454545454545454
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.7380952380952381,
+    "kesinlik": 0.5740740740740741
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.4426229508196721,
+    "kesinlik": 0.47368421052631576
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.5217391304347826,
+    "kesinlik": 0.42105263157894735
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.65,
+    "kesinlik": 0.6290322580645161
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.7666666666666667,
+    "kesinlik": 0.3382352941176471
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.6833333333333333,
+    "kesinlik": 0.4939759036144578
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.4166666666666667,
+    "kesinlik": 0.5102040816326531
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.26666666666666666,
+    "kesinlik": 0.5925925925925926
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.03333333333333333,
+    "kesinlik": 0.5
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.017543859649122806,
+    "kesinlik": 1.0
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.5,
+    "kesinlik": 0.6818181818181818
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.6666666666666666,
+    "kesinlik": 0.625
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.9333333333333333,
+    "kesinlik": 0.29473684210526313
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.45,
+    "kesinlik": 0.9
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.48333333333333334,
+    "kesinlik": 0.9666666666666667
+   },
+   "ust": 0.5560165975103735,
+   "ust_grubu": 0.8132780082987552,
+   "diger": 0.47696476964769646,
+   "dengeli": 0.4818360596944189,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 7,
+     "sweater": 34,
+     "diğer": 4,
+     "t-shirt": 5,
+     "shirt": 1,
+     "cardigan": 2
+    },
+    "cardigan": {
+     "diğer": 12,
+     "cardigan": 18,
+     "shirt": 2,
+     "sweater": 4,
+     "sweatshirt": 3
+    },
+    "sweatshirt": {
+     "sweatshirt": 31,
+     "diğer": 4,
+     "t-shirt": 3,
+     "sweater": 2,
+     "shirt": 1,
+     "cardigan": 1
+    },
+    "t-shirt": {
+     "t-shirt": 27,
+     "diğer": 21,
+     "cardigan": 2,
+     "shirt": 7,
+     "sweater": 2,
+     "sweatshirt": 2
+    },
+    "shirt": {
+     "shirt": 24,
+     "sweater": 12,
+     "diğer": 4,
+     "t-shirt": 3,
+     "cardigan": 1,
+     "sweatshirt": 2
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "shirt"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "shirt"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "trousers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "boots"
+    ]
+   ]
+  },
+  "Birleşik (güven skorları)": {
+   "tum": 0.7906026557711952,
+   "tahmin_verilen": 1.0,
+   "sweater": {
+    "n": 53,
+    "bulma": 0.7358490566037735,
+    "kesinlik": 0.8863636363636364
+   },
+   "cardigan": {
+    "n": 39,
+    "bulma": 0.9487179487179487,
+    "kesinlik": 0.5522388059701493
+   },
+   "sweatshirt": {
+    "n": 42,
+    "bulma": 0.9047619047619048,
+    "kesinlik": 0.8260869565217391
+   },
+   "t-shirt": {
+    "n": 61,
+    "bulma": 0.6557377049180327,
+    "kesinlik": 0.8695652173913043
+   },
+   "shirt": {
+    "n": 46,
+    "bulma": 0.8695652173913043,
+    "kesinlik": 0.8695652173913043
+   },
+   "jacket": {
+    "n": 60,
+    "bulma": 0.7166666666666667,
+    "kesinlik": 0.8775510204081632
+   },
+   "trousers": {
+    "n": 60,
+    "bulma": 0.8666666666666667,
+    "kesinlik": 0.5473684210526316
+   },
+   "dress": {
+    "n": 60,
+    "bulma": 0.9333333333333333,
+    "kesinlik": 0.8235294117647058
+   },
+   "skirt": {
+    "n": 60,
+    "bulma": 0.9166666666666666,
+    "kesinlik": 0.8088235294117647
+   },
+   "shorts": {
+    "n": 60,
+    "bulma": 0.9,
+    "kesinlik": 0.8307692307692308
+   },
+   "jumpsuit": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.8688524590163934
+   },
+   "leggings": {
+    "n": 57,
+    "bulma": 0.0,
+    "kesinlik": 0.0
+   },
+   "sneakers": {
+    "n": 60,
+    "bulma": 0.9666666666666667,
+    "kesinlik": 0.9354838709677419
+   },
+   "boots": {
+    "n": 60,
+    "bulma": 0.95,
+    "kesinlik": 0.9344262295081968
+   },
+   "sandals": {
+    "n": 21,
+    "bulma": 1.0,
+    "kesinlik": 0.45652173913043476
+   },
+   "flats": {
+    "n": 60,
+    "bulma": 0.35,
+    "kesinlik": 0.875
+   },
+   "heels": {
+    "n": 60,
+    "bulma": 0.8833333333333333,
+    "kesinlik": 0.8833333333333333
+   },
+   "loafers": {
+    "n": 60,
+    "bulma": 0.95,
+    "kesinlik": 0.8382352941176471
+   },
+   "ust": 0.8049792531120332,
+   "ust_grubu": 0.8755186721991701,
+   "diger": 0.7859078590785907,
+   "dengeli": 0.8017388055033128,
+   "karisiklik": {
+    "sweater": {
+     "sweatshirt": 5,
+     "sweater": 39,
+     "t-shirt": 1,
+     "cardigan": 5,
+     "diğer": 3
+    },
+    "cardigan": {
+     "cardigan": 37,
+     "diğer": 2
+    },
+    "sweatshirt": {
+     "sweatshirt": 38,
+     "t-shirt": 1,
+     "cardigan": 1,
+     "diğer": 2
+    },
+    "t-shirt": {
+     "t-shirt": 40,
+     "diğer": 19,
+     "shirt": 2
+    },
+    "shirt": {
+     "shirt": 40,
+     "diğer": 4,
+     "sweater": 1,
+     "t-shirt": 1
+    }
+   },
+   "gercek": [
+    [
+     "223dad0ebc38",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "52941c048c96",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "80b5f9960f3f:r3",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "ae41729e9528:r3",
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "a68247661",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "2f6dec657153",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "093c38e3443a",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4288a5ad9f30",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "0f08bae4ea9c",
+     "sweater",
+     "sweater"
+    ],
+    [
+     "4cda3a4cc296",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "5a83c201b32a:r1",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "e74b9fc0754b:full",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "13aa09fe8407",
+     "shirt",
+     "shirt"
+    ],
+    [
+     "fe84e42b7420:base",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "7abc91c62c78:r1",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "127520bb9502",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "b3701bf0b614",
+     "jacket",
+     "jacket"
+    ],
+    [
+     "862585fecead:r8",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "d76850a3ad0a",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "f8e6fc077036",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "5486f9faf1ba:r3",
+     "trousers",
+     "trousers"
+    ],
+    [
+     "983129ac1194",
+     "dress",
+     "dress"
+    ],
+    [
+     "01429aaa6213",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "cf027c9b641f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "3e074cad920f",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "6ab6ed1c1250",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "175f89038892",
+     "sneakers",
+     "loafers"
+    ],
+    [
+     "1918f6669061",
+     "sneakers",
+     "sneakers"
+    ],
+    [
+     "test.jpg",
+     "boots",
+     "boots"
+    ],
+    [
+     "67c37d41ca5b",
+     "shoes",
+     "loafers"
+    ]
+   ]
+  }
+ },
+ "bes_sinif": {
+  "CLIP sıfır-örnek, basit metin": {
+   "dogruluk": 0.6473029045643154,
+   "sweater": 0.39622641509433965,
+   "cardigan": 0.7948717948717948,
+   "sweatshirt": 0.6666666666666666,
+   "t-shirt": 0.6557377049180327,
+   "shirt": 0.782608695652174,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "shirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  },
+  "CLIP sıfır-örnek, ayrıntılı metin": {
+   "dogruluk": 0.7883817427385892,
+   "sweater": 0.5283018867924528,
+   "cardigan": 0.9487179487179487,
+   "sweatshirt": 0.6666666666666666,
+   "t-shirt": 0.9672131147540983,
+   "shirt": 0.8260869565217391,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "shirt"
+    ],
+    [
+     "sweater",
+     "t-shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  },
+  "FashionCLIP sıfır-örnek, basit": {
+   "dogruluk": 0.8215767634854771,
+   "sweater": 0.8679245283018868,
+   "cardigan": 1.0,
+   "sweatshirt": 0.5952380952380952,
+   "t-shirt": 0.7540983606557377,
+   "shirt": 0.9130434782608695,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  },
+  "FashionCLIP sıfır-örnek, ayrıntılı": {
+   "dogruluk": 0.9128630705394191,
+   "sweater": 0.8867924528301887,
+   "cardigan": 1.0,
+   "sweatshirt": 0.7619047619047619,
+   "t-shirt": 0.9672131147540983,
+   "shirt": 0.9347826086956522,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  },
+  "Ağırlıklı komşu, katalog etiketi": {
+   "dogruluk": 0.6556016597510373,
+   "sweater": 0.6981132075471698,
+   "cardigan": 0.717948717948718,
+   "sweatshirt": 0.8809523809523809,
+   "t-shirt": 0.7868852459016393,
+   "shirt": 0.17391304347826086,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "t-shirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "t-shirt"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ]
+   ]
+  },
+  "Ağırlıklı komşu, temiz etiket": {
+   "dogruluk": 0.8215767634854771,
+   "sweater": 0.7547169811320755,
+   "cardigan": 0.8717948717948718,
+   "sweatshirt": 0.7619047619047619,
+   "t-shirt": 0.8852459016393442,
+   "shirt": 0.8260869565217391,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  },
+  "Doğrusal sınıflandırıcı, katalog etiketi": {
+   "dogruluk": 0.6058091286307054,
+   "sweater": 0.7924528301886793,
+   "cardigan": 0.4358974358974359,
+   "sweatshirt": 0.8571428571428571,
+   "t-shirt": 0.7540983606557377,
+   "shirt": 0.10869565217391304,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ]
+   ]
+  },
+  "Doğrusal sınıflandırıcı, temiz etiket": {
+   "dogruluk": 0.7468879668049793,
+   "sweater": 0.6981132075471698,
+   "cardigan": 0.9743589743589743,
+   "sweatshirt": 0.9047619047619048,
+   "t-shirt": 0.7377049180327869,
+   "shirt": 0.4782608695652174,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  },
+  "SegFormer kırpık + doğrusal": {
+   "dogruluk": 0.47717842323651455,
+   "sweater": 0.24528301886792453,
+   "cardigan": 0.7692307692307693,
+   "sweatshirt": 0.7857142857142857,
+   "t-shirt": 0.3442622950819672,
+   "shirt": 0.391304347826087,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ]
+   ]
+  },
+  "SegFormer kırpık + komşu": {
+   "dogruluk": 0.6473029045643154,
+   "sweater": 0.660377358490566,
+   "cardigan": 0.6410256410256411,
+   "sweatshirt": 0.7619047619047619,
+   "t-shirt": 0.6065573770491803,
+   "shirt": 0.5869565217391305,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  },
+  "Birleşik (güven skorları)": {
+   "dogruluk": 0.9004149377593361,
+   "sweater": 0.7735849056603774,
+   "cardigan": 1.0,
+   "sweatshirt": 0.9523809523809523,
+   "t-shirt": 0.9016393442622951,
+   "shirt": 0.9130434782608695,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  },
+  "Görüntü işleme özellikleri": {
+   "dogruluk": 0.5933609958506224,
+   "sweater": 0.6037735849056604,
+   "cardigan": 0.717948717948718,
+   "sweatshirt": 0.7857142857142857,
+   "t-shirt": 0.5901639344262295,
+   "shirt": 0.30434782608695654,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "sweatshirt"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ]
+   ]
+  },
+  "Görüntü işleme + SegFormer parçaları": {
+   "dogruluk": 0.7053941908713693,
+   "sweater": 0.6226415094339622,
+   "cardigan": 0.9230769230769231,
+   "sweatshirt": 0.8095238095238095,
+   "t-shirt": 0.6557377049180327,
+   "shirt": 0.5869565217391305,
+   "gercek_ust": [
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "sweater",
+     "sweater"
+    ],
+    [
+     "sweater",
+     "sweatshirt"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "sweater"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ],
+    [
+     "shirt",
+     "shirt"
+    ]
+   ]
+  }
+ },
+ "guven": {
+  "0.8": {
+   "esik": [
+    0.3839466588959632,
+    0.26798958156594094
+   ],
+   "kapsam": 0.9683350357507661,
+   "kesinlik": 0.8059071729957806,
+   "tur_bazinda": {
+    "sweater": [
+     0.9622641509433962,
+     0.7647058823529411
+    ],
+    "cardigan": [
+     0.9743589743589743,
+     0.9473684210526315
+    ],
+    "sweatshirt": [
+     0.9761904761904762,
+     0.9024390243902439
+    ],
+    "t-shirt": [
+     0.8852459016393442,
+     0.6851851851851852
+    ],
+    "shirt": [
+     1.0,
+     0.8695652173913043
+    ],
+    "jacket": [
+     0.9333333333333333,
+     0.7678571428571429
+    ],
+    "trousers": [
+     0.95,
+     0.8771929824561403
+    ],
+    "dress": [
+     0.9833333333333333,
+     0.9322033898305084
+    ],
+    "skirt": [
+     0.9833333333333333,
+     0.9152542372881356
+    ],
+    "shorts": [
+     0.9666666666666667,
+     0.9310344827586207
+    ],
+    "jumpsuit": [
+     0.9833333333333333,
+     0.8983050847457628
+    ],
+    "leggings": [
+     0.9298245614035088,
+     0.0
+    ],
+    "sneakers": [
+     1.0,
+     0.9666666666666667
+    ],
+    "boots": [
+     1.0,
+     0.95
+    ],
+    "sandals": [
+     0.9523809523809523,
+     1.0
+    ],
+    "flats": [
+     0.9666666666666667,
+     0.3620689655172414
+    ],
+    "heels": [
+     0.9833333333333333,
+     0.8983050847457628
+    ],
+    "loafers": [
+     1.0,
+     0.95
+    ]
+   }
+  },
+  "0.85": {
+   "esik": [
+    0.4985898868694516,
+    0.4387880707341963
+   ],
+   "kapsam": 0.8610827374872319,
+   "kesinlik": 0.8529062870699882,
+   "tur_bazinda": {
+    "sweater": [
+     0.7924528301886793,
+     0.8333333333333334
+    ],
+    "cardigan": [
+     0.8974358974358975,
+     0.9714285714285714
+    ],
+    "sweatshirt": [
+     0.7857142857142857,
+     0.9393939393939394
+    ],
+    "t-shirt": [
+     0.7377049180327869,
+     0.7333333333333333
+    ],
+    "shirt": [
+     0.8913043478260869,
+     0.926829268292683
+    ],
+    "jacket": [
+     0.8166666666666667,
+     0.7755102040816326
+    ],
+    "trousers": [
+     0.9166666666666666,
+     0.9090909090909091
+    ],
+    "dress": [
+     0.9666666666666667,
+     0.9482758620689655
+    ],
+    "skirt": [
+     0.9333333333333333,
+     0.9464285714285714
+    ],
+    "shorts": [
+     0.85,
+     0.9803921568627451
+    ],
+    "jumpsuit": [
+     0.9833333333333333,
+     0.8983050847457628
+    ],
+    "leggings": [
+     0.631578947368421,
+     0.0
+    ],
+    "sneakers": [
+     0.9833333333333333,
+     0.9661016949152542
+    ],
+    "boots": [
+     0.9833333333333333,
+     0.9661016949152542
+    ],
+    "sandals": [
+     0.47619047619047616,
+     1.0
+    ],
+    "flats": [
+     0.7,
+     0.42857142857142855
+    ],
+    "heels": [
+     0.9,
+     0.9259259259259259
+    ],
+    "loafers": [
+     0.9833333333333333,
+     0.9661016949152542
+    ]
+   }
+  },
+  "0.9": {
+   "esik": [
+    0.5805888368942792,
+    0.531390832138638
+   ],
+   "kapsam": 0.7640449438202247,
+   "kesinlik": 0.8903743315508021,
+   "tur_bazinda": {
+    "sweater": [
+     0.660377358490566,
+     0.9142857142857143
+    ],
+    "cardigan": [
+     0.8717948717948718,
+     0.9705882352941176
+    ],
+    "sweatshirt": [
+     0.7619047619047619,
+     0.9375
+    ],
+    "t-shirt": [
+     0.5573770491803278,
+     0.8235294117647058
+    ],
+    "shirt": [
+     0.8043478260869565,
+     0.918918918918919
+    ],
+    "jacket": [
+     0.6666666666666666,
+     0.825
+    ],
+    "trousers": [
+     0.75,
+     0.9777777777777777
+    ],
+    "dress": [
+     0.9,
+     0.9814814814814815
+    ],
+    "skirt": [
+     0.8333333333333334,
+     0.98
+    ],
+    "shorts": [
+     0.7,
+     0.9761904761904762
+    ],
+    "jumpsuit": [
+     0.95,
+     0.9122807017543859
+    ],
+    "leggings": [
+     0.543859649122807,
+     0.0
+    ],
+    "sneakers": [
+     0.9666666666666667,
+     0.9655172413793104
+    ],
+    "boots": [
+     0.95,
+     0.9824561403508771
+    ],
+    "sandals": [
+     0.38095238095238093,
+     1.0
+    ],
+    "flats": [
+     0.48333333333333334,
+     0.4827586206896552
+    ],
+    "heels": [
+     0.85,
+     0.9607843137254902
+    ],
+    "loafers": [
+     0.9,
+     1.0
+    ]
+   }
+  }
+ },
+ "sure_s": {
+  "metin_clip_basit": 0.575561583002127,
+  "metin_clip_ayrintili": 0.3552525000013702,
+  "metin_fc_basit": 0.5424029169989808,
+  "metin_fc_ayrintili": 0.33343083299769205,
+  "komşu araması": 0.0543285959000059,
+  "doğrusal": 1.6745900211390108e-05,
+  "sıfır-örnek (metin hazır)": 6.841699723736383e-06,
+  "segformer_cikarim": 0.14088387499941746,
+  "goruntu_isleme": 0.008290083998872433
+ },
+ "agirliklar": {
+  "katlar": [
+   [
+    [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    0
+   ],
+   [
+    [
+     2,
+     1,
+     2,
+     2,
+     0
+    ],
+    0.2
+   ]
+  ],
+  "son": [
+   [
+    2,
+    0,
+    2,
+    1,
+    1
+   ],
+   0
+  ],
+  "sira": [
+   "Doğrusal sınıflandırıcı, temiz etiket",
+   "Ağırlıklı komşu, temiz etiket",
+   "FashionCLIP sıfır-örnek, ayrıntılı",
+   "CLIP sıfır-örnek, ayrıntılı metin",
+   "SegFormer kırpık + doğrusal"
+  ]
+ },
+ "test_sayisi": {
+  "cardigan": 39,
+  "sweatshirt": 42,
+  "shirt": 46,
+  "t-shirt": 61,
+  "sweater": 53,
+  "jacket": 60,
+  "trousers": 60,
+  "dress": 60,
+  "skirt": 60,
+  "shorts": 60,
+  "jumpsuit": 60,
+  "leggings": 57,
+  "sneakers": 60,
+  "boots": 60,
+  "sandals": 21,
+  "flats": 60,
+  "heels": 60,
+  "loafers": 60
+ }
+}

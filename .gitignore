@@ -249,3 +249,8 @@ Thumbs.db
 # Gizli bilgiler
 .env
 .streamlit/secrets.toml
+# Yerel arsiv ve eski talimat kopyalari (GitHub'a gonderilmez)
+/arsiv-yerel/
+CLAUDE-guncel.md
+ILK-PROMPT-guncel.txt
+AGENTS-guncel.md.yedek

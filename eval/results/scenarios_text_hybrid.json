@@ -1,0 +1,632 @@
+[
+  {
+    "tip": "metin",
+    "sorgu": "kırmızı kazak",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.6,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "kırmızı kazak",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.9,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah elbise",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah elbise",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "mavi kot pantolon",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.6,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "mavi kot pantolon",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.8,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "beyaz tişört",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.5,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "beyaz tişört",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "yeşil ceket",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.6,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "yeşil ceket",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.8,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah deri bot",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 0.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah deri bot",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 0.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "beyaz spor ayakkabı",
+    "sistem": "varsayilan",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "beyaz spor ayakkabı",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 0.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "kahverengi loafer",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 0.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "kahverengi loafer",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 0.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah topuklu ayakkabı",
+    "sistem": "varsayilan",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah topuklu ayakkabı",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 0.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "pembe etek",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.7,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "pembe etek",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 0.9,
+    "piksel": 0.7,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "gri hırka",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "gri hırka",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "mor bluz",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "mor bluz",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "lacivert gömlek",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.5,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "lacivert gömlek",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.7,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah sandalet",
+    "sistem": "varsayilan",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah sandalet",
+    "sistem": "piksel_bayragi",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "bej pantolon",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.9,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "bej pantolon",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 0.8,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "kırmızı elbise",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.9,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "kırmızı elbise",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "sarı etek",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.5,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "sarı etek",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 0.8,
+    "piksel": 0.7,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "turuncu kazak",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.3,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "turuncu kazak",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.7,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "mavi gömlek",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.5,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "mavi gömlek",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.7,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "gri sweatshirt",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.9,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "gri sweatshirt",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah olmayan elbise",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.7,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "siyah olmayan elbise",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.7,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "beyaz olmayan tişört",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.6,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "beyaz olmayan tişört",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.6,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "topuksuz ayakkabı",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "topuksuz ayakkabı",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "çiçek desenli elbise",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "metin",
+    "sorgu": "çiçek desenli elbise",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "dresses/White + 'mor'",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "dresses/White + 'mor'",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.1,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "pants/Black + 'mavi'",
+    "sistem": "varsayilan",
+    "tur": 0.3,
+    "etiket": 0.3,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "pants/Black + 'mavi'",
+    "sistem": "piksel_bayragi",
+    "tur": 0.1,
+    "etiket": 0.1,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "tees/White + 'siyah'",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.6,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "tees/White + 'siyah'",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "jackets/Black + 'kahverengi'",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.5,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "jackets/Black + 'kahverengi'",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.9,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "skirts/Black + 'kırmızı'",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.5,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "skirts/Black + 'kırmızı'",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 1.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "sweaters/Navy + 'gri'",
+    "sistem": "varsayilan",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "sweaters/Navy + 'gri'",
+    "sistem": "piksel_bayragi",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "dresses/Black + 'yeşil'",
+    "sistem": "varsayilan",
+    "tur": 0.3,
+    "etiket": 0.3,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "dresses/Black + 'yeşil'",
+    "sistem": "piksel_bayragi",
+    "tur": 0.5,
+    "etiket": 0.5,
+    "piksel": 0.1,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "tees/Black + 'beyaz'",
+    "sistem": "varsayilan",
+    "tur": 0.5,
+    "etiket": 0.5,
+    "piksel": 0.3,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "tees/Black + 'beyaz'",
+    "sistem": "piksel_bayragi",
+    "tur": 0.2,
+    "etiket": 0.2,
+    "piksel": 0.2,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "cardigans/Cream + 'siyah'",
+    "sistem": "varsayilan",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "cardigans/Cream + 'siyah'",
+    "sistem": "piksel_bayragi",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "blouses/White + 'pembe'",
+    "sistem": "varsayilan",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "blouses/White + 'pembe'",
+    "sistem": "piksel_bayragi",
+    "tur": 1.0,
+    "etiket": 1.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "pants/Navy + 'bej'",
+    "sistem": "varsayilan",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  },
+  {
+    "tip": "hibrit",
+    "sorgu": "pants/Navy + 'bej'",
+    "sistem": "piksel_bayragi",
+    "tur": 0.0,
+    "etiket": 0.0,
+    "piksel": 0.0,
+    "n": 10
+  }
+]

@@ -1,0 +1,199 @@
+[
+ {
+  "sorgu": "siyah gomlek + cizgili (desen)",
+  "kaynak_hedef": [
+   "kind",
+   "shirt"
+  ],
+  "once": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "shirt": 10
+   },
+   "gruplar": {
+    "upper": 10
+   },
+   "ayakkabi": 0,
+   "sure_sn": 4.43
+  },
+  "sonra": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "shirt": 10
+   },
+   "gruplar": {
+    "upper": 10
+   },
+   "ayakkabi": 0,
+   "sure_sn": 4.78
+  }
+ },
+ {
+  "sorgu": "karisik ust + cizgili (ayakkabi sizintisi)",
+  "kaynak_hedef": [
+   "group",
+   "upper"
+  ],
+  "once": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "heels": 4,
+    "cardigan": 1,
+    "skirt": 1,
+    "boots": 1,
+    "sneakers": 1,
+    "loafers": 2
+   },
+   "gruplar": {
+    "shoes": 8,
+    "upper": 1,
+    "bottoms": 1
+   },
+   "ayakkabi": 8,
+   "sure_sn": 4.02
+  },
+  "sonra": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "cardigan": 4,
+    "shirt": 1,
+    "sweater": 3,
+    "t-shirt": 1,
+    "skirt": 1
+   },
+   "gruplar": {
+    "upper": 9,
+    "bottoms": 1
+   },
+   "ayakkabi": 0,
+   "sure_sn": 4.06
+  }
+ },
+ {
+  "sorgu": "lacivert pantolon + beyaz (renk)",
+  "kaynak_hedef": [
+   "kind",
+   "trousers"
+  ],
+  "once": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "trousers": 7,
+    "shirt": 1,
+    "t-shirt": 1,
+    "shorts": 1
+   },
+   "gruplar": {
+    "bottoms": 8,
+    "upper": 2
+   },
+   "ayakkabi": 0,
+   "sure_sn": 5.06
+  },
+  "sonra": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "trousers": 9,
+    "t-shirt": 1
+   },
+   "gruplar": {
+    "bottoms": 9,
+    "upper": 1
+   },
+   "ayakkabi": 0,
+   "sure_sn": 5.08
+  }
+ },
+ {
+  "sorgu": "kazak + cizgili (desen)",
+  "kaynak_hedef": [
+   "kind",
+   "sweater"
+  ],
+  "once": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "cardigan": 1,
+    "sweater": 8,
+    "leggings": 1
+   },
+   "gruplar": {
+    "upper": 9,
+    "bottoms": 1
+   },
+   "ayakkabi": 0,
+   "sure_sn": 4.06
+  },
+  "sonra": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "sweater": 10
+   },
+   "gruplar": {
+    "upper": 10
+   },
+   "ayakkabi": 0,
+   "sure_sn": 4.16
+  }
+ },
+ {
+  "sorgu": "ceket + kurklu (malzeme)",
+  "kaynak_hedef": [
+   "kind",
+   "jacket"
+  ],
+  "once": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "jacket": 6,
+    "cardigan": 4
+   },
+   "gruplar": {
+    "upper": 10
+   },
+   "ayakkabi": 0,
+   "sure_sn": 5.37
+  },
+  "sonra": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "jacket": 8,
+    "cardigan": 2
+   },
+   "gruplar": {
+    "upper": 10
+   },
+   "ayakkabi": 0,
+   "sure_sn": 5.18
+  }
+ },
+ {
+  "sorgu": "krem gomlek + siyah (renk)",
+  "kaynak_hedef": [
+   "kind",
+   "shirt"
+  ],
+  "once": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "shirt": 10
+   },
+   "gruplar": {
+    "upper": 10
+   },
+   "ayakkabi": 0,
+   "sure_sn": 5.04
+  },
+  "sonra": {
+   "sonuc_sayisi": 10,
+   "tablo_turleri": {
+    "shirt": 10
+   },
+   "gruplar": {
+    "upper": 10
+   },
+   "ayakkabi": 0,
+   "sure_sn": 5.11
+  }
+ }
+]

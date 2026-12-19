@@ -1,0 +1,846 @@
+{
+ "kazak_mor": {
+  "1": {
+   "path": "data/images/040123.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "2": {
+   "path": "data/images/039392.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "3": {
+   "path": "data/images/039116.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "4": {
+   "path": "data/images/040120.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "5": {
+   "path": "data/images/039804.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "6": {
+   "path": "data/images/039117.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "7": {
+   "path": "data/images/037660.jpg",
+   "in": [
+    "floor06"
+   ]
+  },
+  "8": {
+   "path": "data/images/039390.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "9": {
+   "path": "data/images/038435.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "10": {
+   "path": "data/images/037627.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "11": {
+   "path": "data/images/040173.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "12": {
+   "path": "data/images/038087.jpg",
+   "in": [
+    "floor06"
+   ]
+  },
+  "13": {
+   "path": "data/images/039467.jpg",
+   "in": [
+    "floor06"
+   ]
+  },
+  "14": {
+   "path": "data/images/037623.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "15": {
+   "path": "data/images/039474.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "16": {
+   "path": "data/images/037567.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "17": {
+   "path": "data/images/038440.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "18": {
+   "path": "data/images/039396.jpg",
+   "in": [
+    "floor06"
+   ]
+  },
+  "19": {
+   "path": "data/images/004117.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "20": {
+   "path": "data/images/039470.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "21": {
+   "path": "data/images/040071.jpg",
+   "in": [
+    "floor06"
+   ]
+  },
+  "22": {
+   "path": "data/images/039118.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "23": {
+   "path": "data/images/039005.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "24": {
+   "path": "data/images/039812.jpg",
+   "in": [
+    "floor06"
+   ]
+  }
+ },
+ "kazak_kirmizi": {
+  "1": {
+   "path": "data/images/037724.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "2": {
+   "path": "data/images/039331.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "3": {
+   "path": "data/images/037994.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "4": {
+   "path": "data/images/038985.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "5": {
+   "path": "data/images/040104.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "6": {
+   "path": "data/images/037538.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "7": {
+   "path": "data/images/039772.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "8": {
+   "path": "data/images/039491.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "9": {
+   "path": "data/images/039267.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "10": {
+   "path": "data/images/039396.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "11": {
+   "path": "data/images/040071.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "12": {
+   "path": "data/images/037541.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "13": {
+   "path": "data/images/039904.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "14": {
+   "path": "data/images/040100.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "15": {
+   "path": "data/images/037692.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "16": {
+   "path": "data/images/039776.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "17": {
+   "path": "data/images/038405.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  }
+ },
+ "kazak_mavi": {
+  "1": {
+   "path": "data/images/039920.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "2": {
+   "path": "data/images/037623.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "3": {
+   "path": "data/images/039919.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "4": {
+   "path": "data/images/039333.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "5": {
+   "path": "data/images/039323.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "6": {
+   "path": "data/images/039702.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "7": {
+   "path": "data/images/038302.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "8": {
+   "path": "data/images/039699.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "9": {
+   "path": "data/images/039533.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "10": {
+   "path": "data/images/038689.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "11": {
+   "path": "data/images/038908.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "12": {
+   "path": "data/images/038701.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "13": {
+   "path": "data/images/038543.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "14": {
+   "path": "data/images/040186.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  }
+ },
+ "gomlek_cizgili": {
+  "1": {
+   "path": "data/images/002021.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "2": {
+   "path": "data/images/001882.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "3": {
+   "path": "data/images/002515.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "4": {
+   "path": "data/images/002257.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "5": {
+   "path": "data/images/002168.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "6": {
+   "path": "data/images/002514.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "7": {
+   "path": "data/images/002225.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "8": {
+   "path": "data/images/002264.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "9": {
+   "path": "data/images/001859.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "10": {
+   "path": "data/images/002372.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "11": {
+   "path": "data/images/002510.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "12": {
+   "path": "data/images/001864.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "13": {
+   "path": "data/images/001923.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "14": {
+   "path": "data/images/001869.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "15": {
+   "path": "data/images/002490.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "16": {
+   "path": "data/images/001942.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "17": {
+   "path": "data/images/002441.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "18": {
+   "path": "data/images/002279.jpg",
+   "in": [
+    "once"
+   ]
+  }
+ },
+ "pantolon_gri": {
+  "1": {
+   "path": "data/images/001776.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "2": {
+   "path": "data/images/000143.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "3": {
+   "path": "data/images/001135.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "4": {
+   "path": "data/images/001215.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "5": {
+   "path": "data/images/001317.jpg",
+   "in": [
+    "floor06"
+   ]
+  },
+  "6": {
+   "path": "data/images/001097.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "7": {
+   "path": "data/images/000990.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "8": {
+   "path": "data/images/001457.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "9": {
+   "path": "data/images/001537.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "10": {
+   "path": "data/images/028386.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "11": {
+   "path": "data/images/001661.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "12": {
+   "path": "data/images/001123.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "13": {
+   "path": "data/images/001785.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "14": {
+   "path": "data/images/001324.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "15": {
+   "path": "data/images/000111.jpg",
+   "in": [
+    "full"
+   ]
+  },
+  "16": {
+   "path": "data/images/001140.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "17": {
+   "path": "data/images/000114.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "18": {
+   "path": "data/images/028891.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "19": {
+   "path": "data/images/028504.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "20": {
+   "path": "data/images/001775.jpg",
+   "in": [
+    "once",
+    "floor06"
+   ]
+  },
+  "21": {
+   "path": "data/images/001100.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  }
+ },
+ "ceket_deri": {
+  "1": {
+   "path": "data/images/027682.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "2": {
+   "path": "data/images/000456.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "3": {
+   "path": "data/images/027271.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "4": {
+   "path": "data/images/026805.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "5": {
+   "path": "data/images/026636.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "6": {
+   "path": "data/images/000620.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "7": {
+   "path": "data/images/000816.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "8": {
+   "path": "data/images/026505.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "9": {
+   "path": "data/images/026731.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "10": {
+   "path": "data/images/027280.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "11": {
+   "path": "data/images/000539.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "12": {
+   "path": "data/images/000631.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "13": {
+   "path": "data/images/026834.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  }
+ },
+ "ayakkabi_suet": {
+  "1": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/etnies/7846830.369435.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "2": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/etnies/7733347.151.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "3": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Pro-Keds/7917326.513.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "4": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/etnies/7354539.257631.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "5": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste Kids/8022005.226675.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "6": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Vans/7931232.9.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "7": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8081963.3.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "8": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/DVS Shoe Company/7992284.361427.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "9": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/PF Flyers/7186908.487.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "10": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/PF Flyers/7162892.392381.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "11": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8050124.345947.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "12": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Globe/7809175.36232.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "13": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/DC/8078048.3132.jpg",
+   "in": [
+    "once"
+   ]
+  },
+  "14": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Lacoste/8050326.29103.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "15": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/Converse/7156062.513.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  },
+  "16": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/PF Flyers/7162892.487.jpg",
+   "in": [
+    "once",
+    "full",
+    "floor06"
+   ]
+  },
+  "17": {
+   "path": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/PUMA/7838304.374722.jpg",
+   "in": [
+    "full",
+    "floor06"
+   ]
+  }
+ }
+}
