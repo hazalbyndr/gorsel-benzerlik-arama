@@ -1,0 +1,11 @@
+{
+  "vektor": 102612,
+  "boyut": 768,
+  "eksik": 3,
+  "sayilar_esit": true,
+  "katalog_sirasi_dogru": true,
+  "tum_dosyalar_diskte": true,
+  "vektorler_sonlu_ve_birim": true,
+  "bagimsiz_200_ornek_min_kosinus": 0.9999997615814209,
+  "kendini_ilk_sirada_bulma": 1.0
+}

@@ -7,17 +7,27 @@ TURKISH_FOLD = str.maketrans("çğışöüÇĞİŞÖÜ", "cgisouCGISOU")
 # Canonical values also match English catalog color labels.
 COLORS = {
     "black": ("siyah", "black"),
-    "white": ("beyaz", "white", "ivory", "cream", "ekru", "krem", "off white"),
-    "purple": ("mor", "lila", "lavanta", "purple", "lilac", "lavender", "violet", "plum", "mauve", "magenta"),
-    "blue": ("mavi", "lacivert", "gok mavisi", "blue", "navy", "indigo", "teal", "turkuaz", "aqua"),
-    "red": ("kirmizi", "bordo", "red", "burgundy", "wine", "scarlet", "maroon"),
+    "white": ("beyaz", "white"),
+    "cream": ("krem", "cream", "ekru", "ivory", "off white", "kirli beyaz"),
+    "purple": ("mor", "lila", "lavanta", "purple", "lilac", "lavender", "violet", "plum", "mauve"),
+    "blue": ("mavi", "gok mavisi", "blue", "indigo", "teal", "turkuaz", "aqua"),
+    "navy": ("lacivert", "koyu mavi", "navy", "navy blue", "dark blue"),
+    "red": ("kirmizi", "red", "scarlet"),
+    "burgundy": ("bordo", "sarap rengi", "burgundy", "wine", "maroon"),
     "green": ("yesil", "haki", "green", "olive", "khaki", "mint", "emerald"),
     "yellow": ("sari", "hardal", "yellow", "mustard"),
     "orange": ("turuncu", "orange", "coral", "rust"),
-    "pink": ("pembe", "fusya", "pink", "fuchsia", "blush"),
+    "pink": ("pembe", "pink", "blush"),
+    "fuchsia": ("fusya", "fuchsia", "magenta", "hot pink", "neon pink"),
     "gray": ("gri", "fume", "gray", "grey", "charcoal"),
     "brown": ("kahverengi", "taba", "brown", "tan", "cognac"),
     "beige": ("bej", "kum rengi", "beige", "taupe", "nude", "sand"),
+}
+
+# Yakin tonlar: tam eslesme sayilmaz, kademeli puanda ve "olmayan" ifadelerinde kullanilir.
+CLOSE_PAIRS = (("red", "burgundy"), ("white", "cream"), ("blue", "navy"), ("pink", "fuchsia"), ("beige", "cream"))
+RELATED_COLORS = {
+    name: {b if a == name else a for a, b in CLOSE_PAIRS if name in (a, b)} for name in COLORS
 }
 
 KINDS = {
@@ -58,6 +68,7 @@ MODIFIERS = {
     "polka dots": ("puantiyeli", "polka dot"),
     "solid color": ("desensiz", "deseni olmayan", "baski olmayan", "baskisiz", "duz renk", "solid color"),
     "patterned": ("desenli", "patterned"),
+    "multicolor": ("cok renkli", "multicolor", "multicolored"),
     "flat heel": ("topuksuz", "topugu olmayan", "topuk olmayan", "flat heel", "duz taban"),
     "heeled": ("topuklu", "yuksek topuklu", "heeled"),
     "faux leather": ("suni deri", "yapay deri"),

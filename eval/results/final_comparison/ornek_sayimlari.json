@@ -1,0 +1,25 @@
+{
+ "giyim": {
+  "Dördü de buldu": 114,
+  "Hiçbiri yok": 67,
+  "Yalnız Marqo": 15,
+  "Yalnız F.CLIP": 0,
+  "F.CLIP kaçırdı": 40,
+  "toplam": 291
+ },
+ "ayakkabi": {
+  "Dördü de buldu": 57,
+  "Hiçbiri yok": 134,
+  "Yalnız Marqo": 10,
+  "Yalnız F.CLIP": 4,
+  "F.CLIP kaçırdı": 33,
+  "toplam": 300
+ },
+ "gercek": {
+  "Hepsi iyi": 3,
+  "Hepsi kötü": 9,
+  "F.CLIP önde": 1,
+  "Marqo önde": 0,
+  "toplam": 34
+ }
+}

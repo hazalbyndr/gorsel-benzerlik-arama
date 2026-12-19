@@ -1,0 +1,72 @@
+{
+ "gomlek_krem": [
+  "full",
+  "once",
+  "score"
+ ],
+ "gomlek_siyah": [
+  "full",
+  "once",
+  "score"
+ ],
+ "gomlek_yesil": [
+  "score",
+  "full",
+  "once"
+ ],
+ "kazak_yesil": [
+  "full",
+  "once",
+  "score"
+ ],
+ "kazak_pembe": [
+  "score",
+  "once",
+  "full"
+ ],
+ "kazak_beyaz": [
+  "score",
+  "full",
+  "once"
+ ],
+ "ceket_gribej": [
+  "once",
+  "full",
+  "score"
+ ],
+ "ceket_siyah": [
+  "score",
+  "full",
+  "once"
+ ],
+ "pantolon_bej": [
+  "full",
+  "score",
+  "once"
+ ],
+ "pantolon_lacivert": [
+  "score",
+  "full",
+  "once"
+ ],
+ "etek_kirmizi": [
+  "score",
+  "full",
+  "once"
+ ],
+ "ayakkabi_lacivert": [
+  "once",
+  "score",
+  "full"
+ ],
+ "ayakkabi_siyah": [
+  "score",
+  "full",
+  "once"
+ ],
+ "ayakkabi_beyaz": [
+  "score",
+  "full",
+  "once"
+ ]
+}

@@ -1,0 +1,621 @@
+{
+  "dogrulama": {
+    "indeks_katalog_sayisi_esit": true,
+    "katalog_satirlari_ayni_sirada": true,
+    "full_position_dogru": true,
+    "tum_dosyalar_diskte": true,
+    "vektorler_sonlu_ve_birim": true,
+    "bagimsiz_200_ornek_min_kosinus": 0.9999997615814209,
+    "kendini_ilk_sirada_bulma": 1.0
+  },
+  "ayni_urun_tum": {
+    "clip": {
+      "hit_at_1": 0.295,
+      "hit_at_10": 0.575,
+      "recall_at_10": 0.2870833333333333,
+      "mrr": 0.3801984126984127
+    },
+    "clip_filtreli": {
+      "hit_at_1": 0.13,
+      "hit_at_10": 0.39,
+      "recall_at_10": 0.13633333333333333,
+      "mrr": 0.21217658730158728
+    },
+    "clip_sistem_tum_gorunum": {
+      "hit_at_1": 0.44,
+      "hit_at_10": 0.65,
+      "recall_at_10": 0.36733333333333335,
+      "mrr": 0.5098115079365079
+    },
+    "clip_sistem": {
+      "hit_at_1": 0.23,
+      "hit_at_10": 0.415,
+      "recall_at_10": 0.15141666666666664,
+      "mrr": 0.2826150793650794
+    },
+    "fc": {
+      "hit_at_1": 0.485,
+      "hit_at_10": 0.805,
+      "recall_at_10": 0.5116666666666667,
+      "mrr": 0.584031746031746
+    },
+    "fc_filtreli": {
+      "hit_at_1": 0.275,
+      "hit_at_10": 0.59,
+      "recall_at_10": 0.23416666666666663,
+      "mrr": 0.37886309523809525
+    },
+    "fc_sistem_tum_gorunum": {
+      "hit_at_1": 0.585,
+      "hit_at_10": 0.835,
+      "recall_at_10": 0.5521666666666667,
+      "mrr": 0.6669603174603175
+    },
+    "fc_sistem": {
+      "hit_at_1": 0.365,
+      "hit_at_10": 0.605,
+      "recall_at_10": 0.23491666666666666,
+      "mrr": 0.4327460317460317
+    }
+  },
+  "bootstrap_ayni_urun_tum": {
+    "fc-clip": {
+      "hit_at_1": {
+        "diff": 0.19,
+        "low": 0.125,
+        "high": 0.255,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.23,
+        "low": 0.16,
+        "high": 0.3,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.22458333333333336,
+        "low": 0.1796666666666667,
+        "high": 0.268,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.20383333333333334,
+        "low": 0.14917688492063494,
+        "high": 0.2588657738095238,
+        "significant": true
+      }
+    },
+    "fc_filtreli-clip_filtreli": {
+      "hit_at_1": {
+        "diff": 0.145,
+        "low": 0.09,
+        "high": 0.205,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.2,
+        "low": 0.13,
+        "high": 0.27,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.09783333333333333,
+        "low": 0.07033333333333333,
+        "high": 0.126,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.16668650793650794,
+        "low": 0.11707852182539683,
+        "high": 0.21828700396825396,
+        "significant": true
+      }
+    },
+    "fc_sistem-clip_sistem": {
+      "hit_at_1": {
+        "diff": 0.135,
+        "low": 0.075,
+        "high": 0.195,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.19,
+        "low": 0.125,
+        "high": 0.255,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.08349999999999999,
+        "low": 0.058499999999999996,
+        "high": 0.10941666666666666,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.15013095238095236,
+        "low": 0.10017455357142857,
+        "high": 0.20070649801587304,
+        "significant": true
+      }
+    },
+    "fc_filtreli-clip_sistem": {
+      "hit_at_1": {
+        "diff": 0.045,
+        "low": -0.025,
+        "high": 0.12,
+        "significant": false
+      },
+      "hit_at_10": {
+        "diff": 0.175,
+        "low": 0.105,
+        "high": 0.24,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.08274999999999999,
+        "low": 0.05566458333333333,
+        "high": 0.11008541666666663,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.09624801587301586,
+        "low": 0.03355689484126985,
+        "high": 0.1596664682539682,
+        "significant": true
+      }
+    },
+    "fc_sistem-fc_filtreli": {
+      "hit_at_1": {
+        "diff": 0.09,
+        "low": 0.03,
+        "high": 0.155,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.015,
+        "low": -0.04,
+        "high": 0.07,
+        "significant": false
+      },
+      "recall_at_10": {
+        "diff": 0.0007500000000000007,
+        "low": -0.021083333333333332,
+        "high": 0.02308333333333333,
+        "significant": false
+      },
+      "mrr": {
+        "diff": 0.05388293650793652,
+        "low": 0.005730109126984128,
+        "high": 0.1024922619047619,
+        "significant": true
+      }
+    },
+    "fc_sistem_tum_gorunum-clip_sistem_tum_gorunum": {
+      "hit_at_1": {
+        "diff": 0.145,
+        "low": 0.09,
+        "high": 0.2,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.185,
+        "low": 0.13,
+        "high": 0.24,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.18483333333333335,
+        "low": 0.1481625,
+        "high": 0.22216874999999997,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.15714880952380952,
+        "low": 0.11094032738095237,
+        "high": 0.20551860119047619,
+        "significant": true
+      }
+    },
+    "fc_sistem_tum_gorunum-fc": {
+      "hit_at_1": {
+        "diff": 0.1,
+        "low": 0.04,
+        "high": 0.16,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.03,
+        "low": -0.02,
+        "high": 0.08,
+        "significant": false
+      },
+      "recall_at_10": {
+        "diff": 0.0405,
+        "low": 0.00475,
+        "high": 0.07791666666666668,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.08292857142857142,
+        "low": 0.041811458333333336,
+        "high": 0.12545679563492063,
+        "significant": true
+      }
+    }
+  },
+  "ayni_urun_gorunur": {
+    "clip": {
+      "hit_at_1": 0.10714285714285714,
+      "hit_at_10": 0.3622448979591837,
+      "recall_at_10": 0.2687074829931973,
+      "mrr": 0.17934078393262065
+    },
+    "clip_filtreli": {
+      "hit_at_1": 0.1326530612244898,
+      "hit_at_10": 0.3979591836734694,
+      "recall_at_10": 0.29846938775510207,
+      "mrr": 0.21650672173631355
+    },
+    "clip_sistem_tum_gorunum": {
+      "hit_at_1": 0.12244897959183673,
+      "hit_at_10": 0.3877551020408163,
+      "recall_at_10": 0.2899659863945578,
+      "mrr": 0.2088901036605118
+    },
+    "clip_sistem": {
+      "hit_at_1": 0.23469387755102042,
+      "hit_at_10": 0.42346938775510207,
+      "recall_at_10": 0.32312925170068024,
+      "mrr": 0.2883827340459994
+    },
+    "fc": {
+      "hit_at_1": 0.21428571428571427,
+      "hit_at_10": 0.5663265306122449,
+      "recall_at_10": 0.4523809523809524,
+      "mrr": 0.3200943472627146
+    },
+    "fc_filtreli": {
+      "hit_at_1": 0.28061224489795916,
+      "hit_at_10": 0.6020408163265306,
+      "recall_at_10": 0.4957482993197279,
+      "mrr": 0.3865949951409135
+    },
+    "fc_sistem_tum_gorunum": {
+      "hit_at_1": 0.1836734693877551,
+      "hit_at_10": 0.5816326530612245,
+      "recall_at_10": 0.4659863945578232,
+      "mrr": 0.31953150307742145
+    },
+    "fc_sistem": {
+      "hit_at_1": 0.37244897959183676,
+      "hit_at_10": 0.6173469387755102,
+      "recall_at_10": 0.5068027210884354,
+      "mrr": 0.4415775834143181
+    }
+  },
+  "bootstrap_ayni_urun_gorunur": {
+    "fc-clip": {
+      "hit_at_1": {
+        "diff": 0.10714285714285714,
+        "low": 0.05102040816326531,
+        "high": 0.16326530612244897,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.20408163265306123,
+        "low": 0.1326530612244898,
+        "high": 0.2755102040816326,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.1836734693877551,
+        "low": 0.12244897959183673,
+        "high": 0.24489795918367346,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.14075356333009395,
+        "low": 0.09130527210884354,
+        "high": 0.1930876457725947,
+        "significant": true
+      }
+    },
+    "fc_filtreli-clip_filtreli": {
+      "hit_at_1": {
+        "diff": 0.14795918367346939,
+        "low": 0.08673469387755102,
+        "high": 0.20408163265306123,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.20408163265306123,
+        "low": 0.1377551020408163,
+        "high": 0.2755102040816326,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.19727891156462588,
+        "low": 0.13435374149659862,
+        "high": 0.2602040816326531,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.17008827340459995,
+        "low": 0.12048595926465824,
+        "high": 0.2230469509232264,
+        "significant": true
+      }
+    },
+    "fc_sistem-clip_sistem": {
+      "hit_at_1": {
+        "diff": 0.1377551020408163,
+        "low": 0.07653061224489796,
+        "high": 0.1989795918367347,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.19387755102040816,
+        "low": 0.12755102040816327,
+        "high": 0.2602040816326531,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.1836734693877551,
+        "low": 0.1292517006802721,
+        "high": 0.24064625850340135,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.15319484936831876,
+        "low": 0.10258721047942988,
+        "high": 0.205890731292517,
+        "significant": true
+      }
+    },
+    "fc_filtreli-clip_sistem": {
+      "hit_at_1": {
+        "diff": 0.04591836734693878,
+        "low": -0.030612244897959183,
+        "high": 0.12244897959183673,
+        "significant": false
+      },
+      "hit_at_10": {
+        "diff": 0.17857142857142858,
+        "low": 0.10714285714285714,
+        "high": 0.24489795918367346,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.1726190476190476,
+        "low": 0.11224489795918367,
+        "high": 0.23214285714285715,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.09821226109491416,
+        "low": 0.03246406300615484,
+        "high": 0.16199197238419177,
+        "significant": true
+      }
+    },
+    "fc_sistem-fc_filtreli": {
+      "hit_at_1": {
+        "diff": 0.09183673469387756,
+        "low": 0.025510204081632654,
+        "high": 0.15306122448979592,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.015306122448979591,
+        "low": -0.04081632653061224,
+        "high": 0.07142857142857142,
+        "significant": false
+      },
+      "recall_at_10": {
+        "diff": 0.011054421768707485,
+        "low": -0.03741496598639456,
+        "high": 0.06037414965986395,
+        "significant": false
+      },
+      "mrr": {
+        "diff": 0.0549825882734046,
+        "low": 0.007647291059280864,
+        "high": 0.10354353943958536,
+        "significant": true
+      }
+    },
+    "fc_sistem_tum_gorunum-clip_sistem_tum_gorunum": {
+      "hit_at_1": {
+        "diff": 0.061224489795918366,
+        "low": 0.015306122448979591,
+        "high": 0.11224489795918367,
+        "significant": true
+      },
+      "hit_at_10": {
+        "diff": 0.19387755102040816,
+        "low": 0.12755102040816327,
+        "high": 0.2602040816326531,
+        "significant": true
+      },
+      "recall_at_10": {
+        "diff": 0.1760204081632653,
+        "low": 0.12074829931972787,
+        "high": 0.233843537414966,
+        "significant": true
+      },
+      "mrr": {
+        "diff": 0.11064139941690965,
+        "low": 0.07058724084872044,
+        "high": 0.1539464893100097,
+        "significant": true
+      }
+    },
+    "fc_sistem_tum_gorunum-fc": {
+      "hit_at_1": {
+        "diff": -0.030612244897959183,
+        "low": -0.09183673469387756,
+        "high": 0.025510204081632654,
+        "significant": false
+      },
+      "hit_at_10": {
+        "diff": 0.015306122448979591,
+        "low": -0.04591836734693878,
+        "high": 0.07653061224489796,
+        "significant": false
+      },
+      "recall_at_10": {
+        "diff": 0.01360544217687075,
+        "low": -0.039115646258503396,
+        "high": 0.0663265306122449,
+        "significant": false
+      },
+      "mrr": {
+        "diff": -0.0005628441852931612,
+        "low": -0.04486516034985422,
+        "high": 0.04335297214123743,
+        "significant": false
+      }
+    }
+  },
+  "aday_havuzu": {
+    "clip": {
+      "50": {
+        "hit": 0.76,
+        "cover": 0.44425
+      },
+      "100": {
+        "hit": 0.81,
+        "cover": 0.5096666666666666
+      },
+      "200": {
+        "hit": 0.855,
+        "cover": 0.575
+      },
+      "500": {
+        "hit": 0.94,
+        "cover": 0.6695
+      }
+    },
+    "fc": {
+      "50": {
+        "hit": 0.915,
+        "cover": 0.6705000000000001
+      },
+      "100": {
+        "hit": 0.935,
+        "cover": 0.7383333333333333
+      },
+      "200": {
+        "hit": 0.955,
+        "cover": 0.82
+      },
+      "500": {
+        "hit": 0.965,
+        "cover": 0.8761666666666666
+      }
+    }
+  },
+  "kategori": {
+    "clothing": {
+      "clip": {
+        "p10": 0.589,
+        "leak": 0.0
+      },
+      "fc": {
+        "p10": 0.7090000000000001,
+        "leak": 0.0
+      },
+      "fc-clip": {
+        "diff": 0.12000000000000002,
+        "low": 0.09100000000000001,
+        "high": 0.15,
+        "significant": true
+      }
+    },
+    "shoes": {
+      "clip": {
+        "p10": 0.7330000000000001,
+        "leak": 0.0
+      },
+      "fc": {
+        "p10": 0.8145,
+        "leak": 0.0
+      },
+      "fc-clip": {
+        "diff": 0.0815,
+        "low": 0.0525,
+        "high": 0.11049999999999999,
+        "significant": true
+      }
+    }
+  },
+  "gorunus": {
+    "clip:front": {
+      "side": 0.36363636363636365,
+      "back": 0.23163841807909605
+    },
+    "clip:side": {
+      "front": 0.34545454545454546,
+      "back": 0.4444444444444444
+    },
+    "clip:back": {
+      "front": 0.192090395480226,
+      "side": 0.3194444444444444
+    },
+    "fc:front": {
+      "side": 0.6,
+      "back": 0.4689265536723164
+    },
+    "fc:side": {
+      "front": 0.5636363636363636,
+      "back": 0.7777777777777778
+    },
+    "fc:back": {
+      "front": 0.4858757062146893,
+      "side": 0.7638888888888888
+    }
+  },
+  "gercek_foto": {
+    "mevcut_sistem": 0.3416666666666666,
+    "clip_filtreli": 0.40555555555555556,
+    "fc_filtreli": 0.5277777777777778,
+    "fc_sistem": 0.5194444444444444
+  },
+  "gercek_foto_bootstrap": {
+    "fc_filtreli-clip_filtreli": {
+      "diff": 0.1222222222222222,
+      "low": 0.03333333333333334,
+      "high": 0.21666666666666667,
+      "significant": true
+    },
+    "fc_filtreli-mevcut_sistem": {
+      "diff": 0.18611111111111106,
+      "low": 0.08333333333333333,
+      "high": 0.2916666666666667,
+      "significant": true
+    },
+    "fc_sistem-fc_filtreli": {
+      "diff": -0.00833333333333334,
+      "low": -0.04444444444444445,
+      "high": 0.02777777777777777,
+      "significant": false
+    },
+    "fc_sistem-mevcut_sistem": {
+      "diff": 0.17777777777777776,
+      "low": 0.0861111111111111,
+      "high": 0.26944444444444443,
+      "significant": true
+    }
+  },
+  "indeks": {
+    "clip": {
+      "indeks_MB": 210.2,
+      "vektor": 102615,
+      "faiss_arama_ms": 4.5
+    },
+    "fc": {
+      "indeks_MB": 210.1,
+      "vektor": 102612,
+      "faiss_arama_ms": 4.5
+    }
+  }
+}

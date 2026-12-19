@@ -8,3 +8,6 @@ opencv-python
 streamlit
 sentencepiece
 sacremoses
+streamlit-image-coordinates
+scipy
+torchvision

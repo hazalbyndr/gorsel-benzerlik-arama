@@ -1,0 +1,164 @@
+{
+  "geri_donus_farkli_sorgu": [],
+  "sorgu": 123,
+  "kume": {
+    "gorsel_katalog": {
+      "n": 38,
+      "hit_at_10": {
+        "once": 0.39473684210526316,
+        "sonra": 0.631578947368421,
+        "low": 0.07894736842105263,
+        "high": 0.39473684210526316
+      },
+      "mrr": {
+        "once": 0.26362781954887216,
+        "sonra": 0.45833333333333337,
+        "low": 0.08703007518796993,
+        "high": 0.3107557957393482
+      }
+    },
+    "gorsel_gercek": {
+      "n": 36,
+      "tur": {
+        "once": 0.3416666666666666,
+        "sonra": 0.5194444444444444,
+        "low": 0.0861111111111111,
+        "high": 0.26666666666666666
+      }
+    },
+    "metin": {
+      "n": 24,
+      "tur": {
+        "once": 0.875,
+        "sonra": 0.9666666666666667,
+        "low": 0.0,
+        "high": 0.21666666666666667
+      },
+      "etiket": {
+        "once": 0.7916666666666666,
+        "sonra": 0.7916666666666666,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "piksel": {
+        "once": 0.6166666666666666,
+        "sonra": 0.7291666666666666,
+        "low": 0.00833333333333335,
+        "high": 0.25
+      }
+    },
+    "hibrit": {
+      "n": 23,
+      "tur": {
+        "once": 0.6652173913043479,
+        "sonra": 0.6782608695652174,
+        "low": -0.06521739130434782,
+        "high": 0.09130434782608696
+      },
+      "etiket": {
+        "once": 0.5391304347826087,
+        "sonra": 0.5478260869565217,
+        "low": -0.06956521739130435,
+        "high": 0.08695652173913043
+      },
+      "piksel": {
+        "once": 0.18695652173913044,
+        "sonra": 0.21304347826086958,
+        "low": -0.05217391304347826,
+        "high": 0.12173913043478261
+      }
+    }
+  },
+  "islem": {
+    "image:before": {
+      "n": 76,
+      "sure_s_ortanca": 4.88,
+      "tepe_GB": 0.43,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 2,
+      "ret": 0,
+      "uyari": 0
+    },
+    "image:after_clip": {
+      "n": 76,
+      "sure_s_ortanca": 4.91,
+      "tepe_GB": 0.42,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 2,
+      "ret": 0,
+      "uyari": 0
+    },
+    "image:after_fashionclip": {
+      "n": 76,
+      "sure_s_ortanca": 4.87,
+      "tepe_GB": 0.45,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 2,
+      "ret": 0,
+      "uyari": 3
+    },
+    "text:before": {
+      "n": 24,
+      "sure_s_ortanca": 3.74,
+      "tepe_GB": 0.38,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 0,
+      "ret": 0,
+      "uyari": 0
+    },
+    "text:after_clip": {
+      "n": 24,
+      "sure_s_ortanca": 3.7,
+      "tepe_GB": 0.38,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 0,
+      "ret": 0,
+      "uyari": 0
+    },
+    "text:after_fashionclip": {
+      "n": 24,
+      "sure_s_ortanca": 3.56,
+      "tepe_GB": 0.38,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 0,
+      "ret": 0,
+      "uyari": 0
+    },
+    "hybrid:before": {
+      "n": 23,
+      "sure_s_ortanca": 7.05,
+      "tepe_GB": 0.38,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 0,
+      "ret": 0,
+      "uyari": 0
+    },
+    "hybrid:after_clip": {
+      "n": 23,
+      "sure_s_ortanca": 6.94,
+      "tepe_GB": 0.38,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 0,
+      "ret": 0,
+      "uyari": 0
+    },
+    "hybrid:after_fashionclip": {
+      "n": 23,
+      "sure_s_ortanca": 7.04,
+      "tepe_GB": 0.41,
+      "bos_sonuc": 0,
+      "hata": 0,
+      "belirsiz": 0,
+      "ret": 0,
+      "uyari": 0
+    }
+  }
+}

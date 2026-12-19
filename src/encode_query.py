@@ -13,9 +13,11 @@ from image_validator import validate_image
 
 # Proje yolları
 from project_paths import ROOT, QUERY_OUTPUT_DIR, TYPE_EVIDENCE_PATH
+from model_config import SEARCH, VALIDATION_MODEL_NAME
+from type_prompts import kind_probabilities
 
-# CLIP modeli
-MODEL_NAME = "openai/clip-vit-base-patch32"
+# Kapsam kontrolu ve urun turu tahmini icin CLIP; arama vektoru icin SEARCH.model_name
+MODEL_NAME = VALIDATION_MODEL_NAME
 
 TYPE_PROMPTS = {
     "dress": "a dress", "sweater": "a knitted pullover sweater",
@@ -118,26 +120,28 @@ else:
 with Image.open(image_path) as image:
     query_image = image.convert("RGB")
 
-# Görseli CLIP'e hazırla
-inputs = processor(
-    images=query_image,
-    return_tensors="pt"
-)
+def image_features(model, processor, image):
+    inputs = processor(images=image, return_tensors="pt")
+    with torch.no_grad():
+        pooled_output = model.vision_model(pixel_values=inputs["pixel_values"]).pooler_output
+        return F.normalize(model.visual_projection(pooled_output), p=2, dim=-1)
 
-# Görsel özelliklerini çıkar
-with torch.no_grad():
-    vision_outputs = model.vision_model(
-        pixel_values=inputs["pixel_values"]
-    )
 
-    pooled_output = vision_outputs.pooler_output
+# Urun turu tahmini CLIP ozellikleriyle yapilir
+validation_features = image_features(model, processor, query_image)
 
-    features = model.visual_projection(
-        pooled_output
-    )
+# Arama vektoru, arama indeksiyle ayni modelden uretilir
+if SEARCH.model_name == MODEL_NAME:
+    features = validation_features
+else:
+    search_model = CLIPModel.from_pretrained(SEARCH.model_name)
+    search_model.eval()
+    features = image_features(search_model, CLIPProcessor.from_pretrained(SEARCH.model_name), query_image)
 
-# Vektörü normalize et
-features = F.normalize(features, p=2, dim=-1)
+# FashionCLIP ile ayrıntılı tarifli tür olasılıkları (yalnız arama modeli CLIP'ten farklıysa)
+kind_scores = {}
+if SEARCH.model_name != MODEL_NAME:
+    kind_scores = kind_probabilities(search_model, CLIPProcessor.from_pretrained(SEARCH.model_name), features)
 
 # NumPy dizisine dönüştür
 query_vector = features.cpu().numpy().astype(np.float32)
@@ -147,10 +151,10 @@ QUERY_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 output_path = QUERY_OUTPUT_DIR / "query_vector.npy"
 
-scores = type_similarities(model, processor, features)
+scores = type_similarities(model, processor, validation_features)
 np.save(output_path, query_vector)
 TYPE_EVIDENCE_PATH.write_text(
-    json.dumps({"vector_sha256": sha256(output_path.read_bytes()).hexdigest(), "scores": scores}),
+    json.dumps({"vector_sha256": sha256(output_path.read_bytes()).hexdigest(), "scores": scores, "fc_probs": kind_scores}),
     encoding="utf-8",
 )
 

@@ -1,0 +1,94 @@
+{
+  "clip": {
+    "indeks_MB": 210.155565,
+    "encode": {
+      "yukleme_sn": 2.5046358339996004,
+      "kodlama_sn": 0.06639604100018914,
+      "parametre_milyon": 151.277313,
+      "surec_sn": 3.0439946249998684,
+      "tepe_RAM_GB": 0.479249632
+    },
+    "search": {
+      "yukleme_sn": 0.36460975000045437,
+      "arama_ms": 4.281744579993756,
+      "boyut": 512,
+      "vektor": 102615,
+      "surec_sn": 0.8508618340001703,
+      "tepe_RAM_GB": 0.334529424
+    },
+    "hiz": {
+      "gorsel_sn": 195.21805167642384,
+      "surec_sn": 13.744084250000014,
+      "tepe_RAM_GB": 1.695221248
+    }
+  },
+  "fashionclip": {
+    "indeks_MB": 210.149421,
+    "encode": {
+      "yukleme_sn": 2.5429434580000816,
+      "kodlama_sn": 0.06700033400011307,
+      "parametre_milyon": 151.277313,
+      "surec_sn": 3.039650959000028,
+      "tepe_RAM_GB": 0.479315504
+    },
+    "search": {
+      "yukleme_sn": 0.377089958000397,
+      "arama_ms": 4.281555420002405,
+      "boyut": 512,
+      "vektor": 102612,
+      "surec_sn": 0.8660501670001395,
+      "tepe_RAM_GB": 0.341279632
+    },
+    "hiz": {
+      "gorsel_sn": 193.97366340994276,
+      "surec_sn": 13.864650749999782,
+      "tepe_RAM_GB": 1.69491
+    }
+  },
+  "siglip2": {
+    "indeks_MB": 315.224109,
+    "encode": {
+      "yukleme_sn": 3.265558125000098,
+      "kodlama_sn": 0.12851450000016484,
+      "parametre_milyon": 375.18797,
+      "surec_sn": 3.8550487090005845,
+      "tepe_RAM_GB": 1.054148768
+    },
+    "search": {
+      "yukleme_sn": 0.3996747500004858,
+      "arama_ms": 6.4671049999924435,
+      "boyut": 768,
+      "vektor": 102612,
+      "surec_sn": 1.1074595829995815,
+      "tepe_RAM_GB": 0.446317552
+    },
+    "hiz": {
+      "gorsel_sn": 57.213258534806805,
+      "surec_sn": 40.71550487500008,
+      "tepe_RAM_GB": 3.485976304
+    }
+  },
+  "marqo": {
+    "indeks_MB": 315.224109,
+    "encode": {
+      "yukleme_sn": 4.796555707999687,
+      "kodlama_sn": 0.0930478749996837,
+      "parametre_milyon": 203.15597,
+      "surec_sn": 5.308576291000463,
+      "tepe_RAM_GB": 1.31470316
+    },
+    "search": {
+      "yukleme_sn": 0.3992647080003735,
+      "arama_ms": 6.478728750007576,
+      "boyut": 768,
+      "vektor": 102612,
+      "surec_sn": 1.1126067089999196,
+      "tepe_RAM_GB": 0.446301144
+    },
+    "hiz": {
+      "gorsel_sn": 56.28742154835072,
+      "surec_sn": 41.65419891700003,
+      "tepe_RAM_GB": 2.741356512
+    }
+  }
+}

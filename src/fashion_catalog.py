@@ -1,4 +1,5 @@
 import json
+import os
 import re
 from hashlib import sha256
 
@@ -6,8 +7,11 @@ import cv2
 import numpy as np
 
 from project_paths import TYPE_EVIDENCE_PATH
-from query_intent import catalog_colors
+from query_intent import RELATED_COLORS, catalog_colors
 
+# FashionCLIP tür olasılığı bu değerin altındaysa tür zorlanmaz (eval/type_recognition/RAPOR.md: 0,70-0,80).
+# torch içe aktarılmasın diye burada tutulur (FAISS ile aynı süreçte kullanılır).
+CONFIDENCE = 0.80
 
 SUBCATEGORIES = {
     "dresses": "dress", "sweaters": "sweater", "pants": "trousers", "denim": "trousers",
@@ -24,12 +28,13 @@ PATTERN_WORDS = re.compile(r"\b(?:print(?:ed|s)?|stripe[ds]?|striped|plaid|flora
 PLAIN_WORDS = re.compile(r"\b(?:solid(?:[- ]colou?r(?:ed)?)?|unpatterned)\b", re.I)
 
 SWATCHES = {
-    "black": [(13, 13, 17), (37, 34, 40)], "white": [(249, 248, 240), (221, 218, 206)],
+    "black": [(13, 13, 17), (37, 34, 40)], "white": [(250, 250, 250), (226, 227, 230)],
+    "cream": [(243, 234, 208), (221, 211, 182)],
     "purple": [(108, 42, 150), (64, 28, 90), (171, 127, 200)],
-    "blue": [(26, 83, 167), (29, 42, 84), (104, 160, 210), (19, 151, 161)],
-    "red": [(184, 37, 48), (103, 30, 50)], "green": [(45, 130, 67), (90, 96, 51), (133, 185, 141)],
+    "blue": [(26, 83, 167), (104, 160, 210), (19, 151, 161)], "navy": [(29, 42, 84), (24, 28, 56)],
+    "red": [(184, 37, 48), (222, 40, 40)], "burgundy": [(103, 30, 50), (78, 22, 34)], "green": [(45, 130, 67), (90, 96, 51), (133, 185, 141)],
     "yellow": [(236, 202, 56), (186, 139, 24)], "orange": [(232, 117, 37), (172, 72, 39)],
-    "pink": [(222, 102, 159), (231, 172, 191)], "gray": [(128, 128, 132), (75, 75, 81), (173, 173, 177)],
+    "pink": [(231, 172, 191), (232, 140, 170)], "fuchsia": [(210, 30, 130), (225, 70, 150)], "gray": [(128, 128, 132), (75, 75, 81), (173, 173, 177)],
     "brown": [(99, 61, 39), (151, 99, 60)], "beige": [(207, 182, 145), (160, 136, 109)],
 }
 SWATCH_LAB = {
@@ -75,16 +80,25 @@ def resolve_kind(neighbor_kind, evidence):
     return ""
 
 
-def infer_kind(products, hits):
+def infer_kind(products, hits, use_fashionclip=False):
     neighborhood = predict_kind(products, hits)
+    near = hits[:16]
+    shoes = sum(products[position].get("category") == "shoes" for position, _ in near)
+    # Alt tur (spor, loafer...) belirsiz olsa da komsularin cogu ayakkabiysa tur "ayakkabi"dir.
+    fallback = "shoes" if near and shoes >= 0.8 * len(near) else ""
     try:
         evidence = json.loads(TYPE_EVIDENCE_PATH.read_text(encoding="utf-8"))
         image_vector = TYPE_EVIDENCE_PATH.with_name("query_vector.npy").read_bytes()
     except (OSError, ValueError):
-        return neighborhood
+        return neighborhood or fallback
     if evidence.get("vector_sha256") != sha256(image_vector).hexdigest():
-        return neighborhood
-    return resolve_kind(neighborhood, evidence.get("scores", {}))
+        return neighborhood or fallback
+    probabilities = evidence.get("fc_probs") or {}
+    if use_fashionclip and probabilities:
+        best = max(probabilities, key=probabilities.get)
+        if probabilities[best] >= CONFIDENCE and os.environ.get("GIYBUL_FC_KIND", "1") != "0":
+            return best
+    return resolve_kind(neighborhood, evidence.get("scores", {})) or fallback
 
 
 def is_plain(product):
@@ -122,9 +136,42 @@ def palette_colors(palette):
     return selected
 
 
+# Kademeli renk puani (deneysel): duz renkte tam eslesme en ustte.
+EXACT, MAIN_OF_SEVERAL, CLOSE, SECOND, CLOSE_OF_SEVERAL = 1.0, 0.6, 0.35, 0.25, 0.15
+PATTERN_REQUESTS = {"patterned", "multicolor", "striped pattern", "plaid pattern", "floral print",
+                    "polka dots", "gingham"}
+
+
+def label_score(label, intent):
+    """Katalog etiketinin istenen renge uyumu (0-1); etikette taninan renk yoksa None.
+
+    "Cream-red" gibi etiketlerde ilk ad ana renk sayilir. Etiketler hatali olabilecegi icin
+    bu puan eleme yapmaz; siralamada model benzerligiyle birlikte kullanilir.
+    """
+    parts = [catalog_colors(part) for part in (label or "").split("-")]
+    every = set().union(*parts)
+    if not every:
+        return None
+    wanted = set(intent.colors)
+    close = set().union(*(RELATED_COLORS[color] for color in wanted)) - wanted
+    if len(wanted) > 1 or PATTERN_REQUESTS.intersection(intent.modifiers):
+        return EXACT if every & wanted else CLOSE if every & close else 0.0
+    if len(parts) == 1:
+        return EXACT if every & wanted else CLOSE if every & close else 0.0
+    if parts[0] & wanted:
+        return MAIN_OF_SEVERAL
+    if every & wanted:
+        return SECOND
+    return CLOSE_OF_SEVERAL if every & close else 0.0
+
+
+def excluded_with_related(colors):
+    return set(colors).union(*(RELATED_COLORS[color] for color in colors))
+
+
 def matches_constraints(product, intent):
     return (
         (not intent.plain or is_plain(product))
         and (not intent.flat or is_flat(product))
-        and not catalog_colors(product.get("color")).intersection(intent.excluded_colors)
+        and not catalog_colors(product.get("color")).intersection(excluded_with_related(intent.excluded_colors))
     )

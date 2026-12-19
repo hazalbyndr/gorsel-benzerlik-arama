@@ -3,14 +3,17 @@ from pathlib import Path
 import subprocess
 import sys
 import csv
-import tkinter as tk
-from tkinter import filedialog
+import os
 
 # Proje yolları
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 
 from project_paths import CATALOG_PATH, catalog_image_path
+
+
+# Alt surecler modelleri yerel onbellekten yukler; ilk indirme icin HF_HUB_OFFLINE=0 verilir.
+os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
 
 def run_script(filename, *args):
@@ -23,6 +26,10 @@ def run_script(filename, *args):
     )
 
 def select_external_image():
+    # tkinter her Python kurulumunda yok; yalniz dosya penceresi istenince yuklenir.
+    import tkinter as tk
+    from tkinter import filedialog
+
     root = tk.Tk()
     root.withdraw()
 

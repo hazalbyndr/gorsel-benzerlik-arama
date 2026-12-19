@@ -4,10 +4,16 @@ import csv
 import json
 import sys
 
+import attributes
+import features
+from color_check import active_colors
 from query_intent import KINDS, parse_query
 from smart_search import rank_query
 
-from project_paths import CATALOG_PATH, INDEX_PATH, QUERY_OUTPUT_DIR, catalog_image_path
+from project_paths import QUERY_OUTPUT_DIR, catalog_image_path
+from model_config import SEARCH
+
+INDEX_PATH, CATALOG_PATH = SEARCH.index_path, SEARCH.catalog_path
 
 QUERY_PATH = QUERY_OUTPUT_DIR / "text_query_vector.npy"
 RESULTS_PATH = QUERY_OUTPUT_DIR / "text_search_results.json"
@@ -23,6 +29,9 @@ def search_text(
     text=None,
     image_path=None,
     visual_vector=None,
+    text_weight=None,
+    region_color=None,
+    source_vector=None,
 ):
 
     # FAISS indeksini yukle
@@ -51,12 +60,20 @@ def search_text(
         raise ValueError("Metin vektoru boyutu hatali.")
 
     inferred = ""
+    color_filter = False
+    attribute_filter = False
     if text is not None:
         intent = parse_query(text)
         if intent.unsupported:
             raise ValueError("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler.")
+        color_filter = bool(active_colors(intent))
+        attribute_filter = attributes.gate_active(intent, visual_vector is not None)
+        plan = features.load_plan() if visual_vector is not None else None
+        if plan and features.gate_mask(products, plan) is not None:
+            attribute_filter = True  # yazilan kol/yaka/boy gibi ozellikler kapi: uygun urun azsa liste kisa kalir
         results, inferred = rank_query(
-            index, products, query_vector, intent, image_path=image_path, visual_vector=visual_vector
+            index, products, query_vector, intent, image_path=image_path, visual_vector=visual_vector,
+            text_weight=text_weight, region_color=region_color, source_vector=source_vector,
         )
     else:
         # Benzerlik aramasi
@@ -101,6 +118,8 @@ def search_text(
     output = {
         "search_mode": search_mode,
         "detected_kind": KINDS[inferred][0] if inferred else None,
+        "color_filter": color_filter,
+        "attribute_filter": attribute_filter,
         "results": results
     }
 

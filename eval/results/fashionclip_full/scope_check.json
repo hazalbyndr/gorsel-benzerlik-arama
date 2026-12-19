@@ -1,0 +1,22 @@
+{
+  "clip:gercek_kirpik": {
+    "n": 36,
+    "kesin_ret": 0,
+    "belirsiz": 2
+  },
+  "clip:katalog": {
+    "n": 200,
+    "kesin_ret": 0,
+    "belirsiz": 0
+  },
+  "fashionclip:gercek_kirpik": {
+    "n": 36,
+    "kesin_ret": 3,
+    "belirsiz": 3
+  },
+  "fashionclip:katalog": {
+    "n": 200,
+    "kesin_ret": 0,
+    "belirsiz": 0
+  }
+}

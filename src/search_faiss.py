@@ -9,11 +9,15 @@ import faiss
 import numpy as np
 
 from image_ranking import rerank_images
+from product_views import prefer_front_views
 from fashion_catalog import infer_kind
 from query_intent import KINDS
 
 # Proje yolları
-from project_paths import ROOT, CATALOG_PATH, INDEX_PATH, QUERY_OUTPUT_DIR, catalog_image_path
+from project_paths import ROOT, QUERY_OUTPUT_DIR, catalog_image_path
+from model_config import SEARCH
+
+INDEX_PATH, CATALOG_PATH = SEARCH.index_path, SEARCH.catalog_path
 
 QUERY_PATH = QUERY_OUTPUT_DIR / "query_vector.npy"
 RESULTS_PATH = QUERY_OUTPUT_DIR / "search_results.json"
@@ -21,7 +25,7 @@ RESULTS_PATH = QUERY_OUTPUT_DIR / "search_results.json"
 TOP_K = 10
 CANDIDATE_K = 100
 
-LOW_SIMILARITY_THRESHOLD = 0.65
+LOW_SIMILARITY_THRESHOLD = SEARCH.low_similarity_threshold
 
 # Sorgu görselinin yolu (varsa)
 query_image = None
@@ -35,7 +39,7 @@ if len(sys.argv) > 1:
 # Hazır FAISS indeksini yükle
 index = faiss.read_index(str(INDEX_PATH))
 
-# CLIP sorgu vektörünü yükle
+# Sorgu vektörünü yükle
 query_vector = np.load(QUERY_PATH)
 query_vector = np.ascontiguousarray(
     query_vector.reshape(1, -1),
@@ -53,7 +57,7 @@ if index.ntotal != len(products):
     raise ValueError("İndeks ve katalog ürün sayıları eşleşmiyor.")
 
 if index.d != query_vector.shape[1]:
-    raise ValueError("CLIP ve FAISS vektör boyutları eşleşmiyor.")
+    raise ValueError("Sorgu ve FAISS vektör boyutları eşleşmiyor.")
 
 print("FAISS indeksindeki ürün sayısı:", index.ntotal)
 
@@ -118,7 +122,7 @@ image_hits = [(int(idx), float(score)) for idx, score in zip(indices[0], scores[
 detected_kind = infer_kind(products, image_hits)
 
 # En benzer 10 urunu sec
-results = results[:TOP_K]
+results = prefer_front_views(results, TOP_K)[:TOP_K]
 
 # JSON dosyasına kaydet
 output = {

@@ -1,6 +1,6 @@
 # Proje Çalışma Talimatları
 
-Bu dosya projenin ana ve kalıcı çalışma talimatlarını içerir. Claude Code bu dosyayı doğrudan kullanır. Codex, `AGENTS.md` üzerinden bu dosyaya yönlendirilir.
+Bu dosya projenin ana ve kalıcı çalışma talimatlarını içerir. Claude Code bu dosyayı doğrudan kullanır. Codex, `AGENTS.md` üzerinden bu dosyaya yönlendirilir. Yerel arşivdeki eski talimat kopyaları (`arsiv-yerel/`, `CLAUDE-guncel.md`) geçerli değildir.
 
 ## Proje bağlamını kullanma
 
@@ -21,8 +21,8 @@ Bu dosya projenin ana ve kalıcı çalışma talimatlarını içerir. Claude Cod
 
 ## Kaynakları yönetme
 
-- `context/kaynaklar/` altındaki dosyaları kullanıcı veya proje tarafından sağlanan dayanak girdileri olarak değerlendir.
-- Bir kaynak ekler, taşır, yeniden adlandırır veya silersen aynı işlem içinde `context/kaynaklar/kaynak-indeksi.md` dosyasını güncelle.
+- `context/kaynaklar/` klasörü şu an yoktur; oluşturulursa içindeki dosyaları kullanıcı veya proje tarafından sağlanan dayanak girdileri olarak değerlendir.
+- Bir kaynak ekler, taşır, yeniden adlandırır veya silersen aynı işlem içinde (klasör oluşturulduktan sonra) `context/kaynaklar/kaynak-indeksi.md` dosyasını güncelle.
 - Kaynakların orijinal içeriğini açıkça istenmedikçe değiştirme.
 - Ajan tarafından üretilen çıktı, yorum veya özetleri ham kaynak olarak kaydetme.
 - Bir kaynaktan çıkarılan kalıcı sonucu, kullanıcı tarafından doğrulandığında ilgili bağlam dosyasına kaynak yolu ve dönemiyle birlikte işle.
@@ -35,7 +35,7 @@ Bu dosya projenin ana ve kalıcı çalışma talimatlarını içerir. Claude Cod
 - Bir bilginin geçici mi kalıcı mı olduğu belirsizse bağlama eklemeden önce kullanıcıya sor.
 - Geçici konuşmaları, reddedilmiş seçenekleri ve doğrulanmamış varsayımları kalıcı bağlam olarak kaydetme.
 - Sohbetin tamamını bağlam dosyalarına kopyalama; yalnızca gelecekte tekrar kullanılacak kesinleşmiş bilgileri işle.
-- Kullanıcı “hafızayı güncelle”, “bağlamı denetle” veya “kaynakları denetle” dediğinde `proje-hafizasi` becerisini kullan.
+- Kullanıcı “hafızayı güncelle”, “bağlamı denetle” veya “kaynakları denetle” dediğinde `proje-hafizasi` becerisi varsa onu kullan; bu depoda beceri dosyası yoktur, bu durumda bu bölümdeki ve “Bağlam haritasını koruma” bölümündeki kuralları elle uygula.
 - Uzun bir konuşmada kalıcı bağlama işlenmemiş önemli bilgiler oluştuysa, uygun zamanda kullanıcıya hafızayı güncellemeyi isteyip istemediğini sor.
 
 ## Çalışma yaklaşımı
@@ -71,15 +71,16 @@ Bu dosya projenin ana ve kalıcı çalışma talimatlarını içerir. Claude Cod
 
 ## Projeye özel kalıcı talimatlar
 
-- Proje adı **GiyBul**; görüntü işleme dersi için kıyafet ve ayakkabı görsellerinde benzer ürün arama motorudur.
-- Sürüm, ortak veri ve onay düzeni için `context/kurallar-ve-sinirlar.md` dosyasını uygula.
-- Geliştirme ortamları: Apple M2 MacBook, Python 3.11 ve `.venv`; Windows 11, Python 3.12.0 ve `.venv_windows`. Ortama uygun yorumlayıcıyı kullan.
-- Veri kümesi toplam **102.615 görsel** içerir: 52.591 kıyafet (DeepFashion In-Shop) ve 50.024 ayakkabı (UT Zappos50K).
-- Çalışan sistem **CLIP (512 boyutlu görsel vektörleri) + FAISS** kullanır. Önceden üretilmiş vektörler `data/embeddings/full/` altında, indeks `data/embeddings/full_index.faiss`, katalog `data/embeddings/full_catalog.csv` konumundadır.
-- Çalışan akış `src/run_search.py` ile başlar; `src/encode_query.py`, `src/search_faiss.py` ve `src/visualize_results.py` betiklerini **ayrı alt süreçlerde** sırayla çalıştırır. PyTorch/CLIP ve FAISS'i tek süreçte birleştirmek daha önce `segmentation fault` oluşturmuştur; bu mimariyi koru.
-- Kıyafet ve ayakkabı aramaları başarıyla test edilmiştir. Kullanıcı sorgu görselini katalog numarasıyla veya Tkinter dosya seçicisiyle seçebilir. Kategori filtresi eklenmesi kararlaştırılmamıştır; kapsam dışı sorgu kontrolü bundan ayrıdır.
-- Mevcut görselleri, 103 embedding parçasını, FAISS indeksini, kataloğu ve çalışan kodları silme veya gereksiz yere yeniden üretme.
-- Hibrit arama, Zero-Shot kapsam kontrolü ve düşük benzerlik uyarısı kullanıcı testlerinde çalıştı. Düşük ham CLIP skoru ret nedeni değildir; 0.65 deneysel uyarı eşiğidir. GiyBul Version8, Streamlit üzerinden görsel, metin ve görsel + metin akışlarını içerir. Güncel doğrulama kapsamı için proje özetine bak. Tamamlanmamış özellikleri tamamlanmış gösterme; deneysel skorları doğruluk oranı olarak sunma.
+- Proje adı **GiyBul** (önceki adı FindSimilar); görüntü işleme dersi için kıyafet ve ayakkabı görsellerinde benzer ürün arama motorudur. Çalışma düzeni, GitHub paylaşım kuralları ve onay düzeni için `context/kurallar-ve-sinirlar.md` dosyasını uygula.
+- Çalışma Git dalları ve worktree'lerle yürür: yeni arayüz `arayuz-b` dalında (`FindSimilar-arayuz` worktree'si, veriyi `GIYBUL_SHARED_ROOT` ile okur), eski arayüz yerel `demo-hazirlik` dalındadır. **Onay olmadan commit, push veya merge yapma; `main` dalına izinsiz merge etme, force push kullanma.** Depo herkese açıktır; veri seti, embedding, FAISS, model ağırlığı, kullanıcı fotoğrafı ve lisansı doğrulanmamış görseller GitHub'a gönderilmez.
+- Geliştirme ortamları: Apple M2 MacBook, Python 3.11 ve `.venv` (güncel sürümün doğrulandığı ortam); Windows 11, Python 3.12.0 ve `.venv_windows` (güncel sürüm Windows'ta doğrulanmadı). Ortama uygun yorumlayıcıyı kullan.
+- Katalog **102.615 kayıttır** (52.591 kıyafet DeepFashion In-Shop, 50.024 ayakkabı UT Zappos50K); 3 kaydın görseli diskte yoktur, indekste **102.612** görsel bulunur.
+- Ana uygulama **Streamlit `app.py`**'dir. Ana arama modeli **FashionCLIP (512 boyutlu) + FAISS**'tir; indeks ve katalog `data/embeddings/fashionclip/` altındadır. Kapsam doğrulaması ve ürün türü tahmini **CLIP** ile, tıklayarak ürün seçme **SegFormer** ile yapılır. Model ayarı `src/model_config.py` dosyasındadır; `GIYBUL_SEARCH_MODEL=clip` eski sisteme döner. CLIP (`data/embeddings/full_index.faiss`, `full_catalog.csv`, `full/`) ve SigLIP2 (`data/embeddings/siglip2/`) dosyaları korunur; her model yalnız kendi indeksiyle kullanılır.
+- Arama modları: görsel, metin ve özellik bazlı hibrit (görsel + metin). Alt süreç mimarisi `app.py` ve `src/run_search.py` ile uygulanır: `src/encode_query.py`, `src/search_faiss.py` ve `src/visualize_results.py` **ayrı alt süreçlerde** çalışır. PyTorch/CLIP ve FAISS'i tek süreçte birleştirmek daha önce `segmentation fault` oluşturmuştur; bu mimariyi koru. `src/run_search.py` terminal akışıdır (katalog numarası veya Tkinter dosya seçici).
+- **Kategori filtresi yapılmayacaktır** (karar); kapsam dışı sorgu kontrolü bundan ayrıdır. Kullanıcıya ürün türü veya renk seçtirilmez.
+- Mevcut görselleri, 103 embedding parçasını, FAISS indekslerini, kataloğu, tabloları ve çalışan kodları silme veya gereksiz yere yeniden üretme. Yeni model veya embedding oluşturma. Algoritma geliştirme aşaması kapatılmıştır; yeni deney, model veya optimizasyon başlatma.
+- Hibrit arama, Zero-Shot kapsam kontrolü ve düşük benzerlik uyarısı kullanıcı testlerinde çalıştı. Düşük ham skor ret nedeni değildir; uyarı eşiği deneyseldir (FashionCLIP 0.60, CLIP ayarında 0.65). Renk ve hibrit arama iyileştirmeleri tamamen çözülmüş sayılmaz; bilinen sınırlar `context/proje-ozeti.md` içindedir. Tamamlanmamış özellikleri tamamlanmış gösterme; deneysel skorları doğruluk oranı olarak sunma. Windows'ta doğrulanmayan adımları test edilmiş gibi sunma.
+- Testler dosya dosya çalıştırılır (`python -m unittest tests.<dosya>`); tek süreçte `unittest discover` OpenMP çakışmasıyla çöker.
 - **Son teslim tarihi: 22 Aralık 2026.**
 - Kullanıcıyla Türkçe, kısa ve adım adım ilerle; her seferinde yalnızca sıradaki uygulanabilir adımı ver. Ana özellikleri önce geliştir; ayrıntılı kod anlatımını sunum öncesine bırak.
-- Ayrıntılar ve güncel kararlar için `context/README.md` üzerinden ilgili bağlam belgelerini kontrol et.
+- Ayrıntılar ve güncel kararlar için `context/README.md` üzerinden ilgili bağlam belgelerini kontrol et. Kurulum ve çalıştırma için kök `README.md` dosyasına bak.

@@ -1,0 +1,33 @@
+{
+  "n_queries": 20,
+  "seed": 1,
+  "results": {
+    "clip": {
+      "hit_at_1": 0.35,
+      "hit_at_10": 0.65,
+      "recall_at_10": 0.3917,
+      "mrr": 0.4488,
+      "distinct_products": 8.8,
+      "back_side_in_top10": 2.45,
+      "seconds_per_query": 0.005
+    },
+    "sistem_tum_gorunum": {
+      "hit_at_1": 0.6,
+      "hit_at_10": 0.8,
+      "recall_at_10": 0.4542,
+      "mrr": 0.6521,
+      "distinct_products": 8.8,
+      "back_side_in_top10": 3.1,
+      "seconds_per_query": 0.822
+    },
+    "sistem": {
+      "hit_at_1": 0.2,
+      "hit_at_10": 0.4,
+      "recall_at_10": 0.1458,
+      "mrr": 0.2627,
+      "distinct_products": 9.5,
+      "back_side_in_top10": 0.0,
+      "seconds_per_query": 0.78
+    }
+  }
+}

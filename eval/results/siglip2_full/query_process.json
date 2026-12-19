@@ -1,0 +1,14 @@
+{
+  "clip": {
+    "sure_s_ortanca": 3.23,
+    "tepe_GB": 0.49
+  },
+  "fashionclip": {
+    "sure_s_ortanca": 3.33,
+    "tepe_GB": 0.49
+  },
+  "siglip2": {
+    "sure_s_ortanca": 3.95,
+    "tepe_GB": 0.96
+  }
+}

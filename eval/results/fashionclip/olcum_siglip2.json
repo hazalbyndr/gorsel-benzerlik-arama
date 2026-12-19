@@ -1,0 +1,13 @@
+{
+  "model": "siglip2",
+  "aygit": "mps",
+  "vektor_boyutu": 768,
+  "parametre_milyon": 375.2,
+  "yukleme_s": 2.73,
+  "gorsel_saniye": 55.2,
+  "tek_gorsel_ms": 27.9,
+  "tek_metin_ms": 12.4,
+  "tam_katalog_vektorleme_dk": 31.0,
+  "tam_indeks_MB": 315.2,
+  "mps_bellek_MB": 2652
+}
