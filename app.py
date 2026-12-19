@@ -43,11 +43,6 @@ st.set_page_config(
 
 # Arayuz gorunumu ui/giybul.css dosyasindadir; yazi tipleri ve gorseller static/giybul altindan sunulur.
 STATIC = "/app/static/giybul"
-# Ana sayfa kategori fotoğrafları: "urun" = mankensiz ürün görselleri (bkz. static/giybul/img/urun/KAYNAKLAR.md); "yedek-pexels-manken" ve "." (eski katalog) önceki sürümlerdir
-TILE_DIR = "urun"
-# Tarayıcı önbelleği eski karo görselini göstermesin diye dosya değişim zamanı adrese eklenir
-_tile_dir = ROOT / "static" / "giybul" / "img" / TILE_DIR
-TILE_V = int(max((p.stat().st_mtime for p in _tile_dir.glob("k?.jpg")), default=0))
 st.markdown(
     f"<style>{(ROOT / 'ui' / 'giybul.css').read_text(encoding='utf-8')}</style>",
     unsafe_allow_html=True
@@ -548,9 +543,6 @@ work = searched or has_upload
 st.markdown(f"""
 <div class="gb-nav">
 <a class="gb-logo" href="/" target="_self">Giy<span>Bul</span></a>
-<ul>
-<li class="on"><a href="#calisma">Arama Motoru</a></li>
-</ul>
 <div class="sp"></div>
 </div>
 """, unsafe_allow_html=True)
@@ -558,6 +550,7 @@ st.markdown(f"""
 if not work:
 
     st.markdown("""
+<style>.gb-intro{padding-top:76px!important}.gb-foot{margin-top:120px!important}</style>
 <div class="gb-intro">
 <div class="gb-eyebrow">Görsel moda araması</div>
 <h1>Gördüğünü bul.</h1>
@@ -979,21 +972,8 @@ with main:
 
 
 # ==========================================
-# FOTOGRAF DIZISI VE ALT BILGI
+# ALT BILGI
 # ==========================================
-
-if not work:
-
-    st.markdown(f"""
-<div class="gb-sky">
-<a class="gb-tile gb-k1" href="?kategori=kazak" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k1.jpg?v={TILE_V}" alt=""><span>Kazak</span></a>
-<a class="gb-tile gb-k2" href="?kategori=hırka" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k2.jpg?v={TILE_V}" alt=""><span>Hırka</span></a>
-<a class="gb-tile gb-k3" href="?kategori=ayakkabı" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k3.jpg?v={TILE_V}" alt=""><span>Ayakkabı</span></a>
-<a class="gb-tile gb-k4" href="?kategori=elbise" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k4.jpg?v={TILE_V}" alt=""><span>Elbise</span></a>
-<a class="gb-tile gb-k5" href="?kategori=gömlek" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k5.jpg?v={TILE_V}" alt=""><span>Gömlek</span></a>
-<a class="gb-tile gb-k6" href="?kategori=bot" target="_self"><img src="{STATIC}/img/{TILE_DIR}/k6.jpg?v={TILE_V}" alt=""><span>Bot</span></a>
-</div>
-""", unsafe_allow_html=True)
 
 st.markdown(f"""
 <div class="gb-foot"><span>{APP_NAME} · 2026</span><span>{MODEL_LABEL} · FAISS</span></div>
