@@ -1,5 +1,7 @@
 # GiyBul: görsel arama modeli karşılaştırması (CLIP, SigLIP2, FashionCLIP)
 
+> **Yayım notu:** Bu raporda anılan örnek ve deney görselleri (veri seti ürün fotoğraflarından ve gerçek fotoğraflardan türedikleri için) lisans ve gizlilik nedeniyle bu depoda yayımlanmamıştır; görsellere yapılan bağlantılar kaldırıldı. Raporun sayıları ve açıklamaları değişmemiştir.
+
 Deney tarihi: 16 Aralık 2026
 
 ## 1. Sonuç

@@ -1,0 +1,14 @@
+# Deney ve değerlendirme betikleri (eval/) için EK bağımlılıklar.
+# Uygulamanın ana requirements.txt dosyası bunları içermez; yalnızca eval/ betikleri için kurun:
+#   pip install -r eval/requirements.txt
+# Betikler ayrıca yerelde bulunması gereken veri, indeks ve model önbelleğine ihtiyaç duyar (bkz. eval/README.md).
+-r ../requirements.txt
+
+# Yerel .venv'de kurulu ve kullanılan sürümler: pandas 3.1.1, websockets 17.4
+pandas        # eval/type_recognition/kume.py, ortak.py, vektor_dok.py
+websockets    # eval/ui_test.py (Chrome DevTools Protokolü ile tarayıcı testi; ayrıca Google Chrome gerekir)
+
+# Marqo-FashionSigLIP betikleri (eval/bench_marqo.py, embed_full_marqo.py, embed_marqo_subcatalog.py,
+# build_marqo_index.py ve ilgili karşılaştırmalar). Marqo modeli transformers ile değil open_clip ile yüklenir.
+# Not: Bu paket geliştirme ortamındaki (.venv) kurulumda bulunmuyor; sürüm bu depo hazırlanırken doğrulanmadı.
+open_clip_torch

@@ -1,5 +1,7 @@
 # FashionCLIP ve Marqo-FashionSigLIP: tam katalog karşılaştırması
 
+> **Yayım notu:** Bu raporda anılan örnek ve deney görselleri (veri seti ürün fotoğraflarından ve gerçek fotoğraflardan türedikleri için) lisans ve gizlilik nedeniyle bu depoda yayımlanmamıştır; görsellere yapılan bağlantılar kaldırıldı. Raporun sayıları ve açıklamaları değişmemiştir.
+
 Ölçüm tarihi: 16–17 Aralık 2026 · GiyBul · Apple M2 MacBook
 
 ## Özet

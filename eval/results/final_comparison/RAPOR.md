@@ -1,5 +1,7 @@
 # GiyBul: nihai model karşılaştırma raporu
 
+> **Yayım notu:** Bu raporda anılan örnek ve deney görselleri (veri seti ürün fotoğraflarından ve gerçek fotoğraflardan türedikleri için) lisans ve gizlilik nedeniyle bu depoda yayımlanmamıştır; görsellere yapılan bağlantılar kaldırıldı. Raporun sayıları ve açıklamaları değişmemiştir.
+
 CLIP, FashionCLIP, SigLIP2 ve Marqo-FashionSigLIP · Ölçüm tarihi: 17 Aralık 2026 · Apple M2 MacBook (16 GB)
 
 ## 1. Sonuç
@@ -186,7 +188,7 @@ Ana koşul metin ağırlığının %50 olmasıdır.
 Örnekler elle seçilmedi: her kategori için test sırasındaki **ilk** uygun sorgu alındı. Yeşil çerçeve doğru ürünü gösterir; her modelin ilk 5 sonucu çizilir.
 
 ### Giyim
-![Giyim örnekleri](ornek_giyim.png)
+*(Örnek görsel lisans ve gizlilik nedeniyle yayımlanmadı.)*
 
 | Durum (ilk 10, 291 sorgu) | Sorgu sayısı |
 |---|---|
@@ -197,7 +199,7 @@ Ana koşul metin ağırlığının %50 olmasıdır.
 | FashionCLIP bulamadı, en az bir model buldu | 40 |
 
 ### Ayakkabı
-![Ayakkabı örnekleri](ornek_ayakkabi.png)
+*(Örnek görsel lisans ve gizlilik nedeniyle yayımlanmadı.)*
 
 | Durum (ilk 10, 300 sorgu) | Sorgu sayısı |
 |---|---|
@@ -210,7 +212,7 @@ Ana koşul metin ağırlığının %50 olmasıdır.
 Ayakkabıda "yalnız Marqo" ve "FashionCLIP bulamadı" kurallarının ilk örneği aynı sorgudur.
 
 ### Gerçek fotoğraflar
-![Gerçek fotoğraf örnekleri](ornek_gercek.png)
+*(Örnek görsel lisans ve gizlilik nedeniyle yayımlanmadı.)*
 
 34 kesimin 3'ünde dört model de iyi (tür uyumu ≥ 0,8), 9'unda dört model de kötüdür (≤ 0,2). FashionCLIP'in Marqo'dan en az 0,5 önde olduğu 1 kesim vardır; tersi yoktur. Bu testte "doğru ürün" bilinmediği için çerçeve çizilmemiştir.
 
