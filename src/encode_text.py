@@ -7,6 +7,7 @@ from transformers import CLIPTokenizer, CLIPTextModelWithProjection
 
 from text_translator import translate_text
 from query_intent import parse_query
+import features as feature_query
 
 
 from model_config import SEARCH, VALIDATION_MODEL_NAME
@@ -62,6 +63,7 @@ def encode_text(text, region_color=False, compose_kind=False):
     translated_text = " ".join(terms) or "clothing or footwear"
     if not intent.kinds and not source_kind and (intent.colors or intent.modifiers) and not intent.remainder:
         translated_text += " clothing or footwear"
+    scope_text = translated_text  # kapsam denetimi her zaman yazilan metinle yapilir
 
     print("Türkçe sorgu:", text)
     print("İngilizce sorgu:", translated_text)
@@ -76,12 +78,19 @@ def encode_text(text, region_color=False, compose_kind=False):
     # Metin kapsam disi mi? (esikler CLIP icin ayarlidir)
     check_scope = bool(intent.remainder and not intent.kinds and not intent.modifiers)
     if check_scope:
-        checked = embed(MODEL_NAME, [translated_text, *FASHION_PROMPTS, *OTHER_PROMPTS])
+        checked = embed(MODEL_NAME, [scope_text, *FASHION_PROMPTS, *OTHER_PROMPTS])
         scores = checked[1:] @ checked[0]
         fashion = float(scores[:len(FASHION_PROMPTS)].max())
         other = float(scores[len(FASHION_PROMPTS):].max())
         if other >= 0.80 and other - fashion >= 0.05:
             raise UnsupportedText(translated_text)
+
+    # Hibrit aramada sorgu, kaynak urunun ozellikleri ve kullanicinin degistirdikleriyle kurulur (src/features.py).
+    feature_plan = build_feature_plan(intent, embed) if compose_kind and feature_query.enabled() else None
+    if feature_plan is None:
+        feature_query.clear_plan()
+    else:
+        translated_text = feature_plan["query_en"]
 
     # Arama vektoru, arama indeksiyle ayni modelden uretilir
     features = embed(SEARCH.model_name, [translated_text])
@@ -101,6 +110,65 @@ def encode_text(text, region_color=False, compose_kind=False):
     print("Metin embedding başarıyla kaydedildi.")
 
     return vector
+
+
+def build_feature_plan(intent, embed):
+    """Ozellik bazli hibrit sorgu: kaynak gorselin ozelliklerini cikarir, kullanicinin degistirdiklerini uygular.
+
+    Hata olursa None doner (eski sorgu kurma davranisi kullanilir). Plan JSON olarak yazilir; arama asamasi okur."""
+    import attributes
+    import color_check
+    import kind_table
+
+    image_file = QUERY_OUTPUT_DIR / "query_vector.npy"
+    if not image_file.is_file():
+        return None
+    try:
+        image = torch.from_numpy(np.load(image_file).reshape(-1)).float()
+        image = image / image.norm()
+        target = kind_table.source_target()
+        kind = target[1] if target and target[0] == "kind" else ""
+        noun = kind or "garment"
+
+        groups = {  # grup -> (degerler, cumleler)
+            "color": (list(color_check.COLORS), [f"a photo of a {color_check.PROMPT_NAMES.get(c, c)} {kind or 'clothing item'}"
+                                                 for c in color_check.COLORS]),
+        }
+        for group in ("pattern", "material"):
+            values = attributes.VOCABULARY[group]
+            groups[group] = (list(values), [template.format(kind=noun) for template in values.values()])
+        groups.update(feature_query.prompts_for(kind))
+        prompts = [prompt for _, (_, texts) in groups.items() for prompt in texts]
+        vectors = embed(SEARCH.model_name, prompts)
+        probabilities, start = {}, 0
+        for group, (values, texts) in groups.items():
+            chunk = vectors[start:start + len(texts)]
+            start += len(texts)
+            scores = torch.softmax(feature_query.TEMPERATURE * (chunk @ image), dim=0).numpy()
+            probabilities[group] = dict(zip(values, map(float, scores)))
+
+        source = feature_query.source_features(kind, probabilities, intent.excluded_colors)
+        changes, remainder, free = feature_query.parse_user_changes(intent)
+        final_kind, final, kept, replaced, dropped = feature_query.merge(kind, source, changes)
+        remainder_english = translate_text(remainder) if remainder.strip() else ""
+        query_en, query_tr = feature_query.build_query(final_kind, final, free, remainder_english)
+        if not final_kind and not remainder_english:
+            query_en += " clothing or footwear"
+        plan = {
+            "kind": kind, "final_kind": final_kind, "source": source, "changes": changes, "replaced": replaced,
+            "kept": kept, "dropped": dropped, "final": final, "query_en": query_en, "query_tr": query_tr,
+            "user_text": " ".join(filter(None, [intent.remainder])),
+            "unreliable_groups": sorted(feature_query.UNRELIABLE),
+            "unreliable_values": sorted("/".join(item) for item in feature_query.UNRELIABLE_VALUES),
+        }
+        feature_query.save_plan(plan, image_file)
+        print("--- Ozellik bazli sorgu ---")
+        for line in feature_query.plan_summary(plan):
+            print(line)
+        return plan
+    except Exception as error:  # ozellik cikarimi basarisizsa eski sorgu kurma kullanilir
+        print("Ozellik bazli sorgu kurulamadi, eski yontem kullaniliyor:", error)
+        return None
 
 
 def source_kind_word():

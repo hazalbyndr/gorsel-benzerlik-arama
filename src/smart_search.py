@@ -14,6 +14,7 @@ from image_ranking import read_features
 from product_comparison import compare_shapes, compare_textures
 from product_views import prefer_front_views
 import attributes
+import features
 import kind_table
 import region_color as region
 from project_paths import catalog_image_path
@@ -182,14 +183,14 @@ def widen_for_color(index, products, positions, vector, target, agreement, mode=
     return sorted(seen | {int(i) for i in best})
 
 
-def kind_gated_pool(index, products, positions, text_vector, visual_vector, intent):
+def kind_gated_pool(index, products, positions, text_vector, visual_vector, intent, override=None):
     """Kullanici metinde tur yazmadiysa kaynak urunun (guvenilir) turunu/ust grubunu kapi olarak uygular.
 
     Tur yalniz puan bonusu degildir: kapidan gecmeyen adaylar havuza girmez. Kapidan once havuz, kapiya uyan
     daha cok adayla genisletilir ki kapi listeyi bosaltmasin; uygun urun azsa liste kisa kalir."""
     if visual_vector is None or intent.kinds:
         return positions
-    target = kind_table.source_target()
+    target = ("kind", override) if override else kind_table.source_target()
     if target is None or kind_table.load_table() is None or not kind_table.enabled():
         return positions
     wider = set(positions)
@@ -220,16 +221,44 @@ def attribute_gated_pool(index, products, positions, visual_vector, intent):
     return sorted(set(kept) | set(candidates[:attributes.POOL_LIMIT]))
 
 
+def feature_gated_pool(index, products, positions, visual_vector, mask, override=None):
+    """Kullanicinin yazdigi yeni ozellikler (kol, yaka, boy, paca, konc) kapi olur: saglamayan urun havuza girmez.
+
+    Ozelligi saglayan urunler arasindan kaynak gorsele en yakin olanlar havuza eklenir; uygun urun azsa liste kisa kalir."""
+    parameters = faiss.SearchParameters()
+    parameters.sel = faiss.IDSelectorBatch(np.flatnonzero(mask).astype(np.int64))
+    _, found = index.search(visual_vector, min(index.ntotal, 4000), params=parameters)
+    candidates = [int(i) for i in found[0] if i >= 0]
+    target = ("kind", override) if override else kind_table.source_target()
+    if target is not None:
+        candidates = kind_table.gate(products, candidates, target)
+    kept = [p for p in positions if mask[p]]
+    return sorted(set(kept) | set(candidates[:attributes.POOL_LIMIT]))
+
+
 def rank_query(index, products, text_vector, intent, *, image_path=None, visual_vector=None, text_weight=None,
                region_color=None, source_vector=None):
     cv2.setNumThreads(1)
     weights = query_weights(intent, visual_vector is not None, text_weight)
+    # Ozellik bazli hibrit sorgu (src/features.py): kaynak ozellikleri + kullanicinin degistirdikleri.
+    plan = features.load_plan() if visual_vector is not None else None
+    feature_mask = features.gate_mask(products, plan) if plan else None
+    bonus, bonus_max = features.feature_bonus(products, plan) if plan else (None, 0.0)
+    if plan and features.conflicts_with_shape(plan):
+        weights = {name: weight for name, weight in weights.items() if name != "shape"}  # eski siluet degisen ozellikle catisir
     inferred = infer_kind(products, nearest(index, visual_vector if source_vector is None else source_vector, 16),
                           use_fashionclip=True) if visual_vector is not None else ""
     target = intent.kinds or ((inferred,) if inferred else ())
+    # Kullanici istegi kaynagin turunu degistiriyorsa (ornegin topuksuz + topuklu ayakkabi -> duz ayakkabi) eski tur catismaz.
+    kind_override = plan["final_kind"] if plan and plan.get("kind") and plan.get("final_kind") != plan["kind"] \
+        and not intent.kinds else None
+    if kind_override:
+        target = (kind_override,)
     positions = candidate_pool(index, products, text_vector, visual_vector, intent, target, weights)
-    positions = kind_gated_pool(index, products, positions, text_vector, visual_vector, intent)
+    positions = kind_gated_pool(index, products, positions, text_vector, visual_vector, intent, kind_override)
     positions = attribute_gated_pool(index, products, positions, visual_vector, intent)
+    if feature_mask is not None:
+        positions = feature_gated_pool(index, products, positions, visual_vector, feature_mask, kind_override)
     colors = active_colors(intent)
     if colors:
         vector = visual_vector if visual_vector is not None else text_vector
@@ -284,6 +313,9 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
         total = combine({**scores, **scaled}, weights, type_match)
         if fit is not None:
             total = region.adjusted(total, fit[position], type_match)
+        if bonus is not None:
+            scores["bonus"] = float(bonus[position])
+            total = (total + scores["bonus"]) / (1.0 + bonus_max)  # puan 1'i asmaz, siralama bonusu korur
         scored.append((total, product, labels, type_match, scores, scaled))
 
     scored.sort(key=lambda item: item[0], reverse=True)
@@ -338,7 +370,8 @@ def rank_query(index, products, text_vector, intent, *, image_path=None, visual_
             "subcategory": product["subcategory"],
             "product_kind": product_kind(product),
             "catalog_color": product.get("color", ""),
-            "score": final_score(scores, scaled, weights, type_match, fit is not None),
+            "score": (final_score(scores, scaled, weights, type_match, fit is not None) + scores.get("bonus", 0.0))
+            / (1.0 + bonus_max),
             "text_score": scores["text"],
             "image_score": scores["image"],
             "color_score": scores["color"],

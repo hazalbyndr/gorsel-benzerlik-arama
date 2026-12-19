@@ -125,7 +125,16 @@ h1,h2,h3{letter-spacing:-.04em}
 .st-key-seg button[kind="segmented_controlActive"],.st-key-seg button[data-testid="stBaseButton-segmented_controlActive"]{background:var(--ink)!important;color:#fff!important;box-shadow:none!important;font-weight:600!important}
 .st-key-seg button:not([kind="segmented_controlActive"]):hover{color:var(--ink)!important}
 .st-key-refimg [data-testid="stImage"]{display:flex;justify-content:flex-start}
-.st-key-refimg img{max-height:320px;width:auto!important;max-width:100%;object-fit:contain}
+.st-key-refimg{position:relative}
+.st-key-refimg [data-testid="stImage"] img{max-height:320px;width:auto!important;max-width:100%;object-fit:contain}
+.st-key-opts .st-key-refimg{max-width:480px}
+/* Seçilen ürün kartı: ana fotoğrafın hemen altında, yatay (150 × 150 önizleme + ad) */
+.gb-selcard{display:flex;align-items:center;gap:16px;box-sizing:border-box;min-height:170px;background:#fff;border:1px solid var(--line,#E5E5E7);border-radius:12px;padding:10px 16px 10px 10px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.gb-selcard img{width:150px;max-width:58%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#F5F5F7;border-radius:8px;flex:none}
+.gb-selcard div{display:flex;flex-direction:column;gap:1px;min-width:0}
+.gb-selcard b{font-size:15px;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.gb-selcard span{font-size:12px;color:var(--mute)}
+.st-key-selcard_below{margin:-4px 0 8px}
 .gb-intro{padding-top:32px}
 .gb-sub{margin:12px auto 16px}
 .st-key-composer{margin-top:8px}
@@ -137,3 +146,15 @@ h1,h2,h3{letter-spacing:-.04em}
 .st-key-seg button[aria-checked="true"]{background:var(--ink)!important;color:#fff!important;box-shadow:none!important;font-weight:600!important}
 .st-key-seg button[aria-checked="true"] *{color:#fff!important}
 .st-key-seg button[aria-checked="false"]:hover{color:var(--ink)!important}
+
+/* yazım düzeltme bildirimi */
+.st-key-spellnote{max-width:960px;margin:8px auto 0;display:flex;flex-direction:column;align-items:center;gap:0}
+.st-key-spellnote [data-testid="stMarkdownContainer"] p{font-size:13px;color:var(--mute);margin:0}
+.st-key-spellnote [data-testid="stMarkdownContainer"] strong{color:var(--ink);font-weight:600}
+.st-key-spellnote button{min-height:0!important;padding:0!important;border:0!important;background:transparent!important;color:var(--mute)!important;font-size:12px!important;font-weight:500!important;text-decoration:underline;text-underline-offset:3px}
+.st-key-spellnote button:hover{color:var(--ink)!important}
+.st-key-spellnote [data-testid="stElementContainer"]{width:100%;text-align:center}
+.st-key-spellnote [data-testid="stElementContainer"]:has(button){display:flex;justify-content:center}
+.st-key-spellnote{gap:4px!important}
+.st-key-spellnote [data-testid="stMarkdownContainer"] p{line-height:1.6!important;margin-bottom:6px!important}
+.st-key-spellnote [data-testid="stElementContainer"]:has(button){margin-top:6px}

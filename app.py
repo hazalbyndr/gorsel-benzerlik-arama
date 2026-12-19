@@ -19,6 +19,7 @@ from src.project_paths import ROOT, catalog_image_path
 
 sys.path.insert(0, str(ROOT / "src"))
 from model_config import SEARCH
+from spell_fix import correct_text
 
 
 APP_NAME = "GiyBul"
@@ -30,6 +31,8 @@ UPLOAD_DIR = ROOT / "data" / "queries"
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
 from html import escape
+from io import BytesIO
+import base64
 
 st.set_page_config(
     page_title=f"{APP_NAME} | Kıyafet ve Ayakkabı Keşfi",
@@ -67,6 +70,13 @@ def run_script(output_dir, filename, *args):
             "GIYBUL_QUERY_OUTPUT_DIR": str(output_dir)
         }
     )
+
+
+def log_feature_plan(stdout):
+    """Hibrit aramada tespit edilen kaynak ozellikleri ve nihai sorguyu gelistirme loguna (terminale) yazar."""
+    start, end = stdout.find("--- Ozellik bazli sorgu"), stdout.find("Vektör boyutu")
+    if start >= 0:
+        print(stdout[start:end if end > start else None].rstrip(), flush=True)
 
 
 def error_response(result):
@@ -133,6 +143,8 @@ def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, te
             if result.returncode != 0:
                 return error_response(result)
 
+            log_feature_plan(result.stdout)
+
         # Arama yontemine gore script secimi
         if mode == "image":
 
@@ -184,7 +196,6 @@ def execute_search_steps(output_dir, mode, image_path, text, allow_uncertain, te
 # TIKLAYARAK URUN SECME
 # ==========================================
 
-SELECT_VIEW_WIDTH = 480
 # Tiklayarak secilen urunun renk uyumu: "full" = renk uyumu + renge duyarli genisletilmis havuz (src/region_color.py).
 REGION_COLOR_MODE = "full"
 REGION_PALETTE = [
@@ -285,11 +296,12 @@ def product_selector(image, image_id):
 
     selected_key = f"selected_region_{image_id}"
     selected = st.session_state.get(selected_key)
+    names = {r["id"]: r["name"] for r in info["regions"]}
 
-    st.caption("Aramak istediğin ürünün üzerine tıkla. Renkli bölgeler algılanan ürünlerdir.")
+    # Renkli fotograf panelin tam genisligini kullanir (goruntulenen boyuta gore olceklenir).
     click = streamlit_image_coordinates(
         overlay_regions(image, info, selected),
-        width=SELECT_VIEW_WIDTH,
+        width="stretch",
         key=f"click_{image_id}",
     )
     if click:
@@ -297,13 +309,22 @@ def product_selector(image, image_id):
         if region:
             selected = st.session_state[selected_key] = region
 
-    names = {r["id"]: r["name"] for r in info["regions"]}
     if selected not in names:
-        st.info("Henüz ürün seçmedin. Seçmezsen tüm fotoğraf aranır.")
+        st.caption("Aramak istediğin ürüne tıkla. Seçmezsen tüm fotoğraf aranır.")
         return None, image_id, ""
 
+    # Secilen urun karti her zaman ana fotografin hemen altindadir (yerlesim fotografa veya aramaya baglanmaz).
     crop = crop_region(image, info, selected)
-    st.image(crop, caption=f"Aranacak ürün · {names[selected]}", width=200)
+    thumb = crop.copy()
+    thumb.thumbnail((300, 300))
+    buffer = BytesIO()
+    thumb.save(buffer, format="PNG")
+    card = (
+        f'<div class="gb-selcard"><img src="data:image/png;base64,{base64.b64encode(buffer.getvalue()).decode()}" alt="">'
+        f'<div><b>{escape(names[selected])}</b><span>Seçilen ürün</span></div></div>'
+    )
+    with st.container(key="selcard_below"):
+        st.markdown(card, unsafe_allow_html=True)
 
     type_word = REGION_TYPE_WORDS.get(names[selected], "")
     if type_word and not st.checkbox(
@@ -509,8 +530,15 @@ def use_sample(mode, sample):
 # SAYFA
 # ==========================================
 
-work = bool(st.session_state.get("searched"))
-SELECT_VIEW_WIDTH = 340 if work else 480
+searched = bool(st.session_state.get("searched"))
+
+# Fotograf yuklendigi anda sonuc ekranindaki iki sutunlu yerlesim kullanilir; boylece sol panelin
+# genisligi ve gorsel boyutlari aramanin sonuclanip sonuclanmamasina bagli olmaz.
+pre_mode = {"Görsel": "image", "Metin": "text", "Görsel + Metin": "hybrid"}.get(
+    st.session_state.get("search_mode") or "Görsel", "image"
+)
+has_upload = pre_mode in ("image", "hybrid") and st.session_state.get(f"upload_{pre_mode}") is not None
+work = searched or has_upload
 
 st.markdown(f"""
 <div class="gb-nav">
@@ -527,7 +555,7 @@ if not work:
     st.markdown("""
 <div class="gb-intro">
 <div class="gb-eyebrow">Görsel moda araması</div>
-<h1>Gördüğünü bul.<br><em>Tarzını</em> keşfet.</h1>
+<h1>Gördüğünü bul.</h1>
 <div class="gb-sub">Bir fotoğraf yükle veya aradığın ürünü tarif et.</div>
 </div>
 """, unsafe_allow_html=True)
@@ -547,10 +575,10 @@ with st.container(key="seg"):
     search_choice = st.segmented_control(
         "Arama yöntemi",
         ["Görsel", "Metin", "Görsel + Metin"],
-        default="Görsel + Metin",
+        default="Görsel",
         key="search_mode",
         label_visibility="collapsed"
-    ) or "Görsel + Metin"
+    ) or "Görsel"
 
 mode = {
     "Görsel": "image",
@@ -639,6 +667,29 @@ with st.container(key="composer"):
             key="search_button"
         )
 
+def toggle_spell():
+    """Duzeltilmis metin ile yazilan (orijinal) metin arasinda gecer ve aramayi yeniden calistirir."""
+    note = st.session_state["spell_note"]
+    note["applied"] = not note["applied"]
+    st.session_state["spell_rerun"] = True
+
+
+# Yazim duzeltmesi yapildiysa arama cubugunun altinda sade bir bildirim gosterilir.
+spell_note = st.session_state.get("spell_note")
+
+if spell_note and mode != "image" and spell_note["for_query"] == query and st.session_state.get("response"):
+
+    with st.container(key="spellnote"):
+
+        if spell_note["applied"]:
+            st.markdown(f"**{escape(spell_note['corrected'])}** için sonuçlar gösteriliyor")
+            toggle_label = f"Bunun yerine “{query}” ile ara"
+        else:
+            st.markdown(f"**{escape(query)}** için sonuçlar gösteriliyor")
+            toggle_label = f"Düzeltilmiş metinle ara: {spell_note['corrected']}"
+
+        st.button(toggle_label, key="spell_toggle", on_click=toggle_spell)
+
 MODE_HELP = {
     "image": "Bir kıyafet veya ayakkabı fotoğrafı yükle. Görsel olarak benzer ürünleri bulur.",
     "text": "Renk, desen, kumaş veya ürün türünü Türkçe yazabilirsin. Örn. siyah deri bot.",
@@ -694,8 +745,8 @@ with panel:
 
         original_image_id = image_id
 
-        with st.container(key="refimg"):
-            st.image(image, use_container_width=True)
+        # Fotograf yeri: ozellik kapaliyken orijinal, aciksa tiklanabilir renkli fotograf (tek kopya).
+        gallery = st.container(key="refimg")
 
         # Tur etiketi, secim sonradan yapilsa da guncel kalsin diye yer tutucuya yazilir.
         kind_slot = st.empty()
@@ -715,13 +766,19 @@ with panel:
             help="Fotoğrafta birden fazla ürün varsa aramak istediğine tıklayarak seçebilirsin."
         ):
 
-            crop, crop_id, type_hint = product_selector(image, image_id)
+            with gallery:
+                crop, crop_id, type_hint = product_selector(image, image_id)
 
             if crop is not None:
 
                 image = crop
                 image_id = crop_id
                 image_path = UPLOAD_DIR / f"{image_id}.png"
+
+        else:
+
+            with gallery:
+                st.image(image, use_container_width=True)
 
         # Kullanici bir bolge sectiyse etiket sectigi urunun turunu gosterir;
         # secmediyse aramanin tahmin ettigi tur gosterilir (yalniz arayuz etiketi).
@@ -740,7 +797,8 @@ with panel:
             kind = response["data"].get("detected_kind")
             label = "Tahmin edilen ürün türü"
 
-        if kind:
+        # Secilen urunun turu onizlemenin altinda yazildigi icin burada tekrar edilmez.
+        if kind and not (st.session_state.get(f"select_toggle_{mode}") and selected_region):
 
             kind_slot.markdown(
                 f'<div class="gb-reflabel"><b>{escape(kind)}</b><span>{label}</span></div>',
@@ -748,12 +806,30 @@ with panel:
             )
 
 
+# Yazim duzeltmesi: arama oncesinde, ceviri ve metin analizinden once yapilir (src/spell_fix.py).
+spell_rerun = st.session_state.pop("spell_rerun", False)
+
+if search_clicked and ready:
+
+    fix = correct_text(query) if mode in ("text", "hybrid") and query else None
+    st.session_state["spell_note"] = (
+        {"for_query": query, "corrected": fix.text, "applied": True} if fix and fix.changed else None
+    )
+
+spell_note = st.session_state.get("spell_note")
+effective_query = query
+
+if spell_note and mode in ("text", "hybrid") and spell_note["for_query"] == query:
+
+    effective_query = spell_note["corrected"] if spell_note["applied"] else query
+    search_clicked = search_clicked or spell_rerun
+
 # Secilen urunun turu varsa, mevcut hibrit aramanin tur tercihi kullanilir.
 search_mode = mode
-search_text = query
+search_text = effective_query
 if type_hint:
     search_mode = "hybrid"
-    search_text = f"{type_hint} {query}".strip()
+    search_text = f"{type_hint} {effective_query}".strip()
 
 search_key = (mode, image_id, query, type_hint, text_weight)
 
@@ -768,7 +844,8 @@ if search_clicked and ready:
     if image is not None:
         image.save(image_path)
 
-    with st.spinner(
+    # Yukleniyor gostergesi sag panelde (sonuclarin gelecegi alanda) gorunur.
+    with main, st.spinner(
         "Kataloğumuz taranıyor, sana en uygun "
         "ürünler aranıyor..."
     ):
@@ -793,11 +870,19 @@ if search_clicked and ready:
 
 with main:
 
-    if work and not response:
+    if not response and searched:
 
         st.markdown(
             '<div class="gb-note">Arama ayarlarını değiştirdin. '
             'Yeni sonuçlar için <b>Keşfet</b> düğmesine bas.</div>',
+            unsafe_allow_html=True
+        )
+
+    elif not response and work and mode in ("image", "hybrid"):
+
+        st.markdown(
+            '<div class="gb-note">Fotoğraf hazır. Benzer ürünleri görmek için '
+            '<b>Keşfet</b> düğmesine bas.</div>',
             unsafe_allow_html=True
         )
 
@@ -873,7 +958,7 @@ with main:
             render_results(
                 response["data"],
                 mode,
-                query,
+                effective_query,
                 selected_kind
             )
 

@@ -5,6 +5,7 @@ import json
 import sys
 
 import attributes
+import features
 from color_check import active_colors
 from query_intent import KINDS, parse_query
 from smart_search import rank_query
@@ -67,6 +68,9 @@ def search_text(
             raise ValueError("GiyBul yalnızca giyim ve ayakkabı sorgularını destekler.")
         color_filter = bool(active_colors(intent))
         attribute_filter = attributes.gate_active(intent, visual_vector is not None)
+        plan = features.load_plan() if visual_vector is not None else None
+        if plan and features.gate_mask(products, plan) is not None:
+            attribute_filter = True  # yazilan kol/yaka/boy gibi ozellikler kapi: uygun urun azsa liste kisa kalir
         results, inferred = rank_query(
             index, products, query_vector, intent, image_path=image_path, visual_vector=visual_vector,
             text_weight=text_weight, region_color=region_color, source_vector=source_vector,

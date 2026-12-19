@@ -53,6 +53,40 @@ Yeni bilgisayarda sıra: sanal ortamı kur, `requirements.txt` paketlerini yükl
 
 Aynı veriyi kullanan ikinci bir proje kopyasından çalıştırırken `GIYBUL_SHARED_ROOT` değişkenine verinin bulunduğu proje kökünü ver; yüklenen görseller her kopyanın kendi `data/queries` klasörüne yazılır, böylece iki uygulama çakışmaz. Eski arayüze dönmek için `demo-hazirlik` dalını kullan.
 
+### Otomatik yazım düzeltme
+
+Metin ve Görsel + Metin aramalarında `src/spell_fix.py` belirgin yazım hatalarını (örn. "siyha kazak" → "siyah kazak") çeviriden önce düzeltir ve arama çubuğunun altında bildirir; kullanıcı tek tıkla orijinal metinle arayabilir. Ek kurulum, model veya internet gerekmez.
+
+### Özellik bazlı hibrit sorgu (kol, yaka, boy, renk, desen...)
+
+Hibrit aramada (fotoğraf + metin) sorgu, kaynak ürünün özelliklerinden kurulur (`src/features.py`):
+
+1. **Kaynak özellikleri çıkarılır** (`encode_text.py`, mevcut FashionCLIP vektörü; yeni model yok): ürün türü, renk, desen, malzeme, kol, yaka, boy, kalıp, paça, topuk, konç. Her grup için olasılık hesaplanır; yalnız güvenilir olanlar "tespit edilmiş" sayılır.
+2. **Kullanıcının metni** analiz edilir; açıkça yazdığı özellikler (örn. "uzun kollu", "çizgili", "kırmızı", "geniş paça", "diz boyu") değişiklik olarak ayrılır.
+3. **Yalnız yazılan özellikler güncellenir**, kaynağın diğer güvenilir özellikleri korunur. Mavi, kısa kollu, bisiklet yaka tişört + "uzun kollu" → "mavi uzun kollu bisiklet yaka tişört"; + "kırmızı" → yalnız renk değişir. Türe uymayan özellik düşer (tişört + "topuklu" ya da pantolon + kol boyu). "topuksuz" + topuklu ayakkabı → düz ayakkabı.
+4. **Metin embedding'i bu nihai sorguyla** üretilir (aday bulma buna dayanır); görsel embedding kaynak benzerliği için kullanılmaya devam eder.
+5. **Çatışma yönetimi:** kullanıcının değiştirdiği özellikte yeni değer ödüllendirilir, kaynağın eski değeri cezalandırılır (`feature_table_fc.npz`); biçimi etkileyen bir özellik (kol, boy, paça...) değiştiyse kaynağın siluet puanı devre dışı kalır. Korunan özellikler yumuşak puanla desteklenir, zorunlu filtre değildir.
+6. **Zorunlu filtre yalnız kullanıcının açıkça yazdığı** ve güvenilir tablosu olan kol/yaka/boy/paça/konç isteklerinde uygulanır; katalogda yeterli ürün yoksa liste kısa kalır ve arayüz bunu söyler. Güvenilir olmayan özellikler uydurulmaz, filtreye dönüştürülmez.
+
+Geliştirme logunda (Streamlit terminali veya `encode_text.py` çıktısı) "--- Ozellik bazli sorgu ---" başlığı altında kaynak özellikleri (olasılıkla), kullanıcının değiştirdikleri, üzerine yazılanlar ve nihai sorgu (TR/EN) görünür; aynı bilgi arama klasöründe `feature_query.json` olarak da yazılır. Kapatmak için `GIYBUL_FEATURE_QUERY=0` (eski sorgu kurma).
+
+**Güvenilirlik ölçümü** (katalog açıklamaları ve alt kategorileri referans alındı; yaklaşık, gürültülü):
+
+| Özellik | Sonuç |
+|---|---|
+| Kol (kısa/uzun/kolsuz) | doğruluk %96-98 → kullanılıyor |
+| Yaka | bisiklet yaka %88, gömlek yakası %85, kapüşon %87 kesinlik → kullanılıyor; **V yaka (%42) ve boğazlı (%23) güvenilmez** |
+| Boy | mini %88, maxi ve crop %100 → kullanılıyor (pantolonda uygulanmaz: kırpılmış ürün görseli yanlış "crop" çıkıyor); **midi güvenilmez (%56)** |
+| Paça | dar, geniş, ispanyol %76-94 → kullanılıyor; **düz paça güvenilmez** (bulma %8) |
+| Konç (ayakkabı) | ≥0,8 olasılıkta %89 → kullanılıyor |
+| Renk | mevcut tablo/eşik (0,70, ~%91 kesinlik) |
+| Desen | çizgili %98, ekose %88-90, çiçekli %83-85 → ≥0,90 olasılıkta kullanılıyor; **düz (%15) ve puantiyeli (%25) güvenilmez** |
+| Malzeme | yalnız deri ve triko kullanılıyor; **kot, dantel, saten, kürk, dokuma güvenilmez** (benekli mavi tişört "kot" çıktı) |
+| Kalıp (dar/normal/bol) | doğruluk %41 (rastgeleden kötü) → **kaynaktan hiç alınmıyor** |
+| Topuk yüksekliği | topuklu tahmini %49 kesinlik → **görselden alınmıyor**; topuk bilgisi tür ve katalog alt kategorisinden gelir |
+
+Bu özellikler kaynakta tespit edilmez; kullanıcı yazarsa yine nihai sorguya girer ama katalogda filtre veya puan olarak kullanılmaz (düz ve puantiyeli desen için mevcut desen kapısı geçerlidir).
+
 ## Katalog tabloları (yeni bilgisayarda bir kez)
 
 `data/` git dışındadır. Hibrit aramadaki renk, ürün türü ve desen/malzeme kapıları mevcut FashionCLIP embedding'lerinden üretilen üç tabloya bakar; yeni embedding üretilmez. Tablo yoksa ilgili kapı kapalı kalır, arama eski davranışla çalışır. Proje kökünde sırayla çalıştır (her biri birkaç saniye; katalog değişirse yeniden üret):
@@ -61,6 +95,7 @@ Aynı veriyi kullanan ikinci bir proje kopyasından çalıştırırken `GIYBUL_S
 .venv/bin/python src/build_color_table.py       # data/color_table_fc.npz
 .venv/bin/python src/build_kind_table.py        # data/kind_table_fc.npz
 .venv/bin/python src/build_attribute_table.py   # data/attribute_table_fc.npz (kind_table'dan sonra)
+.venv/bin/python src/build_feature_table.py     # data/feature_table_fc.npz: kol, yaka, boy, paça, konç (kind_table'dan sonra)
 ```
 
 Windows: `.venv_windows\Scripts\python src\build_color_table.py` (diğerleri aynı biçimde). Kapatma anahtarları: `GIYBUL_KIND_GATE=0` (tür kapısı), `GIYBUL_ATTR_GATE=0` (özellik kapısı). Deneysel vektör aritmetiği varsayılan kapalıdır (`GIYBUL_ATTR_ARITH=1`).

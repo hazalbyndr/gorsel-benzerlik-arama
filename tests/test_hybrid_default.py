@@ -29,6 +29,11 @@ class HybridDefaultTest(unittest.TestCase):
     def test_slider_is_on_at_half_and_can_be_changed_or_turned_off(self):
         app = AppTest.from_string(SCRIPT.format(app=str(APP)), default_timeout=120).run()
         self.assertFalse(app.exception)
+        self.assertEqual(app.segmented_control[0].value, "Görsel")
+        self.assertEqual(len(app.slider), 0)
+        app.segmented_control[0].set_value("Görsel + Metin").run()
+        self.assertEqual(app.segmented_control[0].value, "Görsel + Metin")
+        app.run()
         self.assertEqual(app.segmented_control[0].value, "Görsel + Metin")
         self.assertTrue(app.toggle(key="manual_text_weight").value)
         self.assertEqual(app.slider(key="text_weight").value, 50)
