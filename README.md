@@ -9,6 +9,14 @@ GiyBul, giyim ve ayakkabı kataloğunda **görselle, Türkçe metinle veya ikisi
 
 > **Önemli:** Bu depo yalnızca kaynak kodu, testler, belgeler, arayüz dosyaları ve deney raporlarını içerir. Veri seti, görseller, indeksler, özellik tabloları ve model ağırlıkları **GitHub'da yoktur**; aşağıdaki "Gerekli dosyalar" bölümüne bak. Skorlar ve eşikler deneyseldir, doğruluk oranı değildir.
 
+## Canlı Demo
+
+[GiyBul – Uygulamayı Deneyin](https://inner-trigger-replacing-rap.trycloudflare.com)
+
+Herhangi bir kurulum yapmadan görsel, metin ve hibrit arama özelliklerini deneyebilirsiniz.
+
+**Not:** Demo geçici olarak yerel sunucu üzerinden yayınlanmaktadır. Sunucu aktif olduğu sürece erişilebilir. Bağlantı geçici bir tünele aittir; sunucu kapandığında veya yeniden başlatıldığında çalışmaz ya da adresi değişir. Demoya yüklenen fotoğraflar sunucuda saklanır; kişisel fotoğraf yüklemeyin.
+
 ## Modeller
 
 | Görev | Model |

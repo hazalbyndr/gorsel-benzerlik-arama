@@ -1,0 +1,1306 @@
+{
+ "hibrit": [
+  {
+   "tip": "renk",
+   "kaynak": "data/images/014443.jpg",
+   "kaynak_satir": 14443,
+   "metin": "yeşil",
+   "istek": {
+    "color": "green"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/025828.jpg",
+   "kaynak_satir": 25828,
+   "metin": "kırmızı",
+   "istek": {
+    "color": "red"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/021240.jpg",
+   "kaynak_satir": 21240,
+   "metin": "yeşil",
+   "istek": {
+    "color": "green"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/009717.jpg",
+   "kaynak_satir": 9717,
+   "metin": "sarı",
+   "istek": {
+    "color": "yellow"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/009104.jpg",
+   "kaynak_satir": 9104,
+   "metin": "sarı",
+   "istek": {
+    "color": "yellow"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/043146.jpg",
+   "kaynak_satir": 43146,
+   "metin": "siyah",
+   "istek": {
+    "color": "black"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/042692.jpg",
+   "kaynak_satir": 42692,
+   "metin": "kırmızı",
+   "istek": {
+    "color": "red"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/033333.jpg",
+   "kaynak_satir": 33333,
+   "metin": "beyaz",
+   "istek": {
+    "color": "white"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/036038.jpg",
+   "kaynak_satir": 36038,
+   "metin": "yeşil",
+   "istek": {
+    "color": "green"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/042743.jpg",
+   "kaynak_satir": 42743,
+   "metin": "mavi",
+   "istek": {
+    "color": "blue"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/033829.jpg",
+   "kaynak_satir": 33829,
+   "metin": "siyah",
+   "istek": {
+    "color": "black"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "renk",
+   "kaynak": "data/images/018940.jpg",
+   "kaynak_satir": 18940,
+   "metin": "beyaz",
+   "istek": {
+    "color": "white"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/021872.jpg",
+   "kaynak_satir": 21872,
+   "metin": "puantiyeli",
+   "istek": {
+    "desc": "dot"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/003767.jpg",
+   "kaynak_satir": 3767,
+   "metin": "çiçekli",
+   "istek": {
+    "desc": "floral"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/050862.jpg",
+   "kaynak_satir": 50861,
+   "metin": "puantiyeli",
+   "istek": {
+    "desc": "dot"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/048396.jpg",
+   "kaynak_satir": 48396,
+   "metin": "ekose",
+   "istek": {
+    "desc": "plaid"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/018940.jpg",
+   "kaynak_satir": 18940,
+   "metin": "ekose",
+   "istek": {
+    "desc": "plaid"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/050469.jpg",
+   "kaynak_satir": 50468,
+   "metin": "çizgili",
+   "istek": {
+    "desc": "stripe"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/050136.jpg",
+   "kaynak_satir": 50135,
+   "metin": "puantiyeli",
+   "istek": {
+    "desc": "dot"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/004890.jpg",
+   "kaynak_satir": 4890,
+   "metin": "çiçekli",
+   "istek": {
+    "desc": "floral"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/035134.jpg",
+   "kaynak_satir": 35134,
+   "metin": "ekose",
+   "istek": {
+    "desc": "plaid"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/026272.jpg",
+   "kaynak_satir": 26272,
+   "metin": "ekose",
+   "istek": {
+    "desc": "plaid"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "desen",
+   "kaynak": "data/images/021134.jpg",
+   "kaynak_satir": 21134,
+   "metin": "çiçekli",
+   "istek": {
+    "desc": "floral"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/037853.jpg",
+   "kaynak_satir": 37853,
+   "metin": "kolsuz",
+   "istek": {
+    "desc": "sleeveless"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/043804.jpg",
+   "kaynak_satir": 43804,
+   "metin": "kısa kollu",
+   "istek": {
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/024983.jpg",
+   "kaynak_satir": 24983,
+   "metin": "uzun kollu",
+   "istek": {
+    "desc": "long_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/025453.jpg",
+   "kaynak_satir": 25453,
+   "metin": "kolsuz",
+   "istek": {
+    "desc": "sleeveless"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/006238.jpg",
+   "kaynak_satir": 6238,
+   "metin": "uzun kollu",
+   "istek": {
+    "desc": "long_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/039663.jpg",
+   "kaynak_satir": 39663,
+   "metin": "kısa kollu",
+   "istek": {
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/048903.jpg",
+   "kaynak_satir": 48903,
+   "metin": "uzun kollu",
+   "istek": {
+    "desc": "long_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/047225.jpg",
+   "kaynak_satir": 47225,
+   "metin": "kısa kollu",
+   "istek": {
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/041332.jpg",
+   "kaynak_satir": 41332,
+   "metin": "kolsuz",
+   "istek": {
+    "desc": "sleeveless"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/046064.jpg",
+   "kaynak_satir": 46064,
+   "metin": "kısa kollu",
+   "istek": {
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/038619.jpg",
+   "kaynak_satir": 38619,
+   "metin": "uzun kollu",
+   "istek": {
+    "desc": "long_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "kol",
+   "kaynak": "data/images/003892.jpg",
+   "kaynak_satir": 3892,
+   "metin": "kısa kollu",
+   "istek": {
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/018280.jpg",
+   "kaynak_satir": 18280,
+   "metin": "v yaka",
+   "istek": {
+    "desc": "v"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/039237.jpg",
+   "kaynak_satir": 39237,
+   "metin": "bisiklet yaka",
+   "istek": {
+    "desc": "crew"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/022586.jpg",
+   "kaynak_satir": 22586,
+   "metin": "v yaka",
+   "istek": {
+    "desc": "v"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/038668.jpg",
+   "kaynak_satir": 38668,
+   "metin": "v yaka",
+   "istek": {
+    "desc": "v"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/046064.jpg",
+   "kaynak_satir": 46064,
+   "metin": "boğazlı",
+   "istek": {
+    "desc": "turtle"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/020474.jpg",
+   "kaynak_satir": 20474,
+   "metin": "v yaka",
+   "istek": {
+    "desc": "v"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/040426.jpg",
+   "kaynak_satir": 40426,
+   "metin": "bisiklet yaka",
+   "istek": {
+    "desc": "crew"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/046216.jpg",
+   "kaynak_satir": 46216,
+   "metin": "bisiklet yaka",
+   "istek": {
+    "desc": "crew"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/051847.jpg",
+   "kaynak_satir": 51846,
+   "metin": "boğazlı",
+   "istek": {
+    "desc": "turtle"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/018142.jpg",
+   "kaynak_satir": 18142,
+   "metin": "boğazlı",
+   "istek": {
+    "desc": "turtle"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "yaka",
+   "kaynak": "data/images/042166.jpg",
+   "kaynak_satir": 42166,
+   "metin": "v yaka",
+   "istek": {
+    "desc": "v"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/017382.jpg",
+   "kaynak_satir": 17382,
+   "metin": "tişört",
+   "istek": {
+    "kind": "t-shirt"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/006248.jpg",
+   "kaynak_satir": 6248,
+   "metin": "kazak",
+   "istek": {
+    "kind": "sweater"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/028638.jpg",
+   "kaynak_satir": 28638,
+   "metin": "gömlek",
+   "istek": {
+    "kind": "shirt"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/011282.jpg",
+   "kaynak_satir": 11282,
+   "metin": "etek",
+   "istek": {
+    "kind": "skirt"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/014573.jpg",
+   "kaynak_satir": 14573,
+   "metin": "tişört",
+   "istek": {
+    "kind": "t-shirt"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/040948.jpg",
+   "kaynak_satir": 40948,
+   "metin": "elbise",
+   "istek": {
+    "kind": "dress"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/050917.jpg",
+   "kaynak_satir": 50916,
+   "metin": "elbise",
+   "istek": {
+    "kind": "dress"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/043939.jpg",
+   "kaynak_satir": 43939,
+   "metin": "kazak",
+   "istek": {
+    "kind": "sweater"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/025243.jpg",
+   "kaynak_satir": 25243,
+   "metin": "pantolon",
+   "istek": {
+    "kind": "trousers"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/048604.jpg",
+   "kaynak_satir": 48604,
+   "metin": "kazak",
+   "istek": {
+    "kind": "sweater"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/033404.jpg",
+   "kaynak_satir": 33404,
+   "metin": "pantolon",
+   "istek": {
+    "kind": "trousers"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "tür",
+   "kaynak": "data/images/019635.jpg",
+   "kaynak_satir": 19635,
+   "metin": "pantolon",
+   "istek": {
+    "kind": "trousers"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/028370.jpg",
+   "kaynak_satir": 28370,
+   "metin": "dar paça",
+   "istek": {
+    "desc": "skinny"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/029404.jpg",
+   "kaynak_satir": 29404,
+   "metin": "düz paça",
+   "istek": {
+    "desc": "straight"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/000153.jpg",
+   "kaynak_satir": 153,
+   "metin": "düz paça",
+   "istek": {
+    "desc": "straight"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/000199.jpg",
+   "kaynak_satir": 199,
+   "metin": "düz paça",
+   "istek": {
+    "desc": "straight"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/029443.jpg",
+   "kaynak_satir": 29443,
+   "metin": "geniş paça",
+   "istek": {
+    "desc": "wide"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/029677.jpg",
+   "kaynak_satir": 29677,
+   "metin": "dar paça",
+   "istek": {
+    "desc": "skinny"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/029941.jpg",
+   "kaynak_satir": 29941,
+   "metin": "dar paça",
+   "istek": {
+    "desc": "skinny"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/000087.jpg",
+   "kaynak_satir": 87,
+   "metin": "geniş paça",
+   "istek": {
+    "desc": "wide"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/029097.jpg",
+   "kaynak_satir": 29097,
+   "metin": "düz paça",
+   "istek": {
+    "desc": "straight"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "paça",
+   "kaynak": "data/images/028554.jpg",
+   "kaynak_satir": 28554,
+   "metin": "dar paça",
+   "istek": {
+    "desc": "skinny"
+   },
+   "korunacak": [
+    "color",
+    "kind"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Boots/Ankle/SKECHERS/8000665.6.jpg",
+   "kaynak_satir": 83808,
+   "metin": "topuklu",
+   "istek": {
+    "shoe": "heeled"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Boots/Ankle/Dr. Martens/8004430.3.jpg",
+   "kaynak_satir": 84704,
+   "metin": "topuksuz",
+   "istek": {
+    "shoe": "flat"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Boots/Ankle/Tretorn/7975837.18914.jpg",
+   "kaynak_satir": 78119,
+   "metin": "diz boyu",
+   "istek": {
+    "shoe": "knee"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Shoes/Heels/Anne Klein/7954897.44.jpg",
+   "kaynak_satir": 75671,
+   "metin": "diz boyu",
+   "istek": {
+    "shoe": "knee"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Shoes/Sneakers and Athletic Shoes/New Balance Classics/7805561.22421.jpg",
+   "kaynak_satir": 66052,
+   "metin": "topuklu",
+   "istek": {
+    "shoe": "heeled"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Boots/Over the Knee/Robert Clergerie/7999979.72.jpg",
+   "kaynak_satir": 83730,
+   "metin": "bilek boy",
+   "istek": {
+    "shoe": "ankle"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Boots/Ankle/Dolce & Gabbana/8014406.3.jpg",
+   "kaynak_satir": 86614,
+   "metin": "diz boyu",
+   "istek": {
+    "shoe": "knee"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Boots/Knee High/Ivanka Trump/8024384.371200.jpg",
+   "kaynak_satir": 89332,
+   "metin": "topuksuz",
+   "istek": {
+    "shoe": "flat"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "ayakkabı topuk/konç",
+   "kaynak": "data/shoes/images/Boots/Mid-Calf/UGG/8041769.72.jpg",
+   "kaynak_satir": 93190,
+   "metin": "topuklu",
+   "istek": {
+    "shoe": "heeled"
+   },
+   "korunacak": [
+    "color"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + kol)",
+   "kaynak": "data/images/050959.jpg",
+   "kaynak_satir": 50958,
+   "metin": "sarı kısa kollu",
+   "istek": {
+    "color": "yellow",
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + kol)",
+   "kaynak": "data/images/005081.jpg",
+   "kaynak_satir": 5081,
+   "metin": "beyaz kısa kollu",
+   "istek": {
+    "color": "white",
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + kol)",
+   "kaynak": "data/images/048451.jpg",
+   "kaynak_satir": 48451,
+   "metin": "kırmızı uzun kollu",
+   "istek": {
+    "color": "red",
+    "desc": "long_sleeve"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + kol)",
+   "kaynak": "data/images/047225.jpg",
+   "kaynak_satir": 47225,
+   "metin": "kırmızı kısa kollu",
+   "istek": {
+    "color": "red",
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + kol)",
+   "kaynak": "data/images/047648.jpg",
+   "kaynak_satir": 47648,
+   "metin": "mavi kısa kollu",
+   "istek": {
+    "color": "blue",
+    "desc": "short_sleeve"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + kol)",
+   "kaynak": "data/images/051112.jpg",
+   "kaynak_satir": 51111,
+   "metin": "sarı uzun kollu",
+   "istek": {
+    "color": "yellow",
+    "desc": "long_sleeve"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + kol)",
+   "kaynak": "data/images/003767.jpg",
+   "kaynak_satir": 3767,
+   "metin": "siyah uzun kollu",
+   "istek": {
+    "color": "black",
+    "desc": "long_sleeve"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + kol)",
+   "kaynak": "data/images/041393.jpg",
+   "kaynak_satir": 41393,
+   "metin": "siyah uzun kollu",
+   "istek": {
+    "color": "black",
+    "desc": "long_sleeve"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + desen)",
+   "kaynak": "data/images/002284.jpg",
+   "kaynak_satir": 2284,
+   "metin": "beyaz çizgili",
+   "istek": {
+    "color": "white",
+    "desc": "stripe"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + desen)",
+   "kaynak": "data/images/037296.jpg",
+   "kaynak_satir": 37296,
+   "metin": "kırmızı çizgili",
+   "istek": {
+    "color": "red",
+    "desc": "stripe"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + desen)",
+   "kaynak": "data/images/016910.jpg",
+   "kaynak_satir": 16910,
+   "metin": "yeşil çiçekli",
+   "istek": {
+    "color": "green",
+    "desc": "floral"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + desen)",
+   "kaynak": "data/images/037564.jpg",
+   "kaynak_satir": 37564,
+   "metin": "mavi çizgili",
+   "istek": {
+    "color": "blue",
+    "desc": "stripe"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + desen)",
+   "kaynak": "data/images/039017.jpg",
+   "kaynak_satir": 39017,
+   "metin": "kırmızı çiçekli",
+   "istek": {
+    "color": "red",
+    "desc": "floral"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + desen)",
+   "kaynak": "data/images/042562.jpg",
+   "kaynak_satir": 42562,
+   "metin": "beyaz çiçekli",
+   "istek": {
+    "color": "white",
+    "desc": "floral"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + desen)",
+   "kaynak": "data/images/044123.jpg",
+   "kaynak_satir": 44123,
+   "metin": "mavi çiçekli",
+   "istek": {
+    "color": "blue",
+    "desc": "floral"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  },
+  {
+   "tip": "çoklu (renk + desen)",
+   "kaynak": "data/images/051847.jpg",
+   "kaynak_satir": 51846,
+   "metin": "kırmızı çizgili",
+   "istek": {
+    "color": "red",
+    "desc": "stripe"
+   },
+   "korunacak": [
+    "kind"
+   ]
+  }
+ ],
+ "metin": [
+  {
+   "metin": "sarı kazak",
+   "istek": {
+    "color": "yellow",
+    "kind": "sweater"
+   }
+  },
+  {
+   "metin": "sarı gömlek",
+   "istek": {
+    "color": "yellow",
+    "kind": "shirt"
+   }
+  },
+  {
+   "metin": "sarı ceket",
+   "istek": {
+    "color": "yellow",
+    "kind": "jacket"
+   }
+  },
+  {
+   "metin": "sarı pantolon",
+   "istek": {
+    "color": "yellow",
+    "kind": "trousers"
+   }
+  },
+  {
+   "metin": "sarı tişört",
+   "istek": {
+    "color": "yellow",
+    "kind": "t-shirt"
+   }
+  },
+  {
+   "metin": "sarı elbise",
+   "istek": {
+    "color": "yellow",
+    "kind": "dress"
+   }
+  },
+  {
+   "metin": "çizgili gömlek",
+   "istek": {
+    "kind": "shirt",
+    "desc": "stripe"
+   }
+  },
+  {
+   "metin": "çiçekli elbise",
+   "istek": {
+    "kind": "dress",
+    "desc": "floral"
+   }
+  },
+  {
+   "metin": "uzun kollu kazak",
+   "istek": {
+    "kind": "sweater",
+    "desc": "long_sleeve"
+   }
+  },
+  {
+   "metin": "kısa kollu tişört",
+   "istek": {
+    "kind": "t-shirt",
+    "desc": "short_sleeve"
+   }
+  },
+  {
+   "metin": "kolsuz elbise",
+   "istek": {
+    "kind": "dress",
+    "desc": "sleeveless"
+   }
+  },
+  {
+   "metin": "v yaka kazak",
+   "istek": {
+    "kind": "sweater",
+    "desc": "v"
+   }
+  },
+  {
+   "metin": "ekose gömlek",
+   "istek": {
+    "kind": "shirt",
+    "desc": "plaid"
+   }
+  },
+  {
+   "metin": "dar paça pantolon",
+   "istek": {
+    "kind": "trousers",
+    "desc": "skinny"
+   }
+  },
+  {
+   "metin": "topuklu ayakkabı",
+   "istek": {
+    "shoe": "heeled"
+   },
+   "ayakkabi": true
+  },
+  {
+   "metin": "spor ayakkabı",
+   "istek": {},
+   "ayakkabi": true
+  },
+  {
+   "metin": "bilek boy bot",
+   "istek": {
+    "shoe": "ankle"
+   },
+   "ayakkabi": true
+  },
+  {
+   "metin": "diz boyu çizme",
+   "istek": {
+    "shoe": "knee"
+   },
+   "ayakkabi": true
+  }
+ ]
+}
