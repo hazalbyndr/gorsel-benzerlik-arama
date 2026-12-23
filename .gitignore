@@ -233,6 +233,10 @@ data/
 *.npy
 *.npz
 
+# download_data.py ciktilari
+/giybul-*.zip*
+/.giybul-staging-*/
+
 # Python sanal ortamlari
 /.venv/
 /.venv_windows/

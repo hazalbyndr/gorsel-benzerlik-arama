@@ -2,7 +2,7 @@
 
 Bu dosya GiyBul'un ne olduğunu, kapsamını ve **güncel** durumunu anlatır. Geçmiş sürümler, deney ayrıntıları ve eski durumlar `gelistirme-gecmisi.md` dosyasındadır. Kararların gerekçesi ve durumu `kararlar.md`, kurallar `kurallar-ve-sinirlar.md` dosyasındadır.
 
-Son güncelleme: 19 Aralık 2026 (`arayuz-b` dalı).
+Son güncelleme: 23 Aralık 2026 (`giybul-final`; "Veri ve dosya durumu" bölümüne veri indirme notu eklendi). Diğer bölümler 19 Aralık 2026 (`arayuz-b`) durumunu anlatır.
 
 ## Proje
 
@@ -63,7 +63,7 @@ Aşağıdakiler çözülmüş sayılmaz; ayrıntı ve ölçümler `gelistirme-ge
 
 ## Veri ve dosya durumu
 
-GitHub'da yalnız kod, testler, belgeler, arayüz dosyaları ve deney raporları bulunur. Veri seti, indeksler, tablolar ve model ağırlıkları yerel kalır; tam liste ve kurulum `README.md` "Gerekli dosyalar" bölümündedir. Görsel lisansları ve yayımlama kuralları `kurallar-ve-sinirlar.md` içindedir.
+GitHub'da yalnız kod, testler, belgeler, arayüz dosyaları ve deney raporları bulunur. Veri seti, indeksler, tablolar ve model ağırlıkları yerel kalır; tam liste ve kurulum `README.md` "Kurulum ve çalıştırma" bölümünün 2. adımındadır (Gerekli dosyalar). Veri GitHub'a yüklenmez (VisualMatch yaklaşımı): giyim ve ayakkabı görselleri orijinal kaynaklardan (Hugging Face `Marqo/deepfashion-inshop`, UT Austin Zappos50K) `download_data.py --images` ile kurulur; FashionCLIP indeksi, katalog ve özellik tabloları ayrı bir pakette (`giybul-index.zip`) edinilir ve aynı betikle kurulur. Geliştiricinin tam arşivi `giybul-data.zip` Google Drive'da yedeklidir. Betik macOS'ta denendi, Windows'ta doğrulanmadı. Yeniden dağıtım izni doğrulanmadığı için paket ve Drive bağlantısı yayımlanmaz (bkz. `kararlar.md`, 23 Aralık 2026). Görsel lisansları ve yayımlama kuralları `kurallar-ve-sinirlar.md` içindedir.
 
 ## İş birliği
 
