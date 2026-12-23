@@ -1,34 +1,36 @@
 #!/usr/bin/env python3
 """GiyBul veri dosyalarını kurar. Veri GitHub'da yoktur.
 
-Tek kurulum yöntemi: geliştiricinin hazırladığı TAM ARŞİV `giybul-data.zip` (~1,1 GB). Arşiv görselleri,
-FashionCLIP indeksini, kataloğu, embedding parçalarını ve dört özellik tablosunu birlikte içerir:
-       GIYBUL_DRIVE_FILE_ID=<kimlik> python download_data.py          # Google Drive'dan (gdown gerekir)
-       python download_data.py --from-zip YOL/giybul-data.zip         # ZIP elindeyse
-Drive bağlantısı ve dosya kimliği bu depoda YAYIMLANMAZ (yeniden dağıtım izni doğrulanmadı); kimlik
-geliştiriciden alınır ve ortam değişkeniyle ya da --file-id ile verilir.
+İki ayrı parça, iki ayrı kaynak:
+  1) GÖRSELLER  - orijinal kaynaklardan (DeepFashion In-Shop: Hugging Face `Marqo/deepfashion-inshop`,
+                  52.591 satır WebP → data/images/NNNNNN.jpg; UT Zappos50K: UT Austin `ut-zap50k-images.zip`
+                  → data/shoes/images/...). Ayrıca data/metadata.csv üretilir. Dönüşümler geliştiricinin yerel
+                  dosyalarıyla bayt bayt aynıdır.
+  2) İNDEKS PAKETİ `giybul-index.zip` (~190 MB) - Google Drive'dan: FashionCLIP FAISS indeksi, katalog,
+                  manifest ve dört özellik tablosu (görsel içermez).
 
-İsteğe bağlı: görselleri ORİJİNAL kaynaklardan kurmak (arşivdeki görseller yerine):
-       python download_data.py --images
-   DeepFashion In-Shop: Hugging Face `Marqo/deepfashion-inshop` (52.591 satır, WebP) → data/images/NNNNNN.jpg
-   UT Zappos50K: UT Austin `ut-zap50k-images.zip` → data/shoes/images/...
-   Ayrıca data/metadata.csv üretilir. Dönüşümler, geliştiricinin yerel dosyalarıyla bayt bayt aynıdır.
-   Tam arşiv görselleri zaten içerdiğinden, arşivi kurduysan bu seçeneğe gerek yoktur (görseller varsa atlanır).
-   Not: indeks, katalog ve tablolar yalnızca arşivde bulunur; `--images` onları kurmaz.
+Kullanım:
+       python download_data.py                       # ikisini de kurar (görseller, sonra indeks paketi)
+       python download_data.py --images             # yalnızca görseller (orijinal kaynaklardan)
+       python download_data.py --index              # yalnızca indeks paketi (Drive'dan, gdown gerekir)
+       python download_data.py --index --from-zip YOL/giybul-index.zip   # paket elindeyse
+Zaten kurulu olan parça yeniden indirilmez. İndeks paketinin Drive kimliği DEFAULT_INDEX_DRIVE_ID'dir;
+GIYBUL_INDEX_DRIVE_ID ortam değişkeni ya da --index-id ile geçersiz kılınır.
 
 Seçenekler:
-    --from-zip YOL    Var olan arşivi kullan (bu dosya ASLA silinmez).
-    --file-id KIMLIK  Drive dosya kimliği ya da paylaşım bağlantısı (varsayılan: GIYBUL_DRIVE_FILE_ID).
-    --images          Yalnızca görselleri orijinal kaynaklardan kur (arşiv kurulumu yapmaz).
+    --images          Yalnızca görselleri kur.
+    --index           Yalnızca indeks paketini kur.
+    --from-zip YOL    İndeks paketini bu dosyadan kur (indirme yok; dosya ASLA silinmez).
+    --index-id KIMLIK Paketin Drive dosya kimliği ya da paylaşım bağlantısı.
     --keep-zip        Kendi indirdiği ZIP'i başarıdan sonra silme.
     --root KLASOR     data/ klasörünün oluşturulacağı kök (varsayılan: GIYBUL_SHARED_ROOT veya proje kökü).
     --force           Veri tam görünse de çalış ve var olan dosyaların üzerine yaz.
-    --sha256 DEGER    Arşiv için beklenen SHA-256'yı değiştirir (uyuşmazsa durur).
-    --skip-sha256     Drive'dan inen arşiv için sabit SHA-256 denetimini atla.
+    --sha256 DEGER    Paket için beklenen SHA-256'yı değiştirir (uyuşmazsa durur).
+    --skip-sha256     Drive'dan inen paket için sabit SHA-256 denetimini atla.
 
 Güvenlik: her şey önce geçici bir klasöre açılır/yazılır, doğrulanır, sonra data/ içine taşınır. Var olan
 dosyalara (--force verilmedikçe) dokunulmaz. Hata olursa data/ değişmez; geçici dosyalar silinir.
-Arşivin iç klasör yapısı varsayılmaz: kök, index.faiss dosyasının yerinden bulunur.
+Paketin iç klasör yapısı varsayılmaz: kök, index.faiss dosyasının yerinden bulunur.
 """
 from __future__ import annotations
 
@@ -47,11 +49,13 @@ import urllib.request
 import zipfile
 from pathlib import Path, PurePosixPath
 
-DRIVE_FILE_ID_ENV = "GIYBUL_DRIVE_FILE_ID"  # kimlik kodda/README'de tutulmaz (bkz. dosya başı)
-ZIP_NAME = "giybul-data.zip"
-# Tam arşivin (giybul-data.zip) SHA-256 değeri. 23 Aralık 2026'da Drive'dan indirilen kopya ile yerel
-# giybul-data.zip'in aynı olduğu doğrulandı. ZIP yeniden üretilirse bu değer de güncellenmelidir.
-EXPECTED_SHA256 = "84ccdec1c4c38cd9188df52e88dea01f4f37ff6d4c4ad15a7be85b9a0d07f4a9"
+INDEX_ID_ENV = "GIYBUL_INDEX_DRIVE_ID"  # varsayılanı geçersiz kılar
+# giybul-index.zip henüz Drive'a yüklenmedi: yüklendikten sonra yalnızca BU paketin dosya kimliği buraya yazılır.
+# (Tam arşiv giybul-data.zip'in kimliği kullanılmaz.)
+DEFAULT_INDEX_DRIVE_ID = ""
+ZIP_NAME = "giybul-index.zip"
+# Hazırlanan yerel paketin SHA-256 değeri (202.748.691 bayt). Paket yeniden üretilirse güncellenmelidir.
+EXPECTED_SHA256 = "0e2122cfa5f4a05c00c504e074320de1f5474f47733eb3b1497bb86c46084cd4"
 PROJECT_ROOT = Path(__file__).resolve().parent
 
 # Uygulamanın çalışmak için data/ altında beklediği dosyalar (src/model_config.py, color_check.py, kind_table.py,
@@ -64,7 +68,7 @@ REQUIRED_FILES = [
     "attribute_table_fc.npz",
     "feature_table_fc.npz",
 ]
-REQUIRED_DIRS = ["images", "shoes/images"]  # boş olmamalı (tam arşivde bulunur; ya da --images)
+REQUIRED_DIRS = ["images", "shoes/images"]  # görseller (--images ile kurulur); paketin içinde olması gerekmez
 MARKER = "embeddings/fashionclip/index.faiss"  # arşivdeki data/ kökünü bulmak için
 SKIP_TOP_DIRS = {"queries"}  # kullanıcı yüklemeleri yerel kalır, arşivden alınmaz
 IGNORED_NAMES = {".DS_Store", "Thumbs.db", "desktop.ini"}
@@ -237,11 +241,8 @@ def plan_extraction(zf: zipfile.ZipFile):
         selected.append((info, rel))
     rels = {r for _, r in selected}
     lacking = [r for r in REQUIRED_FILES if r not in rels]
-    for d in REQUIRED_DIRS:
-        if not any(r.startswith(d + "/") for r in rels):
-            lacking.append(d + "/")
     if lacking:
-        raise SetupError(f"Arşivde gerekli öğeler yok: {', '.join(lacking)}")
+        raise SetupError(f"Pakette gerekli öğeler yok: {', '.join(lacking)}")
     return prefix, selected
 
 
@@ -355,7 +356,6 @@ def run_images(args):
     if not args.force and have_df >= EXPECTED_IMAGE_COUNTS["images"] and have_zp >= EXPECTED_IMAGE_COUNTS["shoes/images"]:
         say(f"Görseller zaten mevcut (giyim {have_df}, ayakkabı {have_zp}); indirme yapılmadı. (Yeniden için --force.)")
         return 0
-    say("Not: tam arşiv (giybul-data.zip) görselleri zaten içerir; arşivi kuracaksan bu adım gerekmez.")
     say("Görseller orijinal kaynaklardan indirilecek (yaklaşık 520 MB indirme, ~1 GB diskte geçici alan):")
     say("  - DeepFashion In-Shop: Hugging Face `Marqo/deepfashion-inshop`")
     say("  - UT Zappos50K: https://vision.cs.utexas.edu/projects/finegrained/utzap50k/ (yalnızca akademik, ticari olmayan kullanım)")
@@ -381,15 +381,28 @@ def run_images(args):
         say(f"Yerleştirildi: {moved} dosya" + (f", {skipped} var olan dosyaya dokunulmadı" if skipped else ""))
     finally:
         shutil.rmtree(work, ignore_errors=True)
-    if missing_files(data_dir):
-        say("Not: FashionCLIP indeksi, katalog ve tablolar yalnızca tam arşivde (giybul-data.zip) bulunur; "
-            "uygulama için arşivi de kurman gerekir (var olan görsellere dokunulmaz).")
-    else:
-        say("Tamam. Uygulamayı başlat:  streamlit run app.py")
     return 0
 
 
-# --------------------------------------------------------------------------- paket kurulumu
+# --------------------------------------------------------------------------- indeks paketi kurulumu
+
+def index_source(args):
+    """İndeks paketinin kaynağını belirler: ('zip', yol) | ('drive', kimlik). Yoksa SetupError."""
+    root = resolve_root(args)
+    if args.from_zip:
+        return ("zip", Path(args.from_zip).expanduser().resolve())
+    local = root / ZIP_NAME
+    if local.is_file() and zipfile.is_zipfile(local):
+        return ("local", local)
+    fid = parse_file_id(args.file_id or os.environ.get(INDEX_ID_ENV) or DEFAULT_INDEX_DRIVE_ID)
+    if fid:
+        return ("drive", fid)
+    raise SetupError(
+        "İndeks paketinin (giybul-index.zip) Drive kimliği tanımlı değil. Seçenekler:\n"
+        f"  - kimliği {INDEX_ID_ENV} ortam değişkeniyle ya da --index-id ile ver,\n"
+        f"  - paket elindeyse:  python download_data.py --index --from-zip YOL{os.sep}{ZIP_NAME}"
+    )
+
 
 def run_package(args):
     root = resolve_root(args)
@@ -397,60 +410,41 @@ def run_package(args):
     say(f"Hedef: {data_dir}")
 
     if not args.force:
-        lacking_f, lacking_d = missing_files(data_dir), missing_dirs(data_dir)
-        if not lacking_f and not lacking_d:
-            say("Veri seti zaten mevcut; kurulum yapılmadı. (Yeniden kurmak için --force.)")
-            return 0
+        lacking_f = missing_files(data_dir)
         if not lacking_f:
-            say("İndeks, katalog ve tablolar zaten kurulu. Eksik: " + ", ".join(lacking_d)
-                + "\nGörselleri kurmak için:  python download_data.py --images  (ya da tam arşivi --force ile kur)")
+            say("İndeks paketi zaten kurulu; indirme yapılmadı. (Yeniden kurmak için --force.)")
             return 0
         if data_dir.exists() and len(lacking_f) < len(REQUIRED_FILES):
             say(f"Eksik öğeler tamamlanacak: {', '.join(lacking_f)}")
 
     root.mkdir(parents=True, exist_ok=True)
     downloaded = False
-    if args.from_zip:
-        zip_path = Path(args.from_zip).expanduser().resolve()
+    kind, ref = index_source(args)
+    if kind == "drive":
+        zip_path = root / ZIP_NAME
+        download_zip(zip_path, ref)
+        downloaded = True
+    else:
+        zip_path = ref
         if not zipfile.is_zipfile(zip_path):
             raise SetupError(f"Geçerli bir ZIP değil: {zip_path}")
-        say(f"Verilen ZIP kullanılıyor: {zip_path}")
-    else:
-        zip_path = root / ZIP_NAME
-        if zip_path.is_file() and zipfile.is_zipfile(zip_path):
-            say(f"Var olan ZIP kullanılıyor (silinmeyecek): {zip_path}")
-        else:
-            if zip_path.exists():
-                raise SetupError(f"{zip_path} var ama geçerli bir ZIP değil. Silip tekrar dene.")
-            file_id = parse_file_id(args.file_id or os.environ.get(DRIVE_FILE_ID_ENV) or "")
-            if not file_id:
-                raise SetupError(
-                    "Kurulacak arşiv belirtilmedi. Seçenekler:\n"
-                    f"  - Drive'dan: kimliği {DRIVE_FILE_ID_ENV} ortam değişkeniyle ya da --file-id ile ver "
-                    "(kimlik herkese açık yayımlanmaz; geliştiriciden alınır).\n"
-                    f"  - ZIP elindeyse:  python download_data.py --from-zip YOL{os.sep}{ZIP_NAME}"
-                )
-            download_zip(zip_path, file_id)
-            downloaded = True
+        say(("Verilen ZIP kullanılıyor: " if kind == "zip" else "Var olan ZIP kullanılıyor (silinmeyecek): ") + str(zip_path))
 
     say(f"ZIP boyutu: {human(zip_path.stat().st_size)}")
     digest = sha256_of(zip_path).lower()
     say(f"SHA-256: {digest}")
     if args.sha256:
         expected = args.sha256.strip().lower()
-    elif args.skip_sha256 or args.from_zip:
+    elif args.skip_sha256:
         expected = None
     else:
         expected = EXPECTED_SHA256
     if expected and digest != expected:
         raise SetupError(
-            "SHA-256 uyuşmuyor; dosya bozuk ya da Drive'daki arşiv güncellenmiş olabilir.\n"
+            "SHA-256 uyuşmuyor; dosya bozuk ya da Drive'daki paket güncellenmiş olabilir.\n"
             f"  beklenen: {expected}\n  bulunan : {digest}\n"
             "Hiçbir şey değiştirilmedi. Dosyanın içeriğine güveniyorsan --skip-sha256 ile devam et."
         )
-    if args.from_zip and not args.sha256 and not args.skip_sha256:
-        say("Not: ZIP " + ("beklenen sürümle aynı." if digest == EXPECTED_SHA256
-                           else "beklenen sürümden farklı (yapı denetimi yine de yapılır)."))
 
     staging = Path(tempfile.mkdtemp(prefix=".giybul-staging-", dir=root))
     try:
@@ -480,12 +474,6 @@ def run_package(args):
         say("ZIP silindi (korumak için --keep-zip).")
     elif downloaded:
         say(f"ZIP korundu: {zip_path}")
-    lacking_d = missing_dirs(data_dir)
-    if lacking_d:
-        say("Görseller henüz kurulu değil (" + ", ".join(lacking_d) + ").\n"
-            "Orijinal kaynaklardan kurmak için:  python download_data.py --images")
-    else:
-        say("Tamam. Uygulamayı başlat:  streamlit run app.py")
     return 0
 
 
@@ -495,20 +483,38 @@ def main():
             stream.reconfigure(encoding="utf-8", errors="replace")
         except Exception:
             pass
-    ap = argparse.ArgumentParser(description="GiyBul veri dosyalarını kurar (tam arşiv giybul-data.zip).")
+    ap = argparse.ArgumentParser(description="GiyBul veri dosyalarını kurar: görseller (orijinal kaynaklar) + indeks paketi (Drive).")
     ap.add_argument("--images", action="store_true", help="Yalnızca görselleri orijinal kaynaklardan indirip kur.")
-    ap.add_argument("--from-zip", metavar="YOL", help="Var olan arşivi (giybul-data.zip) kullan (asla silinmez).")
-    ap.add_argument("--file-id", metavar="KİMLİK", help=f"Drive dosya kimliği ya da bağlantısı (varsayılan: {DRIVE_FILE_ID_ENV}).")
+    ap.add_argument("--index", action="store_true", help="Yalnızca indeks paketini (giybul-index.zip) kur.")
+    ap.add_argument("--from-zip", metavar="YOL", help="İndeks paketini bu dosyadan kur (asla silinmez).")
+    ap.add_argument("--index-id", "--file-id", dest="file_id", metavar="KİMLİK",
+                    help=f"İndeks paketinin Drive dosya kimliği ya da bağlantısı (varsayılan: {INDEX_ID_ENV}, o da yoksa yerleşik).")
     ap.add_argument("--keep-zip", action="store_true", help="Kendi indirdiği ZIP'i silme.")
     ap.add_argument("--root", metavar="KLASÖR", help="data/ klasörünün kurulacağı kök.")
     ap.add_argument("--force", action="store_true", help="Veri tam olsa da çalış; var olan dosyaların üzerine yaz.")
-    ap.add_argument("--sha256", metavar="DEĞER", help="Arşiv için beklenen SHA-256 (varsayılan: betikteki sabit).")
-    ap.add_argument("--skip-sha256", action="store_true", help="Drive'dan inen arşiv için sabit SHA-256 denetimini atla.")
+    ap.add_argument("--sha256", metavar="DEĞER", help="Paket için beklenen SHA-256 (varsayılan: betikteki sabit).")
+    ap.add_argument("--skip-sha256", action="store_true", help="Drive'dan inen paket için sabit SHA-256 denetimini atla.")
     args = ap.parse_args()
-    if args.images and (args.from_zip or args.file_id):
-        ap.error("--images tek başına kullanılır; arşiv kurulumu için ayrı bir komut çalıştır.")
+    do_images = args.images or not args.index
+    do_index = args.index or not args.images
+    if args.images and not args.index and (args.from_zip or args.file_id):
+        ap.error("--from-zip ve --index-id indeks paketi içindir; --index ile birlikte kullan.")
     try:
-        return run_images(args) if args.images else run_package(args)
+        if do_index and not missing_files(resolve_root(args) / "data") and not args.force:
+            pass  # kurulu; run_package kendisi bildirir
+        elif do_index:
+            index_source(args)  # kaynak yoksa büyük görsel indirmesinden ÖNCE hata ver
+        if do_images:
+            run_images(args)
+        if do_index:
+            run_package(args)
+        data_dir = resolve_root(args) / "data"
+        lacking = missing_files(data_dir) + missing_dirs(data_dir)
+        if lacking:
+            say("Eksik kalan: " + ", ".join(lacking) + "\n  Tamamlamak için: python download_data.py")
+        else:
+            say("Tamam. Uygulamayı başlat:  streamlit run app.py")
+        return 0
     except SetupError as exc:
         print(f"\nHATA: {exc}\nMevcut dosyalar korundu.", file=sys.stderr)
         return 1
