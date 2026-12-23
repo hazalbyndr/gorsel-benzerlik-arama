@@ -158,6 +158,13 @@ Durum: yürürlükte (kullanıcı kararı); commit ve push ayrı onaya bağlıd�
 - Paket 103 embedding parçasını ve `metadata.csv`'yi içermez (çalışma sırasında okunmaz; `metadata.csv` görseller kurulurken üretilir).
 - Testler (macOS, Python 3.11): temiz klasörde `--images` gerçek indirmeyle 52.590 + 50.023 görsel + `metadata.csv` kurdu; paket `--from-zip` ile kuruldu; FAISS 102.612 × 512, katalog yolları diskte, indeks/katalog/tablolar/`metadata.csv` yerel `data/` ile bayt bayt aynı; Streamlit sağlık kontrolü `ok`. Temiz kurulumda gerçek aramalar (uygulamanın alt süreç hattı: `encode_query.py` + `search_faiss.py`, `encode_text.py` + `search_text.py`) giyim ve ayakkabı görseli ile `kırmızı elbise` metni için sonuç döndürdü; ilk 10 sonucun hepsi diskte vardı. Unittest: `test_product_views`, `test_features` geçti; `test_model_config` ve `test_demo_setup` yalnızca eski CLIP dosyaları (`full_catalog.csv`, `full_index.faiss`) pakette olmadığı için temiz kurulumda başarısız oldu (beklenen). Windows'ta doğrulanmadı.
 
+### 23 Aralık 2026 – Streamlit Community Cloud uyumluluğu
+Durum: yürürlükte (uygulandı, çalışma ağacında; commit ve push ayrı onaya bağlıdır).
+
+- Canlı adres `https://giybul.streamlit.app/` (dal `main`, giriş `app.py`). `import cv2` hatası (libGL) için `requirements.txt` `opencv-python-headless` kullanır; `torch`/`torchvision` CPU sürümü için `--extra-index-url https://download.pytorch.org/whl/cpu` eklendi (Linux çözümlemesi Python 3.11 ve 3.12'de `torch==…+cpu`, CUDA paketi yok; sürümler yerel geliştirmeyle aynı). `packages.txt` gerekmez.
+- `src/bootstrap.py`: `app.py` veri yoksa ve yalnızca `GIYBUL_AUTO_SETUP=1` ise (kullanıcı kararı: **varsayılan kapalı**, yalnızca izinli/özel test ortamında Secrets ile açılır) `download_data.py`'yi alt süreç olarak çalıştırır (kilitli, tekrarsız) ve `HF_HUB_OFFLINE=0` verir; kapalıyken yalnızca açıklayıcı hata gösterir. `st.set_page_config` bu yüzden `app.py`'de veri kurulumundan önceye alındı.
+- Test (macOS, Python 3.11, `GIYBUL_AUTO_SETUP=1`, boş klasör, `streamlit.testing` ile): ilk çalıştırma verinin tamamını kurdu (528 sn), hata yok; ikinci çalıştırma 0 sn, indirme yok. **Bulutta denenmedi**: bellek/disk sınırları ve ilk açılışta ~700 MB veri + ~2,6 GB model indirmesi belirsizdir. Ayrıntı: `BULUT.md`.
+
 ## Kullanım kuralları
 
 - Yeni kararları tarih ve kısa gerekçeyle ekleyin.
