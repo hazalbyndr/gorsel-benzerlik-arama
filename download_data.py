@@ -50,9 +50,9 @@ import zipfile
 from pathlib import Path, PurePosixPath
 
 INDEX_ID_ENV = "GIYBUL_INDEX_DRIVE_ID"  # varsayılanı geçersiz kılar
-# giybul-index.zip henüz Drive'a yüklenmedi: yüklendikten sonra yalnızca BU paketin dosya kimliği buraya yazılır.
-# (Tam arşiv giybul-data.zip'in kimliği kullanılmaz.)
-DEFAULT_INDEX_DRIVE_ID = ""
+# Drive'daki giybul-index.zip paketinin dosya kimliği (yalnızca bu paket; tam arşiv giybul-data.zip'in
+# kimliği kullanılmaz). Dosya içeriği EXPECTED_SHA256 ile doğrulanır.
+DEFAULT_INDEX_DRIVE_ID = "10i1eF3qwm0FuUPEvTSH5rMRzreFQlTnX"
 ZIP_NAME = "giybul-index.zip"
 # Hazırlanan yerel paketin SHA-256 değeri (202.748.691 bayt). Paket yeniden üretilirse güncellenmelidir.
 EXPECTED_SHA256 = "0e2122cfa5f4a05c00c504e074320de1f5474f47733eb3b1497bb86c46084cd4"
