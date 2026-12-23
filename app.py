@@ -14,15 +14,27 @@ import numpy as np
 from scipy.ndimage import binary_fill_holes
 from streamlit_image_coordinates import streamlit_image_coordinates
 
-from src.query_intent import parse_query
 from src.project_paths import ROOT, catalog_image_path
+
+APP_NAME = "GiyBul"
+st.set_page_config(
+    page_title=f"{APP_NAME} | Kıyafet ve Ayakkabı Keşfi",
+    page_icon=str(ROOT / "static" / "giybul" / "favicon.png"),
+    layout="wide",
+    initial_sidebar_state="collapsed"
+)
+
+# Veri yoksa (ör. Streamlit Community Cloud'da ilk açılış) once kurulur; model_config indeks dosyasini ister.
+from src.bootstrap import ensure_data
+ensure_data(st)
+
+from src.query_intent import parse_query
 
 sys.path.insert(0, str(ROOT / "src"))
 from model_config import SEARCH
 from spell_fix import correct_text
 
 
-APP_NAME = "GiyBul"
 MODEL_LABEL = {"fashionclip": "FashionCLIP", "clip": "CLIP"}[SEARCH.name]
 
 SRC = ROOT / "src"
@@ -34,12 +46,6 @@ from html import escape
 from io import BytesIO
 import base64
 
-st.set_page_config(
-    page_title=f"{APP_NAME} | Kıyafet ve Ayakkabı Keşfi",
-    page_icon=str(ROOT / "static" / "giybul" / "favicon.png"),
-    layout="wide",
-    initial_sidebar_state="collapsed"
-)
 
 # Arayuz gorunumu ui/giybul.css dosyasindadir; yazi tipleri ve gorseller static/giybul altindan sunulur.
 STATIC = "/app/static/giybul"
