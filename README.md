@@ -91,7 +91,7 @@ Bu depo veri içermez. Veri **iki ayrı kaynaktan** gelir ve `download_data.py` 
 | Parça | Kaynak | Boyut | İçerik |
 |---|---|---|---|
 | **Görseller** | Orijinal kaynaklar (aşağıda) | ~520 MB indirme | `data/images/` (52.590 giyim), `data/shoes/images/` (50.023 ayakkabı), `data/metadata.csv` |
-| **İndeks paketi** `giybul-index.zip` | Google Drive (geliştirici paylaşır) | ~193 MB | `data/embeddings/fashionclip/{index.faiss, catalog.csv, manifest.json}` ve `color_/kind_/attribute_/feature_table_fc.npz` |
+| **İndeks paketi** `giybul-index.zip` | Google Drive (betikte yerleşik bağlantı) | ~193 MB | `data/embeddings/fashionclip/{index.faiss, catalog.csv, manifest.json}` ve `color_/kind_/attribute_/feature_table_fc.npz` |
 
 Görseller indeks paketinde **yoktur**; indeks paketi görsel içermez. Hazır paket indeksin (102.612 vektör) ve katalogun yeniden üretilmesini gerektirmez.
 
@@ -107,7 +107,7 @@ Windows (PowerShell): aynı komutlar, `& .\.venv_windows\Scripts\python.exe down
 
 Zaten kurulu olan parça yeniden indirilmez; var olan dosyaların üzerine yazılmaz. Hata olursa mevcut dosyalar korunur. İndirilen her dosya SHA-256 ile, ZIP ayrıca CRC ve güvensiz yol denetimiyle doğrulanır; her şey önce geçici klasörde hazırlanır. Betik macOS'ta denendi; **Windows'ta doğrulanmadı**.
 
-**İndeks paketinin Drive kimliği:** paket henüz Drive'a yüklenmediği için betikte varsayılan kimlik **boştur**. Paketi aldığında ya da kimliği geliştiriciden öğrendiğinde `GIYBUL_INDEX_DRIVE_ID` ortam değişkenini ya da `--index-id` seçeneğini kullan; ZIP dosyası elindeyse `--index --from-zip YOL/giybul-index.zip` yeterlidir (indirme yapılmaz).
+**İndeks paketinin Drive kimliği** betikte yerleşiktir (`DEFAULT_INDEX_DRIVE_ID`); kullanıcı yalnızca `python download_data.py` çalıştırır. Başka bir paket için `GIYBUL_INDEX_DRIVE_ID` ortam değişkenini ya da `--index-id` seçeneğini kullan (SHA-256 farklıysa `--sha256`/`--skip-sha256` gerekir). Paket ZIP olarak elindeyse `--index --from-zip YOL/giybul-index.zip` yeterlidir (indirme yapılmaz). Drive indirmesi `gdown` ile yapılır; paylaşım "bağlantıya sahip herkes" olmalıdır, değilse indirme hata verir.
 
 #### Görsellerin kaynakları ve lisans koşulları
 
