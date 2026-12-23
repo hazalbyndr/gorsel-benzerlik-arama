@@ -24,6 +24,7 @@ Bu dosya GiyBul'un aktif hedeflerini, önceliklerini ve başarı ölçütlerini 
 - Yan dönük telefon fotoğrafları: yüklenen sorgu görselinde EXIF yönü uygulanmıyor. 17 Aralık 2026'da kullanıcı kararıyla demo sonrasına bırakıldı.
 - Renk, hibrit arama, ürün türü tahmini ve tıklayarak seçmedeki sınırlar `proje-ozeti.md` "Bilinen sınırlar" bölümündedir.
 - Aynı ürünün farklı açılarının sonuçlarda tekrarlanması (ürün bazlı tekrar kontrolü yok).
+- Veri dağıtımı: görseller orijinal kaynaklardan (`download_data.py --images`), indeks/katalog/tablolar ayrı pakette (`giybul-index.zip`); paketin barındırılacağı yer belirsiz. `giybul-data.zip` Drive yedeği ve indeks paketi herkese açık paylaşılmaz, bağlantı yayımlanmaz; yayımlamadan önce DeepFashion/UT Zappos50K yeniden dağıtım izni doğrulanmalı (bkz. `kararlar.md`, 23 Aralık 2026). `download_data.py` Windows'ta doğrulanmadı.
 - Görsel lisansları: DeepFashion/UT Zappos50K yeniden dağıtım izni doğrulanmadı; Pexels görsellerinin fotoğrafçı bilgisi sayfadan doğrulanmadı.
 
 ## Başarı ölçütleri

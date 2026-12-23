@@ -11,3 +11,5 @@ sacremoses
 streamlit-image-coordinates
 scipy
 torchvision
+gdown
+pyarrow
