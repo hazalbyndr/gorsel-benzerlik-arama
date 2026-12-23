@@ -64,8 +64,6 @@ Kurulum üç adımdır: **(1)** Python ortamı, **(2)** veri dosyaları (GitHub'
 
 #### macOS (çalıştırma doğrulandı: Apple M2, Python 3.11)
 
-Uygulama bu ortamda çalıştırılıp denendi; sıfırdan `pip install -r requirements.txt` bu belge güncellenirken yeniden denenmedi.
-
 ```bash
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
@@ -80,105 +78,69 @@ python -m venv .venv_windows
 & .\.venv_windows\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-`requirements.txt` içindeki `pyarrow` yalnızca görselleri orijinal kaynaklardan kurmak (2a), `gdown` yalnızca tam arşivi Google Drive'dan indirmek (2c) için gerekir.
+### 2. Veri dosyalarını kurma (GitHub'da yok)
 
-### 2. Veri dosyalarını hazırlama (Gerekli dosyalar, GitHub'da yok)
-
-Bu depo veri içermez: veri setleri **orijinal kaynaklarından** alınır, FashionCLIP indeksi ve tabloları ayrı bir paket olarak edinilir. Uygulamanın çalışması için aşağıdakiler proje kökünde (veya `GIYBUL_SHARED_ROOT` ile gösterilen kökte) bulunmalıdır; kurulumu `download_data.py` kolaylaştırır.
-
-**Orijinal veri kaynakları** (erişim ve içerik 23 Aralık 2026'da doğrulandı):
-
-| Veri seti | Kaynak | Boyut | Koşul |
-|---|---|---|---|
-| DeepFashion In-Shop (giyim, 52.591 satır) | Hugging Face [`Marqo/deepfashion-inshop`](https://huggingface.co/datasets/Marqo/deepfashion-inshop) (kapısız; veri kartında lisans yok). Asıl sahibi: [DeepFashion (MMLAB, CUHK)](https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html) | 216 MB | Ticari olmayan araştırma; [sözleşme](https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion/DeepFashionAgreement.pdf) kopyalama ve dağıtımı yasaklar |
-| UT Zappos50K (ayakkabı, 50.025 görsel) | [UT Austin proje sayfası](https://vision.cs.utexas.edu/projects/finegrained/utzap50k/) → `ut-zap50k-images.zip` | 291 MB | Yalnızca akademik, ticari olmayan kullanım |
-
-Aşağıdaki tablo `data/` altında beklenen dosyaları ve nereden geldiklerini gösterir.
-
-| Dosya / klasör | İçerik | Nereden gelir |
-|---|---|---|
-| `data/images/` | Giyim görselleri (52.590; 1 kayıt katalogda yok) | Orijinal kaynak: `python download_data.py --images` (2a) |
-| `data/shoes/images/` | Ayakkabı görselleri (50.023; 2 dosya katalogda yok) | Orijinal kaynak: `python download_data.py --images` (2a) |
-| `data/metadata.csv` | Giyim metadata'sı (ürün görünümü / `item_ID` için; yoksa bu özellik kapalı kalır) | `--images` ile Hugging Face verisinden üretilir (2a) |
-| `data/embeddings/fashionclip/index.faiss`, `catalog.csv`, `manifest.json` | Ana arama indeksi (102.612 vektör), katalog, üretim kaydı | İndeks paketi (2b) |
-| `data/color_table_fc.npz`, `kind_table_fc.npz`, `attribute_table_fc.npz`, `feature_table_fc.npz` | Renk, tür, desen/malzeme, özellik tabloları | İndeks paketi (2b); ya da "Katalog tabloları" bölümündeki komutlar (indeks ve görseller varsa yeni embedding gerekmez) |
-| Hugging Face model önbelleği | FashionCLIP, CLIP, SegFormer `sayeed99/segformer-b3-fashion`, `Helsinki-NLP/opus-mt-tr-en` | İlk çalıştırmada internetle iner (aşağıya bak) |
-| `data/embeddings/fashionclip/parts/` | İndeks üretim parçaları (çalışma sırasında okunmaz) | Yalnızca yeniden üretimde oluşur |
-| `data/embeddings/full_index.faiss`, `full_catalog.csv`, `full/` | Eski CLIP sistemi (yalnız `GIYBUL_SEARCH_MODEL=clip` için); `full_catalog.csv` ana katalogdur (102.615 kayıt) | Mevcut geliştiriciden |
-| `data/embeddings/siglip2/`, `marqo_fashionsiglip/` | Model karşılaştırma deneyleri (uygulama kullanmaz) | Mevcut geliştiriciden |
-
-`data/queries/` yüklenen sorgu fotoğraflarının yazıldığı yerel klasördür ve **GitHub'a gönderilmez**. Bir tablo yoksa ilgili kapı kapalı kalır ve arama eski davranışla çalışır; `data/color_table.npz` (yarım kalan piksel tablosu) uygulama tarafından kullanılmaz.
-
-#### 2a. Görseller: orijinal kaynaklardan
-
-`--images` her iki veri setini kendi kaynağından indirir (yaklaşık 520 MB indirme, geçici ~1 GB disk alanı; birkaç dakika), `data/images/NNNNNN.jpg`, `data/shoes/images/...` ve `data/metadata.csv` dosyalarını üretir. İndirme sırasında kaynak dosyaların SHA-256 değerleri betikteki değerlerle karşılaştırılır; kaynak değişmişse betik durur. Çalıştırarak bu veri setlerinin kullanım koşullarını kabul etmiş olursun.
+Bu depo veri içermez. Görseller, FashionCLIP indeksi, katalog, embedding parçaları ve dört özellik tablosu **tek bir arşivde** (`giybul-data.zip`, ~1,1 GB) toplanmıştır ve tek komutla kurulur. Arşivin Drive dosya kimliğini (ya da ZIP'in kendisini) geliştiriciden al: veri setlerinin yeniden dağıtım izni **doğrulanmadığı** için bağlantı bu depoda yayımlanmaz.
 
 macOS:
 
 ```bash
-.venv/bin/python -m pip install pyarrow pillow     # requirements.txt zaten kurduysa gerekmez
-.venv/bin/python download_data.py --images
-```
-
-Windows (PowerShell):
-
-```powershell
-& .\.venv_windows\Scripts\python.exe -m pip install pyarrow pillow
-& .\.venv_windows\Scripts\python.exe download_data.py --images
-```
-
-Ayrıntılar: Hugging Face'teki görseller WebP biçimindedir; betik bunları JPEG (kalite 90) olarak kaydeder. Bu dönüşüm, geliştiricinin yerel dosyalarıyla **bayt bayt aynı** çıktı verdi (52.590 giyim görseli, Pillow 13.0.0; 50.023 ayakkabı görseli ve `metadata.csv` de aynı). Farklı bir Pillow/libjpeg sürümünde baytlar küçük farklarla çıkabilir; uygulama yine çalışır, ancak indeks bu baytlara göre üretildiği için skorlar çok az oynayabilir. Kataloğa girmeyen 3 görsel (giyim `049131`, iki ayakkabı) kaynakta vardır ama bilerek kurulmaz; böylece katalog ve disk tutarlı kalır. Var olan dosyaların üzerine yazılmaz.
-
-#### 2b. İndeks paketi: FashionCLIP indeksi, katalog ve tablolar
-
-Paket (`giybul-index.zip`, 193 MB) yalnızca şunları içerir: `index.faiss`, `catalog.csv`, `manifest.json` ve dört özellik tablosu. SHA-256: `0e2122cfa5f4a05c00c504e074320de1f5474f47733eb3b1497bb86c46084cd4`. Paket görsel içermez; görselleri 2a ile kur. İndeks, katalog ve tablolar veri setlerinden **türetilmiş** dosyalardır (katalog, ürün açıklama metinlerini de içerir); yeniden dağıtım izinleri doğrulanmadığı için paket bu depoda ve herkese açık bir bağlantıda **yayımlanmaz**, geliştiriciden alınır.
-
-macOS:
-
-```bash
-.venv/bin/python download_data.py --from-zip /yol/giybul-index.zip
-```
-
-Windows (PowerShell):
-
-```powershell
-& .\.venv_windows\Scripts\python.exe download_data.py --from-zip C:\yol\giybul-index.zip
-```
-
-Paket bir bağlantıda paylaşılırsa (`<bağlantı>` geliştiriciden alınır), betik indirebilir ve SHA-256'yı denetler: `python download_data.py --url <bağlantı> --sha256 0e2122cfa5f4a05c00c504e074320de1f5474f47733eb3b1497bb86c46084cd4`.
-
-Paket yoksa indeks yeniden üretilebilir, ancak bu **kolay değildir**: `eval/embed_full_fashionclip.py` ve `eval/build_fashionclip_index.py` görseller, FashionCLIP model önbelleği ve `data/embeddings/full_catalog.csv` (102.615 kayıtlık ana katalog) ister. Bu kataloğu üreten betik depoda yoktur; dosya geliştiriciden alınır. İndeks üretimi uzun sürer.
-
-#### 2c. İsteğe bağlı: görselleri de içeren tam arşiv (Drive)
-
-Geliştiricinin hazırladığı `giybul-data.zip` (~1,1 GB; görseller + indeks paketi) ZIP olarak geliştiriciden alınabilir (`--from-zip`) ya da geliştiricinin verdiği Drive dosya kimliğiyle indirilebilir (`gdown` gerekir). Kimlik ve bağlantı bu depoda **yayımlanmaz**:
-
-```bash
-# macOS
 GIYBUL_DRIVE_FILE_ID=<kimlik> .venv/bin/python download_data.py
 ```
 
+Windows (PowerShell):
+
 ```powershell
-# Windows (PowerShell)
 $env:GIYBUL_DRIVE_FILE_ID = "<kimlik>"
 & .\.venv_windows\Scripts\python.exe download_data.py
 ```
+
+ZIP'i geliştiriciden dosya olarak aldıysan indirmeye gerek yoktur: `.venv/bin/python download_data.py --from-zip /yol/giybul-data.zip` (Windows: `--from-zip C:\yol\giybul-data.zip`).
+
+Betik arşivi indirir, SHA-256 ve CRC ile doğrular, geçici bir klasöre açıp gerekli dosyaların varlığını denetler ve `data/` altına yerleştirir; başarılıysa indirdiği ZIP'i siler. Arşivin iç yapısı varsayılmaz. `data/` zaten tamsa hiçbir şey yapmaz; var olan dosyaların üzerine yazmaz; hata olursa mevcut dosyalar korunur. Betik macOS'ta denendi; **Windows'ta doğrulanmadı**.
+
+Arşiv şunları kurar (`data/` altında):
+
+| Dosya / klasör | İçerik |
+|---|---|
+| `images/`, `shoes/images/` | Giyim (52.590) ve ayakkabı (50.023) görselleri; kataloğa girmeyen 3 görsel yoktur |
+| `embeddings/fashionclip/index.faiss`, `catalog.csv`, `manifest.json`, `parts/` | Ana arama indeksi (102.612 vektör), katalog, üretim kaydı ve embedding parçaları (parçalar çalışma sırasında okunmaz) |
+| `color_table_fc.npz`, `kind_table_fc.npz`, `attribute_table_fc.npz`, `feature_table_fc.npz` | Renk, tür, desen/malzeme ve özellik tabloları |
+
+Arşivde **yoktur** (yalnızca isteğe bağlı özellikler için; geliştiriciden alınır): `metadata.csv` (yoksa ürün görünümü / arka-yan filtresi kapalı kalır), eski CLIP sistemi (`full_index.faiss`, `full_catalog.csv`, `full/`; yalnız `GIYBUL_SEARCH_MODEL=clip` için), `siglip2/` ve `marqo_fashionsiglip/` (deney dosyaları). Hugging Face modelleri (FashionCLIP, CLIP, SegFormer `sayeed99/segformer-b3-fashion`, `Helsinki-NLP/opus-mt-tr-en`) ilk çalıştırmada internetle iner ("İnternetsiz çalışma" bölümüne bak). `data/queries/` yüklenen sorgu fotoğraflarının yazıldığı yerel klasördür ve GitHub'a gönderilmez. Bir tablo yoksa ilgili kapı kapalı kalır ve arama eski davranışla çalışır.
+
+#### İsteğe bağlı: görselleri orijinal kaynaklardan kurma
+
+Arşivi kurduysan görseller zaten yerindedir; bu adıma **gerek yoktur** (görseller varsa betik atlar, tekrar indirtmez). Yalnızca görselleri veri setlerinin kendi kaynaklarından kurmak istersen (indeks, katalog ve tablolar yine arşivden gelir):
+
+| Veri seti | Kaynak | Boyut | Koşul |
+|---|---|---|---|
+| DeepFashion In-Shop | Hugging Face [`Marqo/deepfashion-inshop`](https://huggingface.co/datasets/Marqo/deepfashion-inshop) (kapısız; veri kartında lisans yok). Asıl sahibi: [DeepFashion (MMLAB, CUHK)](https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html) | 216 MB | Ticari olmayan araştırma; [sözleşme](https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion/DeepFashionAgreement.pdf) kopyalama ve dağıtımı yasaklar |
+| UT Zappos50K | [UT Austin proje sayfası](https://vision.cs.utexas.edu/projects/finegrained/utzap50k/) → `ut-zap50k-images.zip` | 291 MB | Yalnızca akademik, ticari olmayan kullanım |
+
+```bash
+.venv/bin/python -m pip install pyarrow            # yalnızca bu seçenek için gerekir
+.venv/bin/python download_data.py --images
+```
+
+```powershell
+& .\.venv_windows\Scripts\python.exe -m pip install pyarrow
+& .\.venv_windows\Scripts\python.exe download_data.py --images
+```
+
+Betik her iki dosyayı indirir (yaklaşık 520 MB; geçici ~1 GB disk), SHA-256 değerlerini betikteki değerlerle karşılaştırır (kaynak değişmişse durur) ve `data/images/`, `data/shoes/images/` ile `data/metadata.csv` dosyalarını üretir. Hugging Face'teki WebP görseller JPEG (kalite 90) olarak kaydedilir; bu, geliştiricinin yerel dosyalarıyla **bayt bayt aynı** çıktı verdi (Pillow 13.0.0; farklı bir Pillow/libjpeg sürümünde baytlar küçük farklarla çıkabilir ve skorlar çok az oynayabilir). Çalıştırarak bu veri setlerinin kullanım koşullarını kabul etmiş olursun. Bu seçenek `data/metadata.csv` dosyasını da üretir.
 
 #### `download_data.py` seçenekleri
 
 | Seçenek | Anlamı |
 |---|---|
-| `--images` | Görselleri orijinal kaynaklardan kur (2a). Tek başına kullanılır. |
-| `--from-zip YOL` | Var olan paket ZIP'ini kullan (indeks paketi ya da tam arşiv); verdiğin ZIP hiçbir zaman silinmez. |
-| `--url URL` | Paketi bir HTTP(S) bağlantısından indir; `--sha256` ile doğrula. |
 | `--file-id KİMLİK` | Drive dosya kimliği ya da paylaşım bağlantısı (varsayılan: `GIYBUL_DRIVE_FILE_ID`). |
-| `--keep-zip` | Kendi indirdiği ZIP'i silme. |
+| `--from-zip YOL` | İndirmek yerine var olan arşivi kullan; verdiğin ZIP hiçbir zaman silinmez. |
+| `--images` | Yalnızca görselleri orijinal kaynaklardan kur (yukarıdaki isteğe bağlı adım). |
+| `--keep-zip` | İndirilen ZIP'i silme. |
 | `--root KLASÖR` | `data/` klasörünün kurulacağı kök (varsayılan: `GIYBUL_SHARED_ROOT` ya da proje kökü). |
 | `--force` | Veri tam olsa da çalış ve var olan dosyaların üzerine yaz. |
-| `--sha256 DEĞER` | Paket ZIP'i için beklenen SHA-256; uyuşmazsa durur. Betik hesaplanan değeri her seferinde yazar. |
-| `--skip-sha256` | Drive'dan inen ZIP için sabit SHA-256 denetimini atlar (ZIP bilerek yeniden üretildiyse). |
-
-Her kurulum önce geçici bir klasöre yazar, doğrular (SHA-256, CRC, güvensiz yol kontrolü, gerekli dosyalar), sonra `data/` altına taşır. `data/` zaten tamsa hiçbir şey yapılmaz; var olan dosyaların üzerine yazılmaz; hata olursa mevcut dosyalar korunur. ZIP'lerde `data/queries/` ve `.DS_Store` dosyaları atlanır. Betik macOS'ta denendi; **Windows'ta doğrulanmadı**. Modeller ilk çalıştırmada internetle iner ("İnternetsiz çalışma" bölümüne bak).
+| `--sha256 DEĞER`, `--skip-sha256` | Beklenen SHA-256'yı değiştir ya da Drive arşivi için denetimi atla (arşiv bilerek yeniden üretildiyse). |
 
 ### 3. Uygulamayı çalıştırma
 
@@ -228,7 +190,7 @@ Deneysel ayar anahtarları da vardır (`GIYBUL_PIXEL_COLOR`, `GIYBUL_ATTR_ALPHA`
 Uygulama ve `src/run_search.py` modelleri yalnız yerel Hugging Face önbelleğinden yükler (`HF_HUB_OFFLINE=1`). Ön koşullar:
 
 1. Dört modelin (FashionCLIP, CLIP, SegFormer, `opus-mt-tr-en`) önbellekte bulunması. Yeni bir bilgisayarda ilk çalıştırmayı internet açıkken `HF_HUB_OFFLINE=0` ile yap ve görsel, metin (çeviri gerektiren bir sorgu) ve ürün seçmeyi birer kez dene.
-2. "Kurulum ve çalıştırma" bölümünün 2. adımındaki (Gerekli dosyalar) veri, indeks ve tabloların yerelde bulunması.
+2. "Kurulum ve çalıştırma" bölümünün 2. adımındaki veri arşivinin (görseller, indeks, katalog ve tablolar) yerelde kurulu olması.
 
 17 Aralık 2026'da ağ tamamen kapalıyken görsel, metin, görsel + metin aramaları ve ürün seçme çalıştı (Mac). Arayüzün yazı tipleri ve görselleri yerelden sunulur.
 
@@ -331,5 +293,5 @@ GIYBUL_SHARED_ROOT=/yol/FindSimilar .venv/bin/python -m unittest tests.test_feat
 - Depo herkese açıktır; iki geliştirici GitHub üzerinden çalışır. Kurallar (onaysız merge/push yok, `main`'e izinsiz merge yok, force push yok, veri ve lisansı doğrulanmamış görsel yükleme yok): `context/kurallar-ve-sinirlar.md`.
 - Depoda şunlar vardır: kaynak kod (`app.py`, `src/`), testler, belgeler (`context/`, `CLAUDE.md`, `AGENTS.md`), arayüz dosyaları (`ui/`, `static/`, `.streamlit/`) ve `eval/` altındaki deney betikleri ile raporlar.
 - `eval/` altında deney görselleri yoktur (bkz. `eval/README.md`); yalnızca betikler, raporlar, özet sonuçlar ve performans grafikleri vardır.
-- Bu depodan erişilemeyenler (görseller orijinal kaynaklardan `download_data.py --images` ile, indeks paketi geliştiriciden alınır; kurulum betiği `download_data.py` depodadır): veri seti ve görseller, indeksler, tablolar, model ağırlıkları, `data/queries/`, yerel arşiv (`arsiv-yerel/`) ve eski arayüzün bulunduğu `demo-hazirlik` dalı (yalnızca yerel).
+- Bu depodan erişilemeyenler (veri arşivi geliştiriciden alınır; kurulum betiği `download_data.py` depodadır): veri seti ve görseller, indeksler, tablolar, model ağırlıkları, `data/queries/`, yerel arşiv (`arsiv-yerel/`) ve eski arayüzün bulunduğu `demo-hazirlik` dalı (yalnızca yerel).
 - Proje bağlamı ve kararlar `context/README.md` haritasından okunur; deney raporları `eval/**/RAPOR.md` dosyalarındadır.
