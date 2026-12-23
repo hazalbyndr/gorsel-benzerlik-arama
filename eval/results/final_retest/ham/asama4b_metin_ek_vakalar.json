@@ -1,0 +1,296 @@
+[
+ {
+  "metin": "gri elbise",
+  "istek": {
+   "color": "gray",
+   "kind": "dress"
+  }
+ },
+ {
+  "metin": "gri ceket",
+  "istek": {
+   "color": "gray",
+   "kind": "jacket"
+  }
+ },
+ {
+  "metin": "gri kazak",
+  "istek": {
+   "color": "gray",
+   "kind": "sweater"
+  }
+ },
+ {
+  "metin": "gri pantolon",
+  "istek": {
+   "color": "gray",
+   "kind": "trousers"
+  }
+ },
+ {
+  "metin": "gri etek",
+  "istek": {
+   "color": "gray",
+   "kind": "skirt"
+  }
+ },
+ {
+  "metin": "gri gömlek",
+  "istek": {
+   "color": "gray",
+   "kind": "shirt"
+  }
+ },
+ {
+  "metin": "gri tişört",
+  "istek": {
+   "color": "gray",
+   "kind": "t-shirt"
+  }
+ },
+ {
+  "metin": "bordo elbise",
+  "istek": {
+   "color": "burgundy",
+   "kind": "dress"
+  }
+ },
+ {
+  "metin": "bordo ceket",
+  "istek": {
+   "color": "burgundy",
+   "kind": "jacket"
+  }
+ },
+ {
+  "metin": "bordo kazak",
+  "istek": {
+   "color": "burgundy",
+   "kind": "sweater"
+  }
+ },
+ {
+  "metin": "bordo pantolon",
+  "istek": {
+   "color": "burgundy",
+   "kind": "trousers"
+  }
+ },
+ {
+  "metin": "bordo etek",
+  "istek": {
+   "color": "burgundy",
+   "kind": "skirt"
+  }
+ },
+ {
+  "metin": "bordo gömlek",
+  "istek": {
+   "color": "burgundy",
+   "kind": "shirt"
+  }
+ },
+ {
+  "metin": "bordo tişört",
+  "istek": {
+   "color": "burgundy",
+   "kind": "t-shirt"
+  }
+ },
+ {
+  "metin": "lacivert elbise",
+  "istek": {
+   "color": "navy",
+   "kind": "dress"
+  }
+ },
+ {
+  "metin": "lacivert ceket",
+  "istek": {
+   "color": "navy",
+   "kind": "jacket"
+  }
+ },
+ {
+  "metin": "lacivert kazak",
+  "istek": {
+   "color": "navy",
+   "kind": "sweater"
+  }
+ },
+ {
+  "metin": "lacivert pantolon",
+  "istek": {
+   "color": "navy",
+   "kind": "trousers"
+  }
+ },
+ {
+  "metin": "lacivert etek",
+  "istek": {
+   "color": "navy",
+   "kind": "skirt"
+  }
+ },
+ {
+  "metin": "lacivert gömlek",
+  "istek": {
+   "color": "navy",
+   "kind": "shirt"
+  }
+ },
+ {
+  "metin": "lacivert tişört",
+  "istek": {
+   "color": "navy",
+   "kind": "t-shirt"
+  }
+ },
+ {
+  "metin": "mor elbise",
+  "istek": {
+   "color": "purple",
+   "kind": "dress"
+  }
+ },
+ {
+  "metin": "mor ceket",
+  "istek": {
+   "color": "purple",
+   "kind": "jacket"
+  }
+ },
+ {
+  "metin": "mor kazak",
+  "istek": {
+   "color": "purple",
+   "kind": "sweater"
+  }
+ },
+ {
+  "metin": "mor pantolon",
+  "istek": {
+   "color": "purple",
+   "kind": "trousers"
+  }
+ },
+ {
+  "metin": "mor etek",
+  "istek": {
+   "color": "purple",
+   "kind": "skirt"
+  }
+ },
+ {
+  "metin": "mor gömlek",
+  "istek": {
+   "color": "purple",
+   "kind": "shirt"
+  }
+ },
+ {
+  "metin": "mor tişört",
+  "istek": {
+   "color": "purple",
+   "kind": "t-shirt"
+  }
+ },
+ {
+  "metin": "kahverengi elbise",
+  "istek": {
+   "color": "brown",
+   "kind": "dress"
+  }
+ },
+ {
+  "metin": "kahverengi ceket",
+  "istek": {
+   "color": "brown",
+   "kind": "jacket"
+  }
+ },
+ {
+  "metin": "kahverengi kazak",
+  "istek": {
+   "color": "brown",
+   "kind": "sweater"
+  }
+ },
+ {
+  "metin": "kahverengi pantolon",
+  "istek": {
+   "color": "brown",
+   "kind": "trousers"
+  }
+ },
+ {
+  "metin": "kahverengi etek",
+  "istek": {
+   "color": "brown",
+   "kind": "skirt"
+  }
+ },
+ {
+  "metin": "kahverengi gömlek",
+  "istek": {
+   "color": "brown",
+   "kind": "shirt"
+  }
+ },
+ {
+  "metin": "kahverengi tişört",
+  "istek": {
+   "color": "brown",
+   "kind": "t-shirt"
+  }
+ },
+ {
+  "metin": "turuncu elbise",
+  "istek": {
+   "color": "orange",
+   "kind": "dress"
+  }
+ },
+ {
+  "metin": "turuncu ceket",
+  "istek": {
+   "color": "orange",
+   "kind": "jacket"
+  }
+ },
+ {
+  "metin": "turuncu kazak",
+  "istek": {
+   "color": "orange",
+   "kind": "sweater"
+  }
+ },
+ {
+  "metin": "turuncu pantolon",
+  "istek": {
+   "color": "orange",
+   "kind": "trousers"
+  }
+ },
+ {
+  "metin": "turuncu etek",
+  "istek": {
+   "color": "orange",
+   "kind": "skirt"
+  }
+ },
+ {
+  "metin": "turuncu gömlek",
+  "istek": {
+   "color": "orange",
+   "kind": "shirt"
+  }
+ },
+ {
+  "metin": "turuncu tişört",
+  "istek": {
+   "color": "orange",
+   "kind": "t-shirt"
+  }
+ }
+]

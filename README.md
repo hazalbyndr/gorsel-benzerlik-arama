@@ -72,27 +72,17 @@ Veri setleri, model ağırlıkları ve vektör indeksleri boyut ve lisans koşul
 
 ## Kurulum ve Çalıştırma
 
-Proje Python 3.11 ile geliştirilmiştir.
-
-Depoyu klonlayın:
+Proje Python 3.11 ile geliştirilmiştir (macOS'ta doğrulandı; Windows'ta bu sürümde **denenmedi**).
 
 ```bash
 git clone https://github.com/hazalbyndr/gorsel-benzerlik-arama.git
 cd gorsel-benzerlik-arama
+python3.11 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python download_data.py
+.venv/bin/streamlit run app.py
 ```
 
-Gerekli kütüphaneleri yükleyin:
+`download_data.py` veriyi iki kaynaktan kurar: görselleri orijinal kaynaklardan (DeepFashion In-Shop: Hugging Face `Marqo/deepfashion-inshop`; UT Zappos50K: UT Austin), FashionCLIP FAISS indeksini, kataloğu ve özellik tablolarını Google Drive'daki hazır indeks paketinden (`giybul-index.zip`). Zaten kurulu parçalar yeniden indirilmez; indirilen dosyalar SHA-256 ile doğrulanır. Yalnızca birini kurmak için `--images` veya `--index` kullanılır.
 
-```bash
-pip install -r requirements.txt
-```
-
-Gerekli katalog, model, indeks ve özellik tablolarını hazırladıktan sonra uygulamayı başlatın:
-
-```bash
-streamlit run app.py
-```
-
-Uygulamayı çalıştırmak için gerekli veri dosyalarının ve model ağırlıklarının yerelde bulunması gerekmektedir.
-
-
+Görseller DeepFashion ve UT Zappos50K'ın kendi kullanım koşullarına tabidir (yalnızca akademik/ticari olmayan kullanım); bu depoya dahil değildir ve yeniden dağıtım izinleri doğrulanmamıştır. Veri kaynakları, lisans ayrıntıları, `download_data.py` seçenekleri, ortam değişkenleri ve Windows notları için [KURULUM.md](KURULUM.md) dosyasına bakın.
