@@ -1,4 +1,7 @@
 # GiyBul | Yapay Zekâ Destekli Görsel Benzerlik Arama Motoru
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GiyBul-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://giybul.streamlit.app/)
+
 GiyBul, moda ürünlerinin görsel ve metinsel özelliklerine göre benzer ürünleri bulmayı sağlayan yapay zekâ destekli bir arama motorudur.
 
 Kullanıcılar bir ürün fotoğrafı yükleyerek, aradıkları ürünü metinle tarif ederek veya görsel ve metni birlikte kullanarak 102.612 görselden oluşan katalogda arama yapabilir.
